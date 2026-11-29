@@ -305319,6 +305319,18 @@ export const PRESET_DATA = [
     "hsCode": "8703602000"
   },
   {
+    "year": "2022",
+    "make": "LINCOLN",
+    "model": "AVIATOR",
+    "trim": "Reserve",
+    "engine": "3.0L V6 Turbo",
+    "bodyType": "SUV",
+    "origin": "United States",
+    "hdv": 58550,
+    "currency": "USD",
+    "hsCode": "8703232000"
+  },
+  {
     "year": "2018",
     "make": "ZOTYE",
     "model": "T700 1.8T",
