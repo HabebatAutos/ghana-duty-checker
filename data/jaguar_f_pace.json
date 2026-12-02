@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "JAGUAR",
+        "Model": "F.PACE",
+        "Trim Level": "20D PREMIUM DIESEL",
+        "Origin Code": "US",
+        "HDV": 46275,
+        "Currency": "USD",
+        "HS Code": 870332,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1999,
+        "Cylinders": 4,
+        "Turbo": "Turbocharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

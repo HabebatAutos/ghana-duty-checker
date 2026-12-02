@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "DODGE",
+        "Model": "AVENGER",
+        "Trim Level": "SE",
+        "Origin Code": "US",
+        "HDV": 18995,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2360,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 5
+    }
+]

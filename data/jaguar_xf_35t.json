@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "JAGUAR",
+        "Model": "XF 35T",
+        "Trim Level": "PRESTIGE",
+        "Origin Code": "US",
+        "HDV": 56550,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Supercharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

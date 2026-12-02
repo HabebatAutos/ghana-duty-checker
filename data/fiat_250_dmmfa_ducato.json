@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "FIAT",
+        "Model": "250 DMMFA DUCATO",
+        "Trim Level": "2.3 MultiJet II 130",
+        "Origin Code": "ITALY",
+        "HDV": 26150,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.3,
+        "Engine Capacity (cc)": 2287,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

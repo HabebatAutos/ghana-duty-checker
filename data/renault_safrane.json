@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "RENAULT",
+        "Model": "SAFRANE",
+        "Trim Level": "2.0 I4 FWD CVT",
+        "Origin Code": "AE",
+        "HDV": 10500.58,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.997,
+        "Engine Capacity (cc)": 1997,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT automatic",
+        "Seats": 5
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "VOLKSWAGEN",
+        "Model": "CADDY MINI-VAN (COMBI)",
+        "Trim Level": "Startline",
+        "Origin Code": "DE",
+        "HDV": 17287.83,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.197,
+        "Engine Capacity (cc)": 1197,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-speed manual",
+        "Seats": 5
+    }
+]

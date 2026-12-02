@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "FORD",
+        "Model": "F-450",
+        "Trim Level": "XL",
+        "Origin Code": "US",
+        "HDV": 56145,
+        "Currency": "USD",
+        "HS Code": 8704312000,
+        "Body Style": "Pickup",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 6.7,
+        "Engine Capacity (cc)": 6700,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "10-speed automatic",
+        "Seats": 3
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "AUDI",
+        "Model": "A4 2.0T QUATTRO",
+        "Trim Level": "PREMIUM PLUS",
+        "Origin Code": "US",
+        "HDV": 34600,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1984,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 5
+    }
+]

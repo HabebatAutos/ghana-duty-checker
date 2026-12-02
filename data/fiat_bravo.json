@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "FIAT",
+        "Model": "BRAVO",
+        "Trim Level": "1.4 16V 90 HP",
+        "Origin Code": "ITALY",
+        "HDV": 13920.9,
+        "Currency": "EUR",
+        "HS Code": 870323,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1368,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "6-speed manual",
+        "Seats": 5
+    }
+]

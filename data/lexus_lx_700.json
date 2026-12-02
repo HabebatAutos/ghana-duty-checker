@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2025,
+        "Make": "LEXUS",
+        "Model": "LX 700",
+        "Trim Level": "ULTRA LUXURY",
+        "Origin Code": "CA",
+        "HDV": 140500,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 3.4,
+        "Engine Capacity (cc)": 3445,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "10-Speed Direct Shift Automatic",
+        "Seats": 7
+    }
+]

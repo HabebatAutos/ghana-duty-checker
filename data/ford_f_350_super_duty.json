@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "FORD",
+        "Model": "F-350 SUPER DUTY",
+        "Trim Level": "XLT",
+        "Origin Code": "US",
+        "HDV": 45210,
+        "Currency": "USD",
+        "HS Code": 8704322000,
+        "Body Style": "Pickup",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 6.2,
+        "Engine Capacity (cc)": 6200,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 6
+    }
+]

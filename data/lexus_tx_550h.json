@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "LEXUS",
+        "Model": "TX 550H",
+        "Trim Level": "LUXURY",
+        "Origin Code": "CA",
+        "HDV": 76700,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3.5,
+        "Engine Capacity (cc)": 3456,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "CVT",
+        "Seats": 6
+    }
+]

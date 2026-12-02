@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FIAT",
+        "Model": "STRADA",
+        "Trim Level": "Working 1.3 MultiJet 95 Short Cab",
+        "Origin Code": "BE",
+        "HDV": 7200,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Pickup",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.3,
+        "Engine Capacity (cc)": 1248,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-speed manual",
+        "Seats": 2
+    }
+]

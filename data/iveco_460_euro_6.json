@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "IVECO",
+        "Model": "460 EURO 6",
+        "Trim Level": "460 E6",
+        "Origin Code": "NL",
+        "HDV": 74000,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 11.12,
+        "Engine Capacity (cc)": 11118,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    }
+]

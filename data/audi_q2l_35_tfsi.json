@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "AUDI",
+        "Model": "Q2L 35 TFSI",
+        "Trim Level": "35 TFSI",
+        "Origin Code": "CN",
+        "HDV": 12500,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1395,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed dry dual-clutch automatic (S tronic)",
+        "Seats": 5
+    }
+]

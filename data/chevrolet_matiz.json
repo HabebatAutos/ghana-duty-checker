@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "CHEVROLET",
+        "Model": "MATIZ",
+        "Trim Level": "1.0 Petrol AT",
+        "Origin Code": "KR",
+        "HDV": 12134,
+        "Currency": "USD",
+        "HS Code": 870321,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1,
+        "Engine Capacity (cc)": 995,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2012,
+        "Make": "CHEVROLET",
+        "Model": "MATIZ",
+        "Trim Level": "1.0 Petrol AT",
+        "Origin Code": "KR",
+        "HDV": 8613.15,
+        "Currency": "USD",
+        "HS Code": 870321,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1,
+        "Engine Capacity (cc)": 995,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 5
+    }
+]

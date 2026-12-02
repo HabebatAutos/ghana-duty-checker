@@ -70,6 +70,32 @@ const CONTINENT_ORIGIN_GROUPS = [
     ]
   }
 ];
+// Turns a lineup item's real specs (fuel, engine, transmission, drivetrain)
+// into the small labelled chips shown on a trim card. Only values that exist
+// in the data are returned, so a card never shows a made-up spec.
+const SPEC_CHIP_STYLES = {
+  slate: { background: '#f1f5f9', color: '#334155' },
+  amber: { background: '#fef3c7', color: '#92400e' },
+  green: { background: '#dcfce7', color: '#166534' },
+};
+function buildSpecChips(specs) {
+  if (!specs) return [];
+  const chips = [];
+  if (specs.fuel) {
+    const tone = /diesel/i.test(specs.fuel) ? 'amber' : /hybrid|electric|\bev\b/i.test(specs.fuel) ? 'green' : 'slate';
+    chips.push({ label: specs.fuel, tone });
+  }
+  const liters = specs.engineL || (specs.engineCc ? specs.engineCc / 1000 : null);
+  if (liters) {
+    let engine = `${liters.toFixed(1)}L`;
+    if (specs.cylinders) engine += ` ${specs.cylinders}-cyl`;
+    if (specs.turbo) engine += ' Turbo';
+    chips.push({ label: engine, tone: 'slate' });
+  }
+  if (specs.transmission) chips.push({ label: specs.transmission, tone: 'slate' });
+  if (specs.drivetrain) chips.push({ label: specs.drivetrain, tone: 'slate' });
+  return chips;
+}
 function getOriginCode(originValue) {
   for (const group of CONTINENT_ORIGIN_GROUPS) {
     const found = group.countries.find(c => c.value === originValue);
@@ -1118,9 +1144,29 @@ export default function Home() {
                           {opt.originCode || getOriginCode(origin)} SPEC
                         </span>
                       </div>
-                      <p style={{ color: '#6b7280', margin: '0 0 8px 0', fontSize: '12px' }}>
-                        {opt.body_style || fields.bodyType} {opt.engine ? `— ${opt.engine}` : ''}
-                      </p>
+                      {opt.specs ? (
+                        <>
+                          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4px', margin: '0 0 6px 0' }}>
+                            {buildSpecChips(opt.specs).map((chip, chipIdx) => (
+                              <span
+                                key={chipIdx}
+                                style={{ ...SPEC_CHIP_STYLES[chip.tone], fontSize: '11px', fontWeight: '600', padding: '2px 8px', borderRadius: '999px', whiteSpace: 'nowrap' }}
+                              >
+                                {chip.label}
+                              </span>
+                            ))}
+                          </div>
+                          {(opt.specs.bodyStyle || opt.specs.seats) && (
+                            <p style={{ color: '#6b7280', margin: '0 0 8px 0', fontSize: '12px' }}>
+                              {[opt.specs.bodyStyle, opt.specs.seats ? `${opt.specs.seats} seats` : null].filter(Boolean).join(' · ')}
+                            </p>
+                          )}
+                        </>
+                      ) : (
+                        <p style={{ color: '#6b7280', margin: '0 0 8px 0', fontSize: '12px' }}>
+                          {opt.body_style || fields.bodyType} {opt.engine ? `— ${opt.engine}` : ''}
+                        </p>
+                      )}
                     </div>
                     <p style={{ color: '#111827', margin: '6px 0 0 0', fontSize: '13px', fontWeight: '600' }}>
                       Customs Base Price: <span>{(opt.price ?? 0).toLocaleString()} {opt.currency}</span>

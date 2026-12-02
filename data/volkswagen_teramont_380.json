@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "VOLKSWAGEN",
+        "Model": "TERAMONT 380",
+        "Trim Level": "380TSI 4MOTION Comfort Edition",
+        "Origin Code": "CN",
+        "HDV": 42630.78,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD (4MOTION)",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1984,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed wet dual-clutch automatic (DSG)",
+        "Seats": 7
+    }
+]

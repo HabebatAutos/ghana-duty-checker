@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "RENAULT",
+        "Model": "Premium 430 Lander 6X4 HIAB 21",
+        "Trim Level": "Premium 430 Lander 6x4 HIAB 21 DXi11",
+        "Origin Code": "GB",
+        "HDV": 60000,
+        "Currency": "EUR",
+        "HS Code": 870423,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "6x4",
+        "Engine Capacity (L)": 10.837,
+        "Engine Capacity (cc)": 10837,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "12-speed manual",
+        "Seats": 2
+    }
+]

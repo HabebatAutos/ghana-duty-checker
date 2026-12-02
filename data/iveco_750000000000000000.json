@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "IVECO",
+        "Model": "750000000000000000",
+        "Trim Level": "Daily 35-series 2.3 HPI chassis cab",
+        "Origin Code": "DE",
+        "HDV": 57600,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 2.287,
+        "Engine Capacity (cc)": 2287,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Manual 6-speed",
+        "Seats": 3
+    }
+]

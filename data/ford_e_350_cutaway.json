@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "FORD",
+        "Model": "E-350 CUTAWAY",
+        "Trim Level": "XL",
+        "Origin Code": "US",
+        "HDV": 28660,
+        "Currency": "USD",
+        "HS Code": 8704312000,
+        "Body Style": "Truck",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5.4,
+        "Engine Capacity (cc)": 5400,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "RENAULT",
+        "Model": "SM5 NOVA",
+        "Trim Level": "LE",
+        "Origin Code": "KR",
+        "HDV": 26432,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.998,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT automatic (X-Tronic)",
+        "Seats": 5
+    }
+]

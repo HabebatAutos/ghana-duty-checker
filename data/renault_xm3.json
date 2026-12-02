@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "RENAULT",
+        "Model": "XM3",
+        "Trim Level": "LE",
+        "Origin Code": "KR",
+        "HDV": 24520,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.332,
+        "Engine Capacity (cc)": 1332,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed dual-clutch automatic (EDC)",
+        "Seats": 5
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "LEXUS",
+        "Model": "LX450D",
+        "Trim Level": "LX 450",
+        "Origin Code": "DE",
+        "HDV": 95000.01,
+        "Currency": "EUR",
+        "HS Code": 870333,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 4.5,
+        "Engine Capacity (cc)": 4461,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 8
+    }
+]

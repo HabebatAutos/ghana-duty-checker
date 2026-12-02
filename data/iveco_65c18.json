@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "IVECO",
+        "Model": "65C18",
+        "Trim Level": "NIL",
+        "Origin Code": "US",
+        "HDV": 35800,
+        "Currency": "USD",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 2.998,
+        "Engine Capacity (cc)": 2998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Manual 6-speed",
+        "Seats": 3
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FORD",
+        "Model": "CARGO 2520",
+        "Trim Level": "NIL",
+        "Origin Code": "NE",
+        "HDV": 60000,
+        "Currency": "USD",
+        "HS Code": 8705900000,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 7.3,
+        "Engine Capacity (cc)": 7300,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": null,
+        "Seats": 2
+    }
+]

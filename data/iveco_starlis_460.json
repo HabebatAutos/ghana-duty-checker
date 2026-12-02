@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "IVECO",
+        "Model": "STARLIS 460",
+        "Trim Level": "NIL",
+        "Origin Code": "ITALY",
+        "HDV": 67480,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 11.12,
+        "Engine Capacity (cc)": 11118,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    }
+]

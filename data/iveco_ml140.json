@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "IVECO",
+        "Model": "ML140",
+        "Trim Level": "NIL",
+        "Origin Code": "BE",
+        "HDV": 30000,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 5.88,
+        "Engine Capacity (cc)": 5880,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Manual 9-speed",
+        "Seats": 3
+    }
+]

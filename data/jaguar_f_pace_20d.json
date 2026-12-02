@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "JAGUAR",
+        "Model": "F-Pace 20D",
+        "Trim Level": "PREMIUM",
+        "Origin Code": "US",
+        "HDV": 44200,
+        "Currency": "USD",
+        "HS Code": 870332,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1999,
+        "Cylinders": 4,
+        "Turbo": "Turbocharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

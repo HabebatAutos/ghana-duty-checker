@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "IVECO",
+        "Model": "DAILY 35S15",
+        "Trim Level": "35S15 3.0 HPT 4x2 chassis cab",
+        "Origin Code": "BE",
+        "HDV": 20420,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 2.998,
+        "Engine Capacity (cc)": 2998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Manual 6-speed",
+        "Seats": 3
+    },
+    {
+        "Year of Manufacture": 2013,
+        "Make": "IVECO",
+        "Model": "DAILY 35S15",
+        "Trim Level": "35S15 3.0 HPT 4x2 chassis cab",
+        "Origin Code": "BE",
+        "HDV": 15800,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 2.998,
+        "Engine Capacity (cc)": 2998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Manual 6-speed",
+        "Seats": 3
+    }
+]

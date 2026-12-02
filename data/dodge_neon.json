@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "DODGE",
+        "Model": "NEON",
+        "Trim Level": "SE",
+        "Origin Code": "AE",
+        "HDV": 17554,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.6,
+        "Engine Capacity (cc)": 1598,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 5
+    }
+]

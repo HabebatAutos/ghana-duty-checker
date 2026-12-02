@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "JAGUAR",
+        "Model": "F-PACE 30t",
+        "Trim Level": "Prestige",
+        "Origin Code": "US",
+        "HDV": 55200,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1997,
+        "Cylinders": 4,
+        "Turbo": "Turbocharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "DODGE",
+        "Model": "RAM PROMASTER CITY",
+        "Trim Level": "SLT",
+        "Origin Code": "US",
+        "HDV": 25245,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2360,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "9-speed automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2016,
+        "Make": "DODGE",
+        "Model": "RAM PROMASTER CITY",
+        "Trim Level": "TRADESMAN/SLT",
+        "Origin Code": "US",
+        "HDV": 24445,
+        "Currency": "USD",
+        "HS Code": 870431,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2360,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "9-speed automatic",
+        "Seats": 2
+    }
+]

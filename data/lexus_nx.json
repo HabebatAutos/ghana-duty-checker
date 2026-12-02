@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "LEXUS",
+        "Model": "NX",
+        "Trim Level": "NX 200t",
+        "Origin Code": "US",
+        "HDV": 35880,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    }
+]

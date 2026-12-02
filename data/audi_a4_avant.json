@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "AUDI",
+        "Model": "A4 AVANT",
+        "Trim Level": "2.0 TFSI quattro",
+        "Origin Code": "BE",
+        "HDV": 27742.5,
+        "Currency": "EUR",
+        "HS Code": 870323,
+        "Body Style": "Estate / Avant",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1984,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed S tronic",
+        "Seats": 5
+    }
+]

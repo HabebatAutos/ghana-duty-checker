@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "FIAT",
+        "Model": "500x",
+        "Trim Level": "1.4 MultiAir Turbo",
+        "Origin Code": "BE",
+        "HDV": 13356.9,
+        "Currency": "EUR",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1368,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 5
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "RENAULT",
+        "Model": "DUSTAR",
+        "Trim Level": "1.2 TCe 125",
+        "Origin Code": "AE",
+        "HDV": 11693.92,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.197,
+        "Engine Capacity (cc)": 1197,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 5
+    }
+]

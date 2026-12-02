@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "RENAULT",
+        "Model": "LUTECIA",
+        "Trim Level": "ZEN",
+        "Origin Code": "JP",
+        "HDV": 939644,
+        "Currency": "JPY",
+        "HS Code": 870323,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.197,
+        "Engine Capacity (cc)": 1197,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed dual-clutch automatic (EDC)",
+        "Seats": 5
+    }
+]

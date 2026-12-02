@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "LEXUS",
+        "Model": "NX 300 H",
+        "Trim Level": "Base",
+        "Origin Code": "NL",
+        "HDV": 33412.5,
+        "Currency": "EUR",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2.5,
+        "Engine Capacity (cc)": 2494,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "eCVT",
+        "Seats": 5
+    }
+]

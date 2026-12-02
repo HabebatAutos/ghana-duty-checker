@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "IVECO",
+        "Model": "IVECO",
+        "Trim Level": "IVECO",
+        "Origin Code": "BE",
+        "HDV": 3000,
+        "Currency": "EUR",
+        "HS Code": 871640,
+        "Body Style": "Truck",
+        "Fuel Type": null,
+        "Drivetrain": null,
+        "Engine Capacity (L)": null,
+        "Engine Capacity (cc)": null,
+        "Cylinders": null,
+        "Turbo": null,
+        "Transmission": null,
+        "Seats": null
+    },
+    {
+        "Year of Manufacture": 2012,
+        "Make": "IVECO",
+        "Model": "IVECO",
+        "Trim Level": "IVECO",
+        "Origin Code": "BE",
+        "HDV": 3000,
+        "Currency": "EUR",
+        "HS Code": 871640,
+        "Body Style": "Truck",
+        "Fuel Type": null,
+        "Drivetrain": null,
+        "Engine Capacity (L)": null,
+        "Engine Capacity (cc)": null,
+        "Cylinders": null,
+        "Turbo": null,
+        "Transmission": null,
+        "Seats": null
+    }
+]

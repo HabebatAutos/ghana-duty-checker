@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "FORD",
+        "Model": "F-550 SUPER DUTY",
+        "Trim Level": "XL",
+        "Origin Code": "US",
+        "HDV": 38665,
+        "Currency": "USD",
+        "HS Code": 8705900000,
+        "Body Style": "Truck",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 6.8,
+        "Engine Capacity (cc)": 6800,
+        "Cylinders": 10,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 2
+    }
+]

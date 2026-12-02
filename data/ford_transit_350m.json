@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "FORD",
+        "Model": "TRANSIT 350M",
+        "Trim Level": "Base",
+        "Origin Code": "NL",
+        "HDV": 19071.11,
+        "Currency": "EUR",
+        "HS Code": 8704212000,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2.2,
+        "Engine Capacity (cc)": 2200,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

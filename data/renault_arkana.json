@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "RENAULT",
+        "Model": "ARKANA",
+        "Trim Level": "1.3 TCe 140 mild-hybrid",
+        "Origin Code": "US",
+        "HDV": 23206.5,
+        "Currency": "EUR",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol mild hybrid",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.333,
+        "Engine Capacity (cc)": 1333,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed dual-clutch automatic (EDC)",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2022,
+        "Make": "RENAULT",
+        "Model": "ARKANA",
+        "Trim Level": "1.3 TCe 140 mild-hybrid EDC",
+        "Origin Code": "GB",
+        "HDV": 17050.5,
+        "Currency": "EUR",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol mild hybrid",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.333,
+        "Engine Capacity (cc)": 1333,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed dual-clutch automatic (EDC)",
+        "Seats": 5
+    }
+]

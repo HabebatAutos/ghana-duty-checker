@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "IVECO",
+        "Model": "Stralis 440",
+        "Trim Level": "Stralis 440 4x2 tractor",
+        "Origin Code": "NL",
+        "HDV": 70000,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 11.12,
+        "Engine Capacity (cc)": 11118,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    },
+    {
+        "Year of Manufacture": 2013,
+        "Make": "IVECO",
+        "Model": "STRALIS 440",
+        "Trim Level": "NIL",
+        "Origin Code": "GB",
+        "HDV": 67480,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 10.3,
+        "Engine Capacity (cc)": 10308,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    }
+]

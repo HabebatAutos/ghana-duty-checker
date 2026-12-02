@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "AUDI",
+        "Model": "RS5 QUATTRO PRESTIGE",
+        "Trim Level": "SPORTS",
+        "Origin Code": "GB",
+        "HDV": 74200,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Coupe",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2.9,
+        "Engine Capacity (cc)": 2894,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 4
+    }
+]

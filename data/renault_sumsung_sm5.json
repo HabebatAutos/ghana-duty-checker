@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "RENAULT",
+        "Model": "SUMSUNG SM5",
+        "Trim Level": "SE",
+        "Origin Code": "KR",
+        "HDV": 17250,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.998,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT automatic (X-Tronic)",
+        "Seats": 5
+    }
+]

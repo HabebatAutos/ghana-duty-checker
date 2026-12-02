@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "FIAT",
+        "Model": "500 POP",
+        "Trim Level": "1.4 MultiAir 16V",
+        "Origin Code": "US",
+        "HDV": 14995,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1368,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-speed manual (6-speed automatic optional)",
+        "Seats": 4
+    },
+    {
+        "Year of Manufacture": 2013,
+        "Make": "FIAT",
+        "Model": "500 POP",
+        "Trim Level": "1.4 MultiAir 16V",
+        "Origin Code": "US",
+        "HDV": 15500,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1368,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-speed manual (6-speed automatic optional)",
+        "Seats": 4
+    }
+]

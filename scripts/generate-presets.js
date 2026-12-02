@@ -191,7 +191,10 @@ try {
           const hsCode = hsDigitsOnly.length >= 6 ? hsDigitsOnly.slice(0, 6) : '';
 
           if (year && !isNaN(Number(year)) && make && model && !isNaN(numericHdv) && numericHdv > 0) {
-            const dedupKey = `${make}|${model}|${year}|${trimLevel}|${mappedOrigin}`.toUpperCase();
+            // Price is part of the key: two records with the same trim and
+            // origin but different HDV are genuinely different variants and
+            // must both reach the registry (the route also keeps them apart).
+            const dedupKey = `${make}|${model}|${year}|${trimLevel}|${mappedOrigin}|${numericHdv}`.toUpperCase();
             if (!seenKeys.has(dedupKey)) {
               seenKeys.add(dedupKey);
               presets.push({

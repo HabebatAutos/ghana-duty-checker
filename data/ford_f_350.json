@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "FORD",
+        "Model": "F-350",
+        "Trim Level": "XLT",
+        "Origin Code": "CA",
+        "HDV": 50370,
+        "Currency": "USD",
+        "HS Code": 8704312000,
+        "Body Style": "Pickup",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 6.2,
+        "Engine Capacity (cc)": 6200,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 6
+    }
+]

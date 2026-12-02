@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "FORD",
+        "Model": "C-MAX ENERGI",
+        "Trim Level": "SEL",
+        "Origin Code": "US",
+        "HDV": 32950,
+        "Currency": "USD",
+        "HS Code": 8703232000,
+        "Body Style": "Minivan",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 2000,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "eCVT",
+        "Seats": 5
+    }
+]

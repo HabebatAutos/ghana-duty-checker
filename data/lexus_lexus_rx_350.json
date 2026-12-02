@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "LEXUS",
+        "Model": "LEXUS RX 350",
+        "Trim Level": "F SPORT",
+        "Origin Code": "CA",
+        "HDV": 52350,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3.5,
+        "Engine Capacity (cc)": 3456,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "8-Speed Automatic",
+        "Seats": 5
+    }
+]

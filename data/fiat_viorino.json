@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "FIAT",
+        "Model": "VIORINO",
+        "Trim Level": "1.3 16V MultiJet",
+        "Origin Code": "AE",
+        "HDV": 13000,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.3,
+        "Engine Capacity (cc)": 1248,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-speed manual",
+        "Seats": 2
+    }
+]

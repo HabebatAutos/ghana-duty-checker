@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "LEXUS",
+        "Model": "5X 350H",
+        "Trim Level": "SPORT",
+        "Origin Code": "CA",
+        "HDV": 51000,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2.5,
+        "Engine Capacity (cc)": 2487,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "eCVT",
+        "Seats": 5
+    }
+]

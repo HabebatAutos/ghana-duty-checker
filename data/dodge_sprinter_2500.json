@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "DODGE",
+        "Model": "SPRINTER 2500",
+        "Trim Level": "NL",
+        "Origin Code": "US",
+        "HDV": 38670,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2987,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "5-speed automatic",
+        "Seats": 2
+    }
+]

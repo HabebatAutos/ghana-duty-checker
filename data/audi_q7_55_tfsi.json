@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "AUDI",
+        "Model": "Q7 55 TFSI",
+        "Trim Level": "3.0 TFSI quattro",
+        "Origin Code": "US",
+        "HDV": 54950,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol mild hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 7
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FORD",
+        "Model": "TRANSIT CONNECT",
+        "Trim Level": "XL",
+        "Origin Code": "US",
+        "HDV": 21810,
+        "Currency": "USD",
+        "HS Code": 8704312000,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 2000,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "LEXUS",
+        "Model": "LX450",
+        "Trim Level": "LX450",
+        "Origin Code": "AE",
+        "HDV": 85125,
+        "Currency": "USD",
+        "HS Code": 870333,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 4.5,
+        "Engine Capacity (cc)": 4461,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 8
+    }
+]

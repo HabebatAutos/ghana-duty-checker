@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "LEXUS",
+        "Model": "LT 570",
+        "Trim Level": "Premier",
+        "Origin Code": "AE",
+        "HDV": 80000,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 5.7,
+        "Engine Capacity (cc)": 5663,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 8
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "JAGUAR",
+        "Model": "E PACE",
+        "Trim Level": "P250",
+        "Origin Code": "US",
+        "HDV": 38900,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1997,
+        "Cylinders": 4,
+        "Turbo": "Turbocharged",
+        "Transmission": "9-speed automatic",
+        "Seats": 5
+    }
+]

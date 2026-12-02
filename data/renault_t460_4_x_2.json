@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "RENAULT",
+        "Model": "T460 4 X 2",
+        "Trim Level": "RENAULT TRUCK TX64 CAMION ROUTIER X64 - DI 137158",
+        "Origin Code": "US",
+        "HDV": 87230,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4x2 (RWD)",
+        "Engine Capacity (L)": 10.837,
+        "Engine Capacity (cc)": 10837,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "12-speed automated manual (Optidriver)",
+        "Seats": 2
+    }
+]

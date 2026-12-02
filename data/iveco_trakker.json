@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "IVECO",
+        "Model": "TRAKKER",
+        "Trim Level": "NIL",
+        "Origin Code": "BE",
+        "HDV": 78145,
+        "Currency": "EUR",
+        "HS Code": 870121,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 12.88,
+        "Engine Capacity (cc)": 12882,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Manual 16-speed",
+        "Seats": 2
+    }
+]

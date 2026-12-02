@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "JEEP",
+        "Model": "WAGONEER",
+        "Trim Level": "SERIES I",
+        "Origin Code": "AE",
+        "HDV": 38420,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Gasoline Mild Hybrid",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 5.7,
+        "Engine Capacity (cc)": 5654,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "8-speed automatic",
+        "Seats": 8
+    },
+    {
+        "Year of Manufacture": 2022,
+        "Make": "JEEP",
+        "Model": "WAGONEER",
+        "Trim Level": "SERIES II",
+        "Origin Code": "US",
+        "HDV": 70995,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Gasoline Mild Hybrid",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 5.7,
+        "Engine Capacity (cc)": 5654,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "8-speed automatic",
+        "Seats": 8
+    }
+]

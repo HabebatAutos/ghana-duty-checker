@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "LEXUS",
+        "Model": "LX500D",
+        "Trim Level": "Standard",
+        "Origin Code": "AE",
+        "HDV": 99515,
+        "Currency": "USD",
+        "HS Code": 870333,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 3.3,
+        "Engine Capacity (cc)": 3346,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "10-Speed Direct Shift Automatic",
+        "Seats": 7
+    }
+]

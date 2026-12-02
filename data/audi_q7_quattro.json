@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "AUDI",
+        "Model": "Q7 QUATTRO",
+        "Trim Level": "PRESTIGE",
+        "Origin Code": "US",
+        "HDV": 65400,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 7
+    },
+    {
+        "Year of Manufacture": 2012,
+        "Make": "AUDI",
+        "Model": "Q7 QUATTRO",
+        "Trim Level": "Premium Plus",
+        "Origin Code": "US",
+        "HDV": 52550,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 7
+    }
+]

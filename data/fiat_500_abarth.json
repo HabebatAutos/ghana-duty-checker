@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "FIAT",
+        "Model": "500 ABARTH",
+        "Trim Level": "ABARTH",
+        "Origin Code": "US",
+        "HDV": 22495,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1368,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-speed manual",
+        "Seats": 4
+    }
+]

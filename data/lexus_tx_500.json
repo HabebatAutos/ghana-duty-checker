@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "LEXUS",
+        "Model": "TX 500",
+        "Trim Level": "F SPORT Performance Premium",
+        "Origin Code": "US",
+        "HDV": 68000,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2393,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Automatic",
+        "Seats": 6
+    },
+    {
+        "Year of Manufacture": 2024,
+        "Make": "LEXUS",
+        "Model": "TX 500",
+        "Trim Level": "E SPORT",
+        "Origin Code": "CA",
+        "HDV": 71300,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2393,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Automatic",
+        "Seats": 6
+    }
+]

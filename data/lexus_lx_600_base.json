@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "LEXUS",
+        "Model": "LX 600 BASE",
+        "Trim Level": "4-DOOR 5 SEATS",
+        "Origin Code": "US",
+        "HDV": 101000,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 3.4,
+        "Engine Capacity (cc)": 3445,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "10-Speed Direct Shift Automatic",
+        "Seats": 5
+    }
+]

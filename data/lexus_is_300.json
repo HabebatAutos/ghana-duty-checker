@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "LEXUS",
+        "Model": "IS 300",
+        "Trim Level": "AWD",
+        "Origin Code": "US",
+        "HDV": 45550,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3.5,
+        "Engine Capacity (cc)": 3456,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2018,
+        "Make": "LEXUS",
+        "Model": "IS 300",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 38210,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-Speed Automatic",
+        "Seats": 5
+    }
+]

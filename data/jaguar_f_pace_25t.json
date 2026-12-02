@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "JAGUAR",
+        "Model": "F-PACE 25t",
+        "Trim Level": "PREMIUM",
+        "Origin Code": "US",
+        "HDV": 44775,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1997,
+        "Cylinders": 4,
+        "Turbo": "Turbocharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2020,
+        "Make": "JAGUAR",
+        "Model": "F-PACE 25T",
+        "Trim Level": "R-Sport",
+        "Origin Code": "US",
+        "HDV": 56500,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1997,
+        "Cylinders": 4,
+        "Turbo": "Turbocharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

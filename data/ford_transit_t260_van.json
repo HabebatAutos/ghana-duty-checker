@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "FORD",
+        "Model": "TRANSIT T260 VAN",
+        "Trim Level": "Base",
+        "Origin Code": "DE",
+        "HDV": 16482.69,
+        "Currency": "EUR",
+        "HS Code": 8704212000,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.2,
+        "Engine Capacity (cc)": 2200,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

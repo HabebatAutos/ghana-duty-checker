@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "LEXUS",
+        "Model": "IS 200T",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 37825,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-Speed Automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2016,
+        "Make": "LEXUS",
+        "Model": "IS 200T",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 37325,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-Speed Automatic",
+        "Seats": 5
+    }
+]

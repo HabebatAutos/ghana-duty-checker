@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "LEXUS",
+        "Model": "IS 250C",
+        "Trim Level": "CONVERTIBLE IS 250C",
+        "Origin Code": "US",
+        "HDV": 42710,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2.5,
+        "Engine Capacity (cc)": 2499,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 4
+    }
+]

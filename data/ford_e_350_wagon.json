@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FORD",
+        "Model": "E-350 WAGON",
+        "Trim Level": "XL",
+        "Origin Code": "US",
+        "HDV": 34045,
+        "Currency": "USD",
+        "HS Code": 8702902100,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5.4,
+        "Engine Capacity (cc)": 5400,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 12
+    },
+    {
+        "Year of Manufacture": 2013,
+        "Make": "FORD",
+        "Model": "E-350 WAGON",
+        "Trim Level": "XLT",
+        "Origin Code": "US",
+        "HDV": 36545,
+        "Currency": "USD",
+        "HS Code": 8702102100,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5.4,
+        "Engine Capacity (cc)": 5400,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 12
+    }
+]

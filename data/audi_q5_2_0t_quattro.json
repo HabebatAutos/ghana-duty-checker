@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "AUDI",
+        "Model": "Q5 2.0T QUATTRO",
+        "Trim Level": "PREMIUM",
+        "Origin Code": "US",
+        "HDV": 41500,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1984,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed S tronic",
+        "Seats": 5
+    }
+]
