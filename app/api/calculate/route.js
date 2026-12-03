@@ -961,9 +961,17 @@ async function fetchMsrpLineup(year, make, model, origin, userEngine = '', userB
         // creating a duplicate card.
         const specs = extractSpecs(row);
         const baseKey = `${cleanTrim}::${hdv}::${rowOriginCode}`;
+        const rowBody = String(row.body_style || row['Body Style'] || '').trim().toUpperCase();
+        // Spec-bearing rows merge only when EVERY field matches (specs, body
+        // style and HS code). Rows that differ in anything, including HS code
+        // alone, stay as separate cards so each keeps its own duty rate.
+        // A spec-less row (the PRESET_DATA copy) joins an existing spec-bearing
+        // group for the same trim/price/origin; otherwise it is keyed by HS
+        // code too.
         const dedupKey = specs
-          ? `${baseKey}::${specs.fuel || ''}::${specs.engineL || ''}`
-          : (Object.keys(uniqueVariants).find(k => k === baseKey || k.startsWith(`${baseKey}::`)) || baseKey);
+          ? `${baseKey}::${JSON.stringify(specs)}::${rowBody}::${rowHsCode}`
+          : (Object.keys(uniqueVariants).find(k => uniqueVariants[k].specs && uniqueVariants[k].baseKey === baseKey)
+              || `${baseKey}::nospec::${rowHsCode}`);
 
         if (!uniqueVariants[dedupKey]) {
           uniqueVariants[dedupKey] = {

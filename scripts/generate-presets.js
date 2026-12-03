@@ -122,7 +122,6 @@ try {
   console.log(`[INFO] Found ${files.length} JSON files. Commencing precise extraction...\n`);
 
   const presets = [];
-  const seenKeys = new Set();
   const fileSummary = [];
 
   for (const file of files) {
@@ -191,26 +190,21 @@ try {
           const hsCode = hsDigitsOnly.length >= 6 ? hsDigitsOnly.slice(0, 6) : '';
 
           if (year && !isNaN(Number(year)) && make && model && !isNaN(numericHdv) && numericHdv > 0) {
-            // Price is part of the key: two records with the same trim and
-            // origin but different HDV are genuinely different variants and
-            // must both reach the registry (the route also keeps them apart).
-            const dedupKey = `${make}|${model}|${year}|${trimLevel}|${mappedOrigin}|${numericHdv}`.toUpperCase();
-            if (!seenKeys.has(dedupKey)) {
-              seenKeys.add(dedupKey);
-              presets.push({
-                year: year,
-                make: make,
-                model: model,
-                trim: trimLevel === 'NIL' || trimLevel === 'NILL' ? '' : trimLevel,
-                engine: "",
-                bodyType: String(rawBody).trim() || "Sedan",
-                origin: mappedOrigin,
-                hdv: numericHdv,
-                currency: currency,
-                hsCode: hsCode
-              });
-              fileAddedCount++;
-            }
+            // No deduplication here: the workbooks were already de-duplicated
+            // before conversion, so every valid row becomes one preset.
+            presets.push({
+              year: year,
+              make: make,
+              model: model,
+              trim: trimLevel === 'NIL' || trimLevel === 'NILL' ? '' : trimLevel,
+              engine: "",
+              bodyType: String(rawBody).trim() || "Sedan",
+              origin: mappedOrigin,
+              hdv: numericHdv,
+              currency: currency,
+              hsCode: hsCode
+            });
+            fileAddedCount++;
           }
         } catch (rowErr) {
           // Ignore bad single rows
