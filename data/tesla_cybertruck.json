@@ -9,14 +9,14 @@
         "Currency": "USD",
         "HS Code": 870460,
         "Body Style": "Pickup truck",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2024,
@@ -28,14 +28,14 @@
         "Currency": "USD",
         "HS Code": 870460,
         "Body Style": "Pickup truck",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2024,
@@ -47,14 +47,14 @@
         "Currency": "USD",
         "HS Code": 870460,
         "Body Style": "Pickup truck",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2024,
@@ -66,14 +66,14 @@
         "Currency": "USD",
         "HS Code": 870460,
         "Body Style": "Pickup truck",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2024,
@@ -85,14 +85,14 @@
         "Currency": "USD",
         "HS Code": 870460,
         "Body Style": "Pickup truck",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2024,
@@ -104,13 +104,13 @@
         "Currency": "USD",
         "HS Code": 870460,
         "Body Style": "Pickup truck",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     }
 ]

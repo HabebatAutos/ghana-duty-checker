@@ -9,14 +9,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2025,
@@ -28,14 +28,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2023,
@@ -47,14 +47,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2023,
@@ -66,14 +66,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2023,
@@ -85,14 +85,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2022,
@@ -104,14 +104,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2022,
@@ -123,14 +123,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2021,
@@ -142,14 +142,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2021,
@@ -161,14 +161,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2020,
@@ -180,14 +180,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2020,
@@ -199,14 +199,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2020,
@@ -218,14 +218,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2020,
@@ -237,14 +237,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2020,
@@ -256,14 +256,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2019,
@@ -275,14 +275,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2019,
@@ -294,14 +294,14 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     },
     {
         "Year of Manufacture": 2018,
@@ -313,13 +313,13 @@
         "Currency": "USD",
         "HS Code": 870380,
         "Body Style": "Sedan",
-        "Fuel Type": null,
-        "Drivetrain": null,
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
         "Engine Capacity (L)": null,
         "Engine Capacity (cc)": null,
         "Cylinders": null,
         "Turbo": null,
-        "Transmission": null,
-        "Seats": null
+        "Transmission": "Single-speed fixed-gear reduction transmission",
+        "Seats": 5
     }
 ]
