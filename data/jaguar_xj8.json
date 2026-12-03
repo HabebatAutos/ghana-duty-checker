@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "JAGUAR",
+        "Model": "XJ8",
+        "Trim Level": "5.0 V8 Naturally Aspirated",
+        "Origin Code": "US",
+        "HDV": 80700,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5,
+        "Engine Capacity (cc)": 5000,
+        "Cylinders": 8,
+        "Turbo": "Naturally Aspirated",
+        "Transmission": "6-speed automatic",
+        "Seats": 5
+    }
+]

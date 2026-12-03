@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "RENAULT",
+        "Model": "ZOE",
+        "Trim Level": "Z.E. R240 22 kWh",
+        "Origin Code": "BE",
+        "HDV": 17415,
+        "Currency": "EUR",
+        "HS Code": 870380,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Electric",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": null,
+        "Engine Capacity (cc)": null,
+        "Cylinders": null,
+        "Turbo": null,
+        "Transmission": "Single-speed automatic reduction gear",
+        "Seats": 5
+    }
+]

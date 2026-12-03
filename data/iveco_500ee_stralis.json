@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "IVECO",
+        "Model": "500EE STRALIS",
+        "Trim Level": "500EE",
+        "Origin Code": "ITALY",
+        "HDV": 67000,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 12.88,
+        "Engine Capacity (cc)": 12882,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    }
+]

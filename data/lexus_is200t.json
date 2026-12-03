@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "LEXUS",
+        "Model": "IS200T",
+        "Trim Level": "Base",
+        "Origin Code": "AE",
+        "HDV": 32394.88,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-Speed Automatic",
+        "Seats": 5
+    }
+]

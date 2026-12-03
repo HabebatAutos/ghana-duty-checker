@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "LEXUS",
+        "Model": "UX 200",
+        "Trim Level": "F SPORT",
+        "Origin Code": "GB",
+        "HDV": 34000,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1987,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT",
+        "Seats": 5
+    }
+]

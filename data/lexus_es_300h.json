@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "LEXUS",
+        "Model": "ES 300H",
+        "Trim Level": "ULTRA LUXURY",
+        "Origin Code": "US",
+        "HDV": 52330,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "Sedan",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.5,
+        "Engine Capacity (cc)": 2487,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "eCVT",
+        "Seats": 5
+    }
+]

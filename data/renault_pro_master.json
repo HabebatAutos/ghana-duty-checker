@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "RENAULT",
+        "Model": "PRO MASTER",
+        "Trim Level": "Master Pro 2.3 dCi panel van (designation inferred)",
+        "Origin Code": "BE",
+        "HDV": 18606,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.298,
+        "Engine Capacity (cc)": 2298,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "DAEWOO",
+        "Model": "FX116",
+        "Trim Level": "FX116 Cruising Arrow",
+        "Origin Code": "KR",
+        "HDV": 50000,
+        "Currency": "USD",
+        "HS Code": 870210,
+        "Body Style": "Bus",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 7.6,
+        "Engine Capacity (cc)": 7640,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 45
+    }
+]

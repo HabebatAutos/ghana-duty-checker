@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2025,
+        "Make": "AUDI",
+        "Model": "S5 QUATTRO",
+        "Trim Level": "PREMIUM TFS1",
+        "Origin Code": "CA",
+        "HDV": 62700,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Coupe",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "7-speed S tronic",
+        "Seats": 4
+    }
+]

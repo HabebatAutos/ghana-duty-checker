@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "AUDI",
+        "Model": "A8L",
+        "Trim Level": "QUATTRO",
+        "Origin Code": "DE",
+        "HDV": 53654.4,
+        "Currency": "EUR",
+        "HS Code": 870324,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 4,
+        "Engine Capacity (cc)": 3996,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 5
+    }
+]

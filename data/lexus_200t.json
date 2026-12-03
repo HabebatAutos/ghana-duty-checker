@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "LEXUS",
+        "Model": "200t",
+        "Trim Level": "SPORT",
+        "Origin Code": "CA",
+        "HDV": 36265,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    }
+]

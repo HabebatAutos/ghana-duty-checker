@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "RENAULT",
+        "Model": "MIDLUM 220 DXI",
+        "Trim Level": "Midlum 220 DXi5",
+        "Origin Code": "NL",
+        "HDV": 35000,
+        "Currency": "EUR",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4x2 (RWD)",
+        "Engine Capacity (L)": 4.764,
+        "Engine Capacity (cc)": 4764,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 2
+    }
+]

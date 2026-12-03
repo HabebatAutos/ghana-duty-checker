@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "RENAULT",
+        "Model": "KADJAR",
+        "Trim Level": "1.3 TCe 140",
+        "Origin Code": "NL",
+        "HDV": 21294.9,
+        "Currency": "EUR",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.333,
+        "Engine Capacity (cc)": 1333,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2019,
+        "Make": "RENAULT",
+        "Model": "KADJAR",
+        "Trim Level": "1.3 TCe 140",
+        "Origin Code": "NL",
+        "HDV": 21294.9,
+        "Currency": "EUR",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.333,
+        "Engine Capacity (cc)": 1333,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 5
+    }
+]

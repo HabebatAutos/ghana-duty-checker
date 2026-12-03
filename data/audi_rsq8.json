@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "AUDI",
+        "Model": "RSQ8",
+        "Trim Level": "4.0 TFSI quattro",
+        "Origin Code": "DE",
+        "HDV": 83997,
+        "Currency": "EUR",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 4,
+        "Engine Capacity (cc)": 3996,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2023,
+        "Make": "AUDI",
+        "Model": "RSQ8",
+        "Trim Level": "4.0T quattro",
+        "Origin Code": "US",
+        "HDV": 52226.88,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 4,
+        "Engine Capacity (cc)": 3996,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 5
+    }
+]

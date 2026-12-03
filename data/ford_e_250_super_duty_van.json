@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FORD",
+        "Model": "E-250 SUPER DUTY VAN",
+        "Trim Level": "E-250 Cargo Van",
+        "Origin Code": "JP",
+        "HDV": 30355,
+        "Currency": "USD",
+        "HS Code": 8704312000,
+        "Body Style": "Cargo Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5.4,
+        "Engine Capacity (cc)": 5408,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 2
+    }
+]

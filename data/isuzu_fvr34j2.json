@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "ISUZU",
+        "Model": "FVR34J2",
+        "Trim Level": "FVR34J2",
+        "Origin Code": "CN",
+        "HDV": 24252,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 7.8,
+        "Engine Capacity (cc)": 7790,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

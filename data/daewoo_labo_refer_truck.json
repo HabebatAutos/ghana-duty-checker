@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "DAEWOO",
+        "Model": "LABO REFER TRUCK",
+        "Trim Level": "Standard Cab",
+        "Origin Code": "KR",
+        "HDV": 12667,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Pickup",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 0.8,
+        "Engine Capacity (cc)": 796,
+        "Cylinders": 3,
+        "Turbo": "No",
+        "Transmission": "5-Speed Manual",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "FORD",
+        "Model": "TRANSIT 250",
+        "Trim Level": "XL",
+        "Origin Code": "US",
+        "HDV": 30685,
+        "Currency": "USD",
+        "HS Code": 8704312000,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3.7,
+        "Engine Capacity (cc)": 3700,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "LEXUS",
+        "Model": "NX 300 F",
+        "Trim Level": "SPORT",
+        "Origin Code": "US",
+        "HDV": 40250,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    }
+]

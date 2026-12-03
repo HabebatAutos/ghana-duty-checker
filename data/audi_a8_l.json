@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "AUDI",
+        "Model": "A8 L",
+        "Trim Level": "QUATTRO",
+        "Origin Code": "US",
+        "HDV": 83800,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol mild hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 5
+    }
+]

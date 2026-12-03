@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "JAGUAR",
+        "Model": "X J",
+        "Trim Level": "3.0 V6 Supercharged",
+        "Origin Code": "GB",
+        "HDV": 84361.5,
+        "Currency": "EUR",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Supercharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2014,
+        "Make": "JAGUAR",
+        "Model": "X J",
+        "Trim Level": "X J",
+        "Origin Code": "US",
+        "HDV": 77700,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Supercharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

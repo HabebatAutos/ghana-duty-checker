@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "DAEWOO",
+        "Model": "FX120",
+        "Trim Level": "FX120",
+        "Origin Code": "KR",
+        "HDV": 80000,
+        "Currency": "USD",
+        "HS Code": 870220,
+        "Body Style": "Bus",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 11.1,
+        "Engine Capacity (cc)": 11051,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 49
+    }
+]

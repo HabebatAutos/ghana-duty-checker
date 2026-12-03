@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "FIAT",
+        "Model": "500L EASY",
+        "Trim Level": "EASY",
+        "Origin Code": "US",
+        "HDV": 20195,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "MPV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1368,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual (6-speed DDCT optional)",
+        "Seats": 5
+    }
+]

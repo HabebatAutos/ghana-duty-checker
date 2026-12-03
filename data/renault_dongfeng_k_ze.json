@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "RENAULT",
+        "Model": "DONGFENG K-ZE",
+        "Trim Level": "e智型",
+        "Origin Code": "CN",
+        "HDV": 90116,
+        "Currency": "CNY",
+        "HS Code": 870380,
+        "Body Style": "SUV",
+        "Fuel Type": "Electric",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": null,
+        "Engine Capacity (cc)": null,
+        "Cylinders": null,
+        "Turbo": null,
+        "Transmission": "Single-speed automatic reduction gear",
+        "Seats": 4
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "RENAULT",
+        "Model": "PREMIUM 270 DXI",
+        "Trim Level": "Premium 270 DXi7",
+        "Origin Code": "GB",
+        "HDV": 26730,
+        "Currency": "EUR",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4x2 (RWD)",
+        "Engine Capacity (L)": 7.2,
+        "Engine Capacity (cc)": 7200,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "12-speed manual",
+        "Seats": 2
+    }
+]

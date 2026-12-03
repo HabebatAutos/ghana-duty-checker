@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "LEXUS",
+        "Model": "LS 500",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 75000,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3.4,
+        "Engine Capacity (cc)": 3445,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "10-Speed Direct Shift Automatic",
+        "Seats": 5
+    }
+]

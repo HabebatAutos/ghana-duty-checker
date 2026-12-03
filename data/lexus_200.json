@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "LEXUS",
+        "Model": "200",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 29120,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.8,
+        "Engine Capacity (cc)": 1798,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "eCVT",
+        "Seats": 5
+    }
+]

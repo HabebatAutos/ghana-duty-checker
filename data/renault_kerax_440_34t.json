@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "RENAULT",
+        "Model": "KERAX 440.34T",
+        "Trim Level": "Kerax 440.34T DXi11 6x4",
+        "Origin Code": "BE",
+        "HDV": 80556,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "6x4",
+        "Engine Capacity (L)": 10.837,
+        "Engine Capacity (cc)": 10837,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "12-speed manual",
+        "Seats": 2
+    }
+]

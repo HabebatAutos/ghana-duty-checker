@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "DODGE",
+        "Model": "RAM PROMASTER 3500",
+        "Trim Level": "BASE CARGO VAN",
+        "Origin Code": "US",
+        "HDV": 35350,
+        "Currency": "USD",
+        "HS Code": 870431,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 3.6,
+        "Engine Capacity (cc)": 3604,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 2
+    }
+]

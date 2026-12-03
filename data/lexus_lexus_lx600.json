@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2025,
+        "Make": "LEXUS",
+        "Model": "LEXUS LX600",
+        "Trim Level": "Base",
+        "Origin Code": "AE",
+        "HDV": 110000,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 3.4,
+        "Engine Capacity (cc)": 3445,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "10-Speed Direct Shift Automatic",
+        "Seats": 7
+    }
+]

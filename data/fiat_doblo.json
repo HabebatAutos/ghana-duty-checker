@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "FIAT",
+        "Model": "DOBLO",
+        "Trim Level": "1.3 MultiJet 90",
+        "Origin Code": "NL",
+        "HDV": 15267,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.3,
+        "Engine Capacity (cc)": 1248,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-speed manual",
+        "Seats": 2
+    },
+    {
+        "Year of Manufacture": 2014,
+        "Make": "FIAT",
+        "Model": "DOBLO",
+        "Trim Level": "1.3 MultiJet 90",
+        "Origin Code": "NL",
+        "HDV": 9196,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.3,
+        "Engine Capacity (cc)": 1248,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-speed manual",
+        "Seats": 2
+    }
+]

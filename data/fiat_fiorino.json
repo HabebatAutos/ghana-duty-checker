@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FIAT",
+        "Model": "FIORINO",
+        "Trim Level": "1.4 8V Fire",
+        "Origin Code": "NL",
+        "HDV": 10611,
+        "Currency": "EUR",
+        "HS Code": 870431,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1360,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-speed manual",
+        "Seats": 2
+    }
+]

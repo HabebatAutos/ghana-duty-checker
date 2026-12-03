@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "FORD",
+        "Model": "4143D 8X4",
+        "Trim Level": "NIL",
+        "Origin Code": "TR",
+        "HDV": 65000,
+        "Currency": "USD",
+        "HS Code": 8704232000,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "8x4",
+        "Engine Capacity (L)": 12.7,
+        "Engine Capacity (cc)": 12700,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "16-speed manual",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "JAGUAR",
+        "Model": "XE 25T",
+        "Trim Level": "PREMIUM",
+        "Origin Code": "US",
+        "HDV": 37500,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Turbocharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

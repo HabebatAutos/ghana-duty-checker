@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "IVECO",
+        "Model": "TRAKKER 360",
+        "Trim Level": "NIL",
+        "Origin Code": "NL",
+        "HDV": 45000,
+        "Currency": "EUR",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 8.709,
+        "Engine Capacity (cc)": 8709,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Manual 16-speed",
+        "Seats": 2
+    }
+]

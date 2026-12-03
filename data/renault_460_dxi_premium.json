@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "RENAULT",
+        "Model": "460 DXI PREMIUM",
+        "Trim Level": "NIL",
+        "Origin Code": "CN",
+        "HDV": 50125,
+        "Currency": "EUR",
+        "HS Code": 870423,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "4x2 (rear-wheel drive)",
+        "Engine Capacity (L)": 12.8,
+        "Engine Capacity (cc)": 12800,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "12-speed automated manual",
+        "Seats": 2
+    }
+]

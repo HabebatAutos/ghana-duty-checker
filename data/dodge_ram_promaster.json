@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "DODGE",
+        "Model": "RAM PROMASTER",
+        "Trim Level": "2500 Base 159 WB",
+        "Origin Code": "US",
+        "HDV": 34195,
+        "Currency": "USD",
+        "HS Code": 870431,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 3.6,
+        "Engine Capacity (cc)": 3604,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 2
+    }
+]

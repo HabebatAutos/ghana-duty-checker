@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "IVECO",
+        "Model": "AT410T42H",
+        "Trim Level": "NIL",
+        "Origin Code": "BE",
+        "HDV": 67480,
+        "Currency": "EUR",
+        "HS Code": 870423,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (8x4)",
+        "Engine Capacity (L)": 12.882,
+        "Engine Capacity (cc)": 12882,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Manual 16-speed",
+        "Seats": 2
+    }
+]

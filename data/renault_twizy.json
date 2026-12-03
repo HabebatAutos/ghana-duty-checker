@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "RENAULT",
+        "Model": "TWIZY",
+        "Trim Level": "Twizy 80 electric",
+        "Origin Code": "BE",
+        "HDV": 3120,
+        "Currency": "EUR",
+        "HS Code": 870380,
+        "Body Style": "Electric quadricycle",
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": null,
+        "Engine Capacity (cc)": null,
+        "Cylinders": null,
+        "Turbo": null,
+        "Transmission": "Single-speed reduction gear",
+        "Seats": 2
+    },
+    {
+        "Year of Manufacture": 2018,
+        "Make": "RENAULT",
+        "Model": "Twizy",
+        "Trim Level": "Intens",
+        "Origin Code": "KR",
+        "HDV": 5529,
+        "Currency": "USD",
+        "HS Code": 870380,
+        "Body Style": "Electric quadricycle",
+        "Fuel Type": "Electric",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": null,
+        "Engine Capacity (cc)": null,
+        "Cylinders": null,
+        "Turbo": null,
+        "Transmission": "Single-speed automatic electric reduction drive",
+        "Seats": 2
+    }
+]

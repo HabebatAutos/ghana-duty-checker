@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2011,
+        "Make": "DAEWOO",
+        "Model": "460",
+        "Trim Level": "460 Standard Cab",
+        "Origin Code": "KR",
+        "HDV": 50125,
+        "Currency": "USD",
+        "HS Code": 870121,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 11,
+        "Engine Capacity (cc)": 10964,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

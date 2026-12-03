@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "RENAULT",
+        "Model": "TRAFIC",
+        "Trim Level": "1.6 dCi panel van",
+        "Origin Code": "AE",
+        "HDV": 27713.73,
+        "Currency": "USD",
+        "HS Code": 870290,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.598,
+        "Engine Capacity (cc)": 1598,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    },
+    {
+        "Year of Manufacture": 2013,
+        "Make": "RENAULT",
+        "Model": "TRAFIC",
+        "Trim Level": "2.0 dCi panel van",
+        "Origin Code": "BE",
+        "HDV": 12350,
+        "Currency": "EUR",
+        "HS Code": 870390,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.996,
+        "Engine Capacity (cc)": 1996,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

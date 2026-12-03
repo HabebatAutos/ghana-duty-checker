@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "LEXUS",
+        "Model": "C300",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 39360,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 3.5,
+        "Engine Capacity (cc)": 3456,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    }
+]

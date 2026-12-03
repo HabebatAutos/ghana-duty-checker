@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2010,
+        "Make": "DAEWOO",
+        "Model": "6.5TON",
+        "Trim Level": "6.5-Ton Standard Cab",
+        "Origin Code": "KR",
+        "HDV": 27369,
+        "Currency": "USD",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 7.6,
+        "Engine Capacity (cc)": 7640,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "AUDI",
+        "Model": "Q3 QUATTRO",
+        "Trim Level": "PREMIUM PLUS",
+        "Origin Code": "US",
+        "HDV": 37300,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1984,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 5
+    }
+]

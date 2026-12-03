@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "FIAT",
+        "Model": "IVECO",
+        "Trim Level": "Daily 2.3 MultiJet (probable)",
+        "Origin Code": "ITALY",
+        "HDV": 21350.79,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2.3,
+        "Engine Capacity (cc)": 2287,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

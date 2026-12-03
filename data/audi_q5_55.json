@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "AUDI",
+        "Model": "Q5 55",
+        "Trim Level": "FS LINE",
+        "Origin Code": "DE",
+        "HDV": 35294.13,
+        "Currency": "EUR",
+        "HS Code": 870360,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol plug-in hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1984,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed S tronic",
+        "Seats": 5
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "AUDI",
+        "Model": "RS7",
+        "Trim Level": "QUATTRO",
+        "Origin Code": "US",
+        "HDV": 114000,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "Sportback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 4,
+        "Engine Capacity (cc)": 3996,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 4
+    }
+]

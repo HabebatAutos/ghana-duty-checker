@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "FORD",
+        "Model": "TERRITORY",
+        "Trim Level": "1.5T EcoBoost 145 2WD Premium Leading Type",
+        "Origin Code": "CN",
+        "HDV": 18500,
+        "Currency": "USD",
+        "HS Code": 8703232000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1490,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "CVT",
+        "Seats": 5
+    }
+]

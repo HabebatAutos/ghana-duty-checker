@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "RENAULT",
+        "Model": "SAMSUNG",
+        "Trim Level": "SE",
+        "Origin Code": "KR",
+        "HDV": 15863,
+        "Currency": "USD",
+        "HS Code": 870332,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.461,
+        "Engine Capacity (cc)": 1461,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed dual-clutch automatic (EDC)",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2014,
+        "Make": "RENAULT",
+        "Model": "SAMSUNG",
+        "Trim Level": "RE",
+        "Origin Code": "KR",
+        "HDV": 20635,
+        "Currency": "USD",
+        "HS Code": 870331,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.461,
+        "Engine Capacity (cc)": 1461,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed dual-clutch automatic (EDC)",
+        "Seats": 5
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "IVECO",
+        "Model": "EUROCARGO 80E18",
+        "Trim Level": "80E18 Tector 4x2",
+        "Origin Code": "DE",
+        "HDV": 33200,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 5.88,
+        "Engine Capacity (cc)": 5880,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Manual 6-speed",
+        "Seats": 3
+    }
+]

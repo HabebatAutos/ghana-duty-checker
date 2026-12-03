@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "IVECO",
+        "Model": "LEONCINO DL50Y12",
+        "Trim Level": "NIL",
+        "Origin Code": "AE",
+        "HDV": 9150,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 2.798,
+        "Engine Capacity (cc)": 2798,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Manual 5-speed",
+        "Seats": 3
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "RENAULT",
+        "Model": "PCX",
+        "Trim Level": "N/A (no separate factory trim)",
+        "Origin Code": "KR",
+        "HDV": 500,
+        "Currency": "USD",
+        "HS Code": 871190,
+        "Body Style": "Scooter",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 0.125,
+        "Engine Capacity (cc)": 125,
+        "Cylinders": 1,
+        "Turbo": "No",
+        "Transmission": "Automatic CVT (Honda V-Matic)",
+        "Seats": 2
+    }
+]

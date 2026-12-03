@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "LEXUS",
+        "Model": "UX250",
+        "Trim Level": "UX250H",
+        "Origin Code": "CA",
+        "HDV": 34500,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1987,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT",
+        "Seats": 5
+    }
+]

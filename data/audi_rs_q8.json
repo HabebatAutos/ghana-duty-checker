@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "AUDI",
+        "Model": "RS Q8",
+        "Trim Level": "4.0 TFSI quattro",
+        "Origin Code": "CA",
+        "HDV": 114500,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 4,
+        "Engine Capacity (cc)": 3996,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "8-speed Tiptronic automatic",
+        "Seats": 5
+    }
+]

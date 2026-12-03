@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "LEXUS",
+        "Model": "LC500",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 101200,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "Coupe",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5,
+        "Engine Capacity (cc)": 4969,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "10-Speed Direct Shift Automatic",
+        "Seats": 4
+    },
+    {
+        "Year of Manufacture": 2018,
+        "Make": "LEXUS",
+        "Model": "LC500",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 92000,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "Coupe",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5,
+        "Engine Capacity (cc)": 4969,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "10-Speed Direct Shift Automatic",
+        "Seats": 4
+    }
+]

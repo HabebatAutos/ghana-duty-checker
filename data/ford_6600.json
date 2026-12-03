@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FORD",
+        "Model": 6600,
+        "Trim Level": "NIL",
+        "Origin Code": "US",
+        "HDV": 12000,
+        "Currency": "USD",
+        "HS Code": 8701919000,
+        "Body Style": "Tractor",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "2WD",
+        "Engine Capacity (L)": 4.2,
+        "Engine Capacity (cc)": 4200,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "8-speed manual",
+        "Seats": 1
+    }
+]

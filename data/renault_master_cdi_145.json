@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "RENAULT",
+        "Model": "Master CDI 145",
+        "Trim Level": "2.3 dCi 145 panel van",
+        "Origin Code": "US",
+        "HDV": 30000,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.298,
+        "Engine Capacity (cc)": 2298,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

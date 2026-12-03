@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "AUDI",
+        "Model": "ETRON QUATTRO PRESTIGE",
+        "Trim Level": "PRESTIGE QUATTRO",
+        "Origin Code": "CA",
+        "HDV": 65900,
+        "Currency": "USD",
+        "HS Code": 870380,
+        "Body Style": "SUV",
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 0,
+        "Engine Capacity (cc)": 0,
+        "Cylinders": 0,
+        "Turbo": null,
+        "Transmission": "Single-speed automatic",
+        "Seats": 5
+    }
+]

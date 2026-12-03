@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "DAEWOO",
+        "Model": "COUNTY",
+        "Trim Level": "County 130",
+        "Origin Code": "KR",
+        "HDV": 24551,
+        "Currency": "USD",
+        "HS Code": 870210,
+        "Body Style": "Bus",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3.9,
+        "Engine Capacity (cc)": 3933,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-Speed Manual",
+        "Seats": 25
+    }
+]

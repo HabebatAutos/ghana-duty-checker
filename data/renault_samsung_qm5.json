@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "RENAULT",
+        "Model": "SAMSUNG QM5",
+        "Trim Level": "LE",
+        "Origin Code": "KR",
+        "HDV": 21746,
+        "Currency": "USD",
+        "HS Code": 870332,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.995,
+        "Engine Capacity (cc)": 1995,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed automatic",
+        "Seats": 5
+    }
+]

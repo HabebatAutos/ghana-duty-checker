@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "AUDI",
+        "Model": "A3",
+        "Trim Level": "1.8 TFSI Premium",
+        "Origin Code": "US",
+        "HDV": 29900,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.8,
+        "Engine Capacity (cc)": 1798,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed S tronic",
+        "Seats": 5
+    }
+]

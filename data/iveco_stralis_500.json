@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "IVECO",
+        "Model": "STRALIS 500",
+        "Trim Level": "Stralis 500 4x2 tractor",
+        "Origin Code": "BE",
+        "HDV": 70000,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 12.88,
+        "Engine Capacity (cc)": 12882,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    }
+]

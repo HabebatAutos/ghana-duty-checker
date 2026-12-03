@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "IVECO",
+        "Model": "STRALIS 330",
+        "Trim Level": "NL",
+        "Origin Code": "GB",
+        "HDV": 38400,
+        "Currency": "EUR",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 7.79,
+        "Engine Capacity (cc)": 7790,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    }
+]

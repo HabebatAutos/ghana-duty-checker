@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "FORD",
+        "Model": "F-750",
+        "Trim Level": "XL",
+        "Origin Code": "US",
+        "HDV": 0,
+        "Currency": "USD",
+        "HS Code": 8704222000,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 6.7,
+        "Engine Capacity (cc)": 6700,
+        "Cylinders": 8,
+        "Turbo": "Yes",
+        "Transmission": "6-speed automatic",
+        "Seats": 2
+    }
+]

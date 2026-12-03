@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2015,
+        "Make": "FIAT",
+        "Model": "JC",
+        "Trim Level": "Freemont 2.0 MultiJet (probable)",
+        "Origin Code": "BE",
+        "HDV": 22509.9,
+        "Currency": "EUR",
+        "HS Code": 870332,
+        "Body Style": "SUV",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1956,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 7
+    }
+]

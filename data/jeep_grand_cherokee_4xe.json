@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "JEEP",
+        "Model": "GRAND CHEROKEE 4XE",
+        "Trim Level": "SUMMIT",
+        "Origin Code": "US",
+        "HDV": 74670,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1995,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

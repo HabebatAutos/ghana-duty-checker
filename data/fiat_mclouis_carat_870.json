@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "FIAT",
+        "Model": "MCLOUIS CARAT 870",
+        "Trim Level": "McLouis Carat 870 on Fiat Ducato 2.2 MultiJet 140",
+        "Origin Code": "BE",
+        "HDV": 25022.52,
+        "Currency": "EUR",
+        "HS Code": 870332,
+        "Body Style": "Motorhome",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.2,
+        "Engine Capacity (cc)": 2184,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 4
+    }
+]

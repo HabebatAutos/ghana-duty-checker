@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "DODGE",
+        "Model": "RAM 1200 HIGH RIDE",
+        "Trim Level": "GLX",
+        "Origin Code": "US",
+        "HDV": 34585.31,
+        "Currency": "EUR",
+        "HS Code": 870431,
+        "Body Style": "Pickup",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2351,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-speed manual",
+        "Seats": 5
+    }
+]

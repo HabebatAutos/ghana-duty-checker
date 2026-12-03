@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "DAEWOO",
+        "Model": "LESTAR BUS",
+        "Trim Level": "Lestar Royal Midi",
+        "Origin Code": "KR",
+        "HDV": 25778.55,
+        "Currency": "USD",
+        "HS Code": 870210,
+        "Body Style": "Bus",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 7.6,
+        "Engine Capacity (cc)": 7640,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 30
+    }
+]

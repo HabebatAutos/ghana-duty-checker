@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "DAEWOO",
+        "Model": "PRIMA",
+        "Trim Level": "Prima 6x4 Tractor",
+        "Origin Code": "KR",
+        "HDV": 27955,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "6x4",
+        "Engine Capacity (L)": 11,
+        "Engine Capacity (cc)": 10964,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

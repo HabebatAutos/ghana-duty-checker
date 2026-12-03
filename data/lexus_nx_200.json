@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "LEXUS",
+        "Model": "NX 200",
+        "Trim Level": "Base",
+        "Origin Code": "US",
+        "HDV": 7086971.97,
+        "Currency": "JPY",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1987,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "Direct Shift-CVT",
+        "Seats": 5
+    }
+]

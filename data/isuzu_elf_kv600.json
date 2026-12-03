@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "ISUZU",
+        "Model": "ELF KV600",
+        "Trim Level": "ELF KV600",
+        "Origin Code": "CN",
+        "HDV": 25000,
+        "Currency": "USD",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2999,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-Speed Manual",
+        "Seats": 2
+    }
+]

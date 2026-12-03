@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "RENAULT",
+        "Model": "CAPTUR",
+        "Trim Level": "1.2 TCe 120",
+        "Origin Code": "NL",
+        "HDV": 14004.9,
+        "Currency": "EUR",
+        "HS Code": 870322,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.197,
+        "Engine Capacity (cc)": 1197,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed dual-clutch automatic (EDC)",
+        "Seats": 5
+    }
+]

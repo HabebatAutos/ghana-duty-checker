@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "IVECO",
+        "Model": "AS440S48TYPT",
+        "Trim Level": "AS440S48T/P 4x2 tractor",
+        "Origin Code": "BE",
+        "HDV": 87150,
+        "Currency": "EUR",
+        "HS Code": 870120,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 11.12,
+        "Engine Capacity (cc)": 11118,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "Automated manual 12-speed",
+        "Seats": 2
+    }
+]

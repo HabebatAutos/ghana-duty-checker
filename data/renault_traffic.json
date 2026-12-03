@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "RENAULT",
+        "Model": "TRAFFIC",
+        "Trim Level": "2.0 dCi panel van",
+        "Origin Code": "ITALY",
+        "HDV": 31712.31,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.996,
+        "Engine Capacity (cc)": 1996,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    },
+    {
+        "Year of Manufacture": 2012,
+        "Make": "RENAULT",
+        "Model": "TRAFFIC",
+        "Trim Level": "2.0 dCi panel van",
+        "Origin Code": "AE",
+        "HDV": 19240,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.996,
+        "Engine Capacity (cc)": 1996,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

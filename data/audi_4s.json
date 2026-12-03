@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "AUDI",
+        "Model": "4s",
+        "Trim Level": "R8 V10 5.2 FSI quattro",
+        "Origin Code": "US",
+        "HDV": 39100,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Coupe",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 5.2,
+        "Engine Capacity (cc)": 5204,
+        "Cylinders": 10,
+        "Turbo": "No",
+        "Transmission": "7-speed S tronic",
+        "Seats": 2
+    }
+]

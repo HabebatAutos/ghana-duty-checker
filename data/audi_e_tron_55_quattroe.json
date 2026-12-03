@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "AUDI",
+        "Model": "E-TRON 55 QUATTROE",
+        "Trim Level": "55 quattro electric",
+        "Origin Code": "DE",
+        "HDV": 77800.5,
+        "Currency": "EUR",
+        "HS Code": 870380,
+        "Body Style": "SUV",
+        "Fuel Type": "Electric",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 0,
+        "Engine Capacity (cc)": 0,
+        "Cylinders": 0,
+        "Turbo": null,
+        "Transmission": "Single-speed automatic",
+        "Seats": 5
+    }
+]

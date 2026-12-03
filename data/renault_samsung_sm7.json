@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "RENAULT",
+        "Model": "SAMSUNG SM7",
+        "Trim Level": "LE",
+        "Origin Code": "KR",
+        "HDV": 25650,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.495,
+        "Engine Capacity (cc)": 2495,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "6-speed automatic",
+        "Seats": 5
+    }
+]

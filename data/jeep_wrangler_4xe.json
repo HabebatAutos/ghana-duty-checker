@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "JEEP",
+        "Model": "WRANGLER 4XE",
+        "Trim Level": "RUBICON",
+        "Origin Code": "US",
+        "HDV": 60585,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1995,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2022,
+        "Make": "JEEP",
+        "Model": "WRANGLER 4XE",
+        "Trim Level": "RUBICON",
+        "Origin Code": "US",
+        "HDV": 56230,
+        "Currency": "USD",
+        "HS Code": 870360,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1995,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

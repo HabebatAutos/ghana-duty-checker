@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "RENAULT",
+        "Model": "PREMIUM",
+        "Trim Level": "USED RENAULT PREMIUM CONTAINER FRIGORIFIC TRUCK",
+        "Origin Code": "US",
+        "HDV": 40000,
+        "Currency": "EUR",
+        "HS Code": 870423,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "6x2",
+        "Engine Capacity (L)": 10.837,
+        "Engine Capacity (cc)": 10837,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "12-speed manual",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "LEXUS",
+        "Model": "RX570",
+        "Trim Level": "LX",
+        "Origin Code": "US",
+        "HDV": 91230,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 5.7,
+        "Engine Capacity (cc)": 5663,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "Automatic",
+        "Seats": 8
+    }
+]

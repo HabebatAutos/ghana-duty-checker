@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2019,
+        "Make": "IVECO",
+        "Model": "35-140",
+        "Trim Level": "Daily 35-140 2.3 HPI",
+        "Origin Code": "DE",
+        "HDV": 25000,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 2.287,
+        "Engine Capacity (cc)": 2287,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Manual 6-speed",
+        "Seats": 3
+    }
+]

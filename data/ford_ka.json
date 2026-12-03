@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "FORD",
+        "Model": "KA",
+        "Trim Level": "Studio",
+        "Origin Code": "ES",
+        "HDV": 7403.4,
+        "Currency": "EUR",
+        "HS Code": 8703222000,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.2,
+        "Engine Capacity (cc)": 1200,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-speed manual",
+        "Seats": 4
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "ISUZU",
+        "Model": "QL5250XXYDTFZ1J",
+        "Trim Level": "QL5250XXYDTFZ1J",
+        "Origin Code": "CN",
+        "HDV": 36000,
+        "Currency": "USD",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 7.8,
+        "Engine Capacity (cc)": 7790,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

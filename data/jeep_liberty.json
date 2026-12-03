@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "JEEP",
+        "Model": "LIBERTY",
+        "Trim Level": "SPORT",
+        "Origin Code": "US",
+        "HDV": 23975,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3.7,
+        "Engine Capacity (cc)": 3700,
+        "Cylinders": 6,
+        "Turbo": "No",
+        "Transmission": "4-speed automatic",
+        "Seats": 5
+    }
+]

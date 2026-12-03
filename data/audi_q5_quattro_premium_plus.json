@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "AUDI",
+        "Model": "Q5 QUATTRO PREMIUM PLUS",
+        "Trim Level": "Q5 QUATTRO PREMIUM PLUS",
+        "Origin Code": "US",
+        "HDV": 47700,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1984,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-speed S tronic",
+        "Seats": 5
+    }
+]

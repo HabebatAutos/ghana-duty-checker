@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "FORD",
+        "Model": "TRANSIT 125 T300",
+        "Trim Level": "Base",
+        "Origin Code": "SE",
+        "HDV": 27550,
+        "Currency": "EUR",
+        "HS Code": 8704212000,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 2.2,
+        "Engine Capacity (cc)": 2200,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

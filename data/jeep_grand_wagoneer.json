@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "JEEP",
+        "Model": "GRAND WAGONEER",
+        "Trim Level": "SERIES III",
+        "Origin Code": "US",
+        "HDV": 107995,
+        "Currency": "USD",
+        "HS Code": 870324,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 6.4,
+        "Engine Capacity (cc)": 6417,
+        "Cylinders": 8,
+        "Turbo": "No",
+        "Transmission": "8-speed automatic",
+        "Seats": 7
+    }
+]

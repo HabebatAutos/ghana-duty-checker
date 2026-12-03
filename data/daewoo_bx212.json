@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "DAEWOO",
+        "Model": "BX212",
+        "Trim Level": "BX212 Royal Hi-Decker",
+        "Origin Code": "KR",
+        "HDV": 50000,
+        "Currency": "USD",
+        "HS Code": 870210,
+        "Body Style": "Bus",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 10.8,
+        "Engine Capacity (cc)": 10824,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 45
+    }
+]

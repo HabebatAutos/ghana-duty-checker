@@ -681,11 +681,53 @@ function normalizeLineupProperties(array, userEngine = '', userBodyType = '', ta
       currency: cleanCurrency,
       originCode: normalizeOriginCode(item.originCode || item.origin || item['Origin Code']) || '',
       hsCode: item.hsCode || item.hs_code || item['HS Code'] || '',
+      // Real per-variant specs (fuel, engine, transmission, drivetrain, ...)
+      // when the source data carries them; null otherwise, so the UI never
+      // shows invented specs.
+      specs: item.specs || null,
       isFallback: item.isFallback || false,
       source: item.source || 'Verified Technical Specification Baseline',
       notes: item.notes || ''
     };
   });
+}
+
+// Reads the per-variant specifications a data/*.json row carries (fuel,
+// engine size, cylinders, turbo, transmission, drivetrain, seats, body).
+// Returns null when the row has none of the meaningful ones, so cards for
+// makes that have not been upgraded yet keep their old layout. Rows that
+// came from the PRESET_DATA registry never carry real specs (the registry
+// stores only a defaulted body type), so they always return null.
+function extractSpecs(row) {
+  if (!row || row.__fromPreset) return null;
+  const num = (v) => {
+    const n = parseFloat(v);
+    return Number.isFinite(n) && n > 0 ? n : null;
+  };
+  const str = (v) => {
+    const s = String(v ?? '').trim();
+    if (!s) return null;
+    return ['NAN', 'NULL', 'NA', 'N/A', 'NONE'].includes(s.toUpperCase()) ? null : s;
+  };
+
+  let fuel = str(row['Fuel Type'] ?? row.fuel_type);
+  if (fuel && fuel.toLowerCase() === 'gasoline') fuel = 'Petrol';
+  const turboRaw = str(row['Turbo'] ?? row.turbo);
+
+  const specs = {
+    fuel,
+    engineL: num(row['Engine Capacity (L)'] ?? row.engineL),
+    engineCc: num(row['Engine Capacity (cc)'] ?? row.engineCc),
+    cylinders: num(row['Cylinders'] ?? row.cylinders),
+    turbo: turboRaw ? /^(yes|true|y|1)$/i.test(turboRaw) : null,
+    transmission: str(row['Transmission'] ?? row.transmission),
+    drivetrain: str(row['Drivetrain'] ?? row.drivetrain),
+    seats: num(row['Seats'] ?? row.seats),
+    bodyStyle: str(row['Body Style'] ?? row.body_style),
+  };
+
+  const meaningful = specs.fuel || specs.engineL || specs.engineCc || specs.transmission || specs.drivetrain;
+  return meaningful ? specs : null;
 }
 
 // Pulls matching rows out of the auto-generated PRESET_DATA registry
@@ -864,6 +906,7 @@ async function fetchMsrpLineup(year, make, model, origin, userEngine = '', userB
     'Fuel Type': row.fuel_type,
     'Body Style': row.bodyType,
     'HS Code': row.hsCode,
+    __fromPreset: true,
   }));
 
   const matches = [...fileMatches, ...presetDataMatches];
@@ -909,17 +952,38 @@ async function fetchMsrpLineup(year, make, model, origin, userEngine = '', userB
         // for what's nominally "the same" trim name (e.g. one source's
         // rounding vs another's, or a real trim-level price difference
         // between sources) aren't silently collapsed into just one of them.
-        const dedupKey = `${cleanTrim}::${hdv}::${rowOriginCode}`;
+        //
+        // When a row carries real specs, fuel type and engine size join the
+        // key too: a petrol 1.2L and a diesel 1.5L sharing a trim name and
+        // price are different cars (and can sit under different HS codes).
+        // A row with no specs (the PRESET_DATA copy of the same record)
+        // joins any group already sharing its trim/price/origin instead of
+        // creating a duplicate card.
+        const specs = extractSpecs(row);
+        const baseKey = `${cleanTrim}::${hdv}::${rowOriginCode}`;
+        const rowBody = String(row.body_style || row['Body Style'] || '').trim().toUpperCase();
+        // Spec-bearing rows merge only when EVERY field matches (specs, body
+        // style and HS code). Rows that differ in anything, including HS code
+        // alone, stay as separate cards so each keeps its own duty rate.
+        // A spec-less row (the PRESET_DATA copy) joins an existing spec-bearing
+        // group for the same trim/price/origin; otherwise it is keyed by HS
+        // code too.
+        const dedupKey = specs
+          ? `${baseKey}::${JSON.stringify(specs)}::${rowBody}::${rowHsCode}`
+          : (Object.keys(uniqueVariants).find(k => uniqueVariants[k].specs && uniqueVariants[k].baseKey === baseKey)
+              || `${baseKey}::nospec::${rowHsCode}`);
 
         if (!uniqueVariants[dedupKey]) {
           uniqueVariants[dedupKey] = {
             trimName: cleanTrim,
+            baseKey,
             hdv,
             currency: rowCurrency,
             originCode: rowOriginCode,
             hsCode: rowHsCode,
             fuelType: row.fuel_type || row['Fuel Type'] || 'Gasoline',
             bodyStyle: row.body_style || row['Body Style'] || '',
+            specs,
             count: 0
           };
         }
@@ -932,7 +996,16 @@ async function fetchMsrpLineup(year, make, model, origin, userEngine = '', userB
         uniqueVariants[dedupKey].count += 1;
       });
 
-      const compiledPresetLineup = Object.values(uniqueVariants).map(variant => {
+      // Drop a spec-less group when a spec-bearing group exists for the same
+      // trim/price/origin (can happen if the registry row was read first).
+      const specBaseKeys = new Set(
+        Object.values(uniqueVariants).filter(v => v.specs).map(v => v.baseKey)
+      );
+      const variantList = Object.values(uniqueVariants).filter(
+        v => v.specs || !specBaseKeys.has(v.baseKey)
+      );
+
+      const compiledPresetLineup = variantList.map(variant => {
         let adjustedTrim = variant.trimName;
         if (userEngine) {
           const cleanEngine = userEngine.toUpperCase().trim();
@@ -954,6 +1027,7 @@ async function fetchMsrpLineup(year, make, model, origin, userEngine = '', userB
           currency: variant.currency || targetCurrency,
           originCode: variant.originCode || targetCode,
           hsCode: variant.hsCode || '',
+          specs: variant.specs || null,
           isFallback: isFallbackOrigin,
           source: isFallbackOrigin ? 'GRA Customs Appraisal Record (Alternative Origin)' : 'GRA Customs Appraisal Terminal Record',
           notes: isFallbackOrigin 

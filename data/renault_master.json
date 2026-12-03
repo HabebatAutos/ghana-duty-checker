@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "RENAULT",
+        "Model": "MASTER",
+        "Trim Level": "2.3 dCi 145 FWD panel van",
+        "Origin Code": "DE",
+        "HDV": 24550,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.298,
+        "Engine Capacity (cc)": 2298,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    },
+    {
+        "Year of Manufacture": 2012,
+        "Make": "RENAULT",
+        "Model": "MASTER",
+        "Trim Level": "2.3 dCi 125 panel van",
+        "Origin Code": "GB",
+        "HDV": 18472,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Van",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.298,
+        "Engine Capacity (cc)": 2298,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-speed manual",
+        "Seats": 3
+    }
+]

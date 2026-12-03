@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "ISUZU",
+        "Model": "QL1250WTFZY",
+        "Trim Level": "QL1250WTFZY",
+        "Origin Code": "CN",
+        "HDV": 23054,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5.2,
+        "Engine Capacity (cc)": 5193,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2012,
+        "Make": "RENAULT",
+        "Model": "TWINGO",
+        "Trim Level": "1.2 16V Dynamique",
+        "Origin Code": "DE",
+        "HDV": 8091.9,
+        "Currency": "EUR",
+        "HS Code": 870322,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.149,
+        "Engine Capacity (cc)": 1149,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-speed manual",
+        "Seats": 4
+    }
+]

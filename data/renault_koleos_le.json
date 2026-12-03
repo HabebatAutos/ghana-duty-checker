@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "RENAULT",
+        "Model": "KOLEOS LE",
+        "Trim Level": "Koleos LE 2.5 SCe 4WD",
+        "Origin Code": "AE",
+        "HDV": 20520,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "4WD",
+        "Engine Capacity (L)": 2.488,
+        "Engine Capacity (cc)": 2488,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT automatic",
+        "Seats": 5
+    }
+]

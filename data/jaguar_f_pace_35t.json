@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "JAGUAR",
+        "Model": "F-PACE 35T",
+        "Trim Level": "Prestige",
+        "Origin Code": "US",
+        "HDV": 51100,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Supercharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2017,
+        "Make": "JAGUAR",
+        "Model": "F-PACE 35T",
+        "Trim Level": "SPORT",
+        "Origin Code": "CA",
+        "HDV": 56300,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2995,
+        "Cylinders": 6,
+        "Turbo": "Supercharged",
+        "Transmission": "8-speed automatic",
+        "Seats": 5
+    }
+]

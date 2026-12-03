@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "LEXUS",
+        "Model": "RX500H F SPORT",
+        "Trim Level": "F SPORT Performance",
+        "Origin Code": "CA",
+        "HDV": 62000,
+        "Currency": "USD",
+        "HS Code": 870340,
+        "Body Style": "SUV",
+        "Fuel Type": "Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2393,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Automatic",
+        "Seats": 5
+    }
+]

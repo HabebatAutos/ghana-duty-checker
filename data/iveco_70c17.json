@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "IVECO",
+        "Model": "70C17",
+        "Trim Level": "NIL",
+        "Origin Code": "US",
+        "HDV": 38500,
+        "Currency": "EUR",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD (4x2)",
+        "Engine Capacity (L)": 2.998,
+        "Engine Capacity (cc)": 2998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Manual 6-speed",
+        "Seats": 3
+    }
+]
