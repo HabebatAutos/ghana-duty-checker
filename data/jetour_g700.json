@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2025,
+        "Make": "JETOUR",
+        "Model": "G700",
+        "Trim Level": "2.0T PHEV 旗舰版 (Flagship)",
+        "Origin Code": "CN",
+        "HDV": 50000,
+        "Currency": "USD",
+        "HS Code": 870360,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1997,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "2-Speed DHT",
+        "Seats": 6
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2011,
+        "Make": "DAEWOO",
+        "Model": "ALPHEON E300",
+        "Trim Level": "CL240",
+        "Origin Code": "KR",
+        "HDV": 26495,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2384,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    }
+]

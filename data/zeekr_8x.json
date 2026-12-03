@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2026,
+        "Make": "ZEEKR",
+        "Model": "8X",
+        "Trim Level": "Ultra 6-Seat",
+        "Origin Code": "CN",
+        "HDV": 73400,
+        "Currency": "USD",
+        "HS Code": 870360,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Single-Speed",
+        "Seats": 6
+    }
+]

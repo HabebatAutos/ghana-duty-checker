@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "ISUZU",
+        "Model": "QINGLING T17",
+        "Trim Level": "QINGLING T17",
+        "Origin Code": "CN",
+        "HDV": 23432,
+        "Currency": "USD",
+        "HS Code": 870431,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 3,
+        "Engine Capacity (cc)": 2999,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "5-Speed Manual",
+        "Seats": 2
+    }
+]

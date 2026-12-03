@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "DAEWOO",
+        "Model": "ARTHEAD",
+        "Trim Level": "6x4 Tractor Head",
+        "Origin Code": "KR",
+        "HDV": 32146.08,
+        "Currency": "USD",
+        "HS Code": 870422,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "6x4",
+        "Engine Capacity (L)": 11,
+        "Engine Capacity (cc)": 10964,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

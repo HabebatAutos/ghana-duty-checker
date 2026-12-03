@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "JETOUR",
+        "Model": "T2 HYBRID",
+        "Trim Level": "1.5T DHT PHEV (i-DM)",
+        "Origin Code": "CN",
+        "HDV": 24800,
+        "Currency": "USD",
+        "HS Code": 870360,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1499,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DHT",
+        "Seats": 5
+    }
+]

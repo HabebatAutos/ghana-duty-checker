@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2011,
+        "Make": "DAEWOO",
+        "Model": "LACETTI PREMIER",
+        "Trim Level": "SE",
+        "Origin Code": "KR",
+        "HDV": 15195,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1399,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-Speed Manual",
+        "Seats": 5
+    }
+]

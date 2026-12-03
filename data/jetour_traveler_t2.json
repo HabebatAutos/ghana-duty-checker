@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "JETOUR",
+        "Model": "TRAVELER T2",
+        "Trim Level": "2.0T DCT 四驱穿越 (Traverse)",
+        "Origin Code": "CN",
+        "HDV": 24500,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-Speed DCT",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2024,
+        "Make": "JETOUR",
+        "Model": "TRAVELER T2",
+        "Trim Level": "2.0T DCT 四驱穿越 (Traverse)",
+        "Origin Code": "CN",
+        "HDV": 22500,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-Speed DCT",
+        "Seats": 5
+    }
+]

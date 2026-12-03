@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2026,
+        "Make": "ZEEKR",
+        "Model": "9X",
+        "Trim Level": "9X",
+        "Origin Code": "CN",
+        "HDV": 65500,
+        "Currency": "USD",
+        "HS Code": 870360,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Single-Speed",
+        "Seats": 6
+    }
+]

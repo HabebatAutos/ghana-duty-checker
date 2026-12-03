@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2010,
+        "Make": "DAEWOO",
+        "Model": "NOVUS 5 TON",
+        "Trim Level": "Novus Standard Cab",
+        "Origin Code": "KR",
+        "HDV": 26886,
+        "Currency": "USD",
+        "HS Code": 870421,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 5.9,
+        "Engine Capacity (cc)": 5899,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

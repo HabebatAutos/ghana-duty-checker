@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2014,
+        "Make": "DAEWOO",
+        "Model": "MATIZ4",
+        "Trim Level": "LS",
+        "Origin Code": "KR",
+        "HDV": 8613,
+        "Currency": "USD",
+        "HS Code": 870321,
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1,
+        "Engine Capacity (cc)": 995,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "4-Speed Automatic",
+        "Seats": 5
+    }
+]

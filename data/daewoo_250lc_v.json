@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2018,
+        "Make": "DAEWOO",
+        "Model": "250LC-V",
+        "Trim Level": "250LC-V Standard Cab",
+        "Origin Code": "BE",
+        "HDV": 70000,
+        "Currency": "EUR",
+        "HS Code": 842952,
+        "Body Style": "Truck",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 8.1,
+        "Engine Capacity (cc)": 8071,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 2
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2013,
+        "Make": "DAEWOO",
+        "Model": "FX212",
+        "Trim Level": "FX212",
+        "Origin Code": "KR",
+        "HDV": 50000,
+        "Currency": "USD",
+        "HS Code": 870210,
+        "Body Style": "Bus",
+        "Fuel Type": "Diesel",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 11,
+        "Engine Capacity (cc)": 10964,
+        "Cylinders": 6,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Manual",
+        "Seats": 49
+    }
+]

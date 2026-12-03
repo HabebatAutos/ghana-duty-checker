@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2010,
+        "Make": "DAEWOO",
+        "Model": "LABO LONG",
+        "Trim Level": "Standard Cab",
+        "Origin Code": "KR",
+        "HDV": 11693,
+        "Currency": "USD",
+        "HS Code": 870321,
+        "Body Style": "Pickup",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 0.8,
+        "Engine Capacity (cc)": 796,
+        "Cylinders": 3,
+        "Turbo": "No",
+        "Transmission": "5-Speed Manual",
+        "Seats": 2
+    }
+]

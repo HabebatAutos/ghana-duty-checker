@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2026,
+        "Make": "JETOUR",
+        "Model": "SHANHAI L7 PLUS",
+        "Trim Level": "NIL",
+        "Origin Code": "CN",
+        "HDV": 19750,
+        "Currency": "USD",
+        "HS Code": 870360,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1498,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DHT",
+        "Seats": 5
+    }
+]

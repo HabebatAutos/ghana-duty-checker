@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "DAEWOO",
+        "Model": "MALIBU",
+        "Trim Level": "LS",
+        "Origin Code": "KR",
+        "HDV": 16425,
+        "Currency": "USD",
+        "HS Code": 870322,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2384,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2015,
+        "Make": "DAEWOO",
+        "Model": "MALIBU",
+        "Trim Level": "LS",
+        "Origin Code": "KR",
+        "HDV": 22465,
+        "Currency": "USD",
+        "HS Code": 870323,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2384,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 5
+    }
+]
