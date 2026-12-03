@@ -1122,10 +1122,10 @@ export default function Home() {
                 </div>
               ) : (
                 <div className="result-header" style={{ marginBottom: '16px' }}>
-                  <h3 style={{ margin: '0 0 4px 0', fontSize: '16px', color: '#0f172a' }}>
+                  <h3 style={{ margin: '0 0 4px 0', fontSize: '16px', color: '#ffffff' }}>
                     Select Trim Level for {fields.year} {fields.make} {fields.model} [{getOriginCode(origin)}]
                   </h3>
-                  <p style={{ margin: 0, fontSize: '12px', color: '#64748b' }}>
+                  <p style={{ margin: 0, fontSize: '12px', color: 'rgba(255,255,255,0.85)' }}>
                     Showing {displayedLineupCards.length} official GRA variants recorded for origin code: <strong>{getOriginCode(origin)} ({origin})</strong>.
                   </p>
                 </div>
