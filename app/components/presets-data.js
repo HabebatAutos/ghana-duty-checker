@@ -200802,6 +200802,18 @@ export const PRESET_DATA = [
     "year": "2019",
     "make": "TOYOTA",
     "model": "COROLLA",
+    "trim": "SE MT",
+    "engine": "",
+    "bodyType": "Hatchback",
+    "origin": "USA",
+    "hdv": 19990,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2019",
+    "make": "TOYOTA",
+    "model": "COROLLA",
     "trim": "LE",
     "engine": "",
     "bodyType": "Sedan",
