@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-03
+// Generated on: 2026-12-05
 
 export const PRESET_DATA = [
   {
@@ -52777,18 +52777,6 @@ export const PRESET_DATA = [
     "hdv": 30123.9,
     "currency": "EUR",
     "hsCode": "870340"
-  },
-  {
-    "year": "2021",
-    "make": "HONDA",
-    "model": "CR-V",
-    "trim": "EX-L",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "USA",
-    "hdv": 35150,
-    "currency": "USD",
-    "hsCode": "870322"
   },
   {
     "year": "2020",

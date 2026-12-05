@@ -11474,24 +11474,5 @@
         "Turbo": "No",
         "Transmission": "5-Speed Automatic",
         "Seats": 5
-    },
-    {
-        "Year of Manufacture": 2021,
-        "Make": "HONDA",
-        "Model": "CR-V",
-        "Trim Level": "EX-L",
-        "Origin Code": "US",
-        "HDV": 35150,
-        "Currency": "USD",
-        "HS Code": 8703222000,
-        "Body Style": "SUV",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "AWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1500,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "CVT",
-        "Seats": 5
     }
 ]
