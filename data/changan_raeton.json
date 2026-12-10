@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2018,
-        "Make": "CHANGAN",
-        "Model": "RAETON",
-        "Trim Level": "1.5T Automatic Flagship",
-        "Origin Code": null,
-        "HDV": 26354,
-        "Currency": "USD",
-        "HS Code": 8703222000,
-        "Body Style": "Sedan",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1499,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "Automatic",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2018,
+    "Make": "CHANGAN",
+    "Model": "RAETON",
+    "Trim Level": "1.5T Automatic Flagship",
+    "Origin Code": "CN",
+    "HDV": 26354,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "Sedan",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1499,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 5
+  }
 ]

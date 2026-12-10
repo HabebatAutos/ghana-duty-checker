@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2021,
-        "Make": "CHANGAN",
-        "Model": "unit T",
-        "Trim Level": "1.5T Sport Flagship",
-        "Origin Code": null,
-        "HDV": 22500,
-        "Currency": "USD",
-        "HS Code": 8703222000,
-        "Body Style": "SUV",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1494,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "DCT",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2021,
+    "Make": "CHANGAN",
+    "Model": "unit T",
+    "Trim Level": "1.5T Sport Flagship",
+    "Origin Code": "CN",
+    "HDV": 22500,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1494,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
 ]

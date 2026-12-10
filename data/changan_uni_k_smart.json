@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2022,
-        "Make": "CHANGAN",
-        "Model": "UNI-K Smart",
-        "Trim Level": "iDD 1.5T Smart Enjoy",
-        "Origin Code": null,
-        "HDV": 24695,
-        "Currency": "USD",
-        "HS Code": 8703602000,
-        "Body Style": "SUV",
-        "Fuel Type": "Plug-in Hybrid (PHEV)",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1494,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "DCT",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2022,
+    "Make": "CHANGAN",
+    "Model": "UNI-K Smart",
+    "Trim Level": "iDD 1.5T Smart Enjoy",
+    "Origin Code": "CN",
+    "HDV": 24695,
+    "Currency": "USD",
+    "HS Code": "8703602000",
+    "Body Style": "SUV",
+    "Fuel Type": "Plug-in Hybrid (PHEV)",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1494,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
 ]

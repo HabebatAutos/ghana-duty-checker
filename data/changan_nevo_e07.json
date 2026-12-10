@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2024,
-        "Make": "CHANGAN",
-        "Model": "NEVO E07",
-        "Trim Level": "551 Air Pure Electric Edition",
-        "Origin Code": null,
-        "HDV": 18500,
-        "Currency": "USD",
-        "HS Code": 8703802000,
-        "Body Style": "Coupe SUV",
-        "Fuel Type": "Electric",
-        "Drivetrain": "RWD",
-        "Engine Capacity (L)": 0,
-        "Engine Capacity (cc)": 0,
-        "Cylinders": 0,
-        "Turbo": "No",
-        "Transmission": "Single-Speed Reduction Gear",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2024,
+    "Make": "CHANGAN",
+    "Model": "NEVO E07",
+    "Trim Level": "551 Air Pure Electric Edition",
+    "Origin Code": "CN",
+    "HDV": 18500,
+    "Currency": "USD",
+    "HS Code": "8703802000",
+    "Body Style": "Coupe SUV",
+    "Fuel Type": "Electric",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 0.0,
+    "Engine Capacity (cc)": 0,
+    "Cylinders": 0,
+    "Turbo": "No",
+    "Transmission": "Single-Speed Reduction Gear",
+    "Seats": 5
+  }
 ]

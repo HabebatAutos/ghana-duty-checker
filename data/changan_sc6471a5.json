@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2016,
-        "Make": "CHANGAN",
-        "Model": "SC6471A5",
-        "Trim Level": "CS75 1.8T Automatic Prestige",
-        "Origin Code": null,
-        "HDV": 14500,
-        "Currency": "USD",
-        "HS Code": 8703232000,
-        "Body Style": "SUV",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 1.8,
-        "Engine Capacity (cc)": 1798,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "Automatic",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2016,
+    "Make": "CHANGAN",
+    "Model": "SC6471A5",
+    "Trim Level": "CS75 1.8T Automatic Prestige",
+    "Origin Code": "CN",
+    "HDV": 14500,
+    "Currency": "USD",
+    "HS Code": "8703232000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.8,
+    "Engine Capacity (cc)": 1798,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 5
+  }
 ]

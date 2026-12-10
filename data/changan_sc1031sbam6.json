@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2020,
-        "Make": "CHANGAN",
-        "Model": "SC1031SBAM6",
-        "Trim Level": "Kuayue Wang X5 1.6L Petrol Single-Cab",
-        "Origin Code": null,
-        "HDV": 17428,
-        "Currency": "USD",
-        "HS Code": 8704312000,
-        "Body Style": "Light Truck",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "RWD",
-        "Engine Capacity (L)": 1.6,
-        "Engine Capacity (cc)": 1597,
-        "Cylinders": 4,
-        "Turbo": "No",
-        "Transmission": "Manual",
-        "Seats": 2
-    }
+  {
+    "Year of Manufacture": 2020,
+    "Make": "CHANGAN",
+    "Model": "SC1031SBAM6",
+    "Trim Level": "Kuayue Wang X5 1.6L Petrol Single-Cab",
+    "Origin Code": "CN",
+    "HDV": 17428,
+    "Currency": "USD",
+    "HS Code": "8704312000",
+    "Body Style": "Light Truck",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.6,
+    "Engine Capacity (cc)": 1597,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 2
+  }
 ]

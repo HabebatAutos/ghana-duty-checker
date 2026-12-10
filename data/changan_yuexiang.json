@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2020,
-        "Make": "CHANGAN",
-        "Model": "YUEXIANG",
-        "Trim Level": "1.5L DCT Prestige",
-        "Origin Code": null,
-        "HDV": 18325.94,
-        "Currency": "USD",
-        "HS Code": 8703222000,
-        "Body Style": "Sedan",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1480,
-        "Cylinders": 4,
-        "Turbo": "No",
-        "Transmission": "DCT",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2020,
+    "Make": "CHANGAN",
+    "Model": "YUEXIANG",
+    "Trim Level": "1.5L DCT Prestige",
+    "Origin Code": "CN",
+    "HDV": 18325.94,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "Sedan",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1480,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
 ]

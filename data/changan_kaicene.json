@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2022,
-        "Make": "CHANGAN",
-        "Model": "KAICENE",
-        "Trim Level": "Kaicene F70 2.4T Petrol 4WD Automatic Flagship",
-        "Origin Code": null,
-        "HDV": 21936,
-        "Currency": "USD",
-        "HS Code": 8704312000,
-        "Body Style": "Pickup",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "4WD",
-        "Engine Capacity (L)": 2.4,
-        "Engine Capacity (cc)": 2378,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "Automatic",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2022,
+    "Make": "CHANGAN",
+    "Model": "KAICENE",
+    "Trim Level": "Kaicene F70 2.4T Petrol 4WD Automatic Flagship",
+    "Origin Code": "CN",
+    "HDV": 21936,
+    "Currency": "USD",
+    "HS Code": "8704312000",
+    "Body Style": "Pickup",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "4WD",
+    "Engine Capacity (L)": 2.4,
+    "Engine Capacity (cc)": 2378,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 5
+  }
 ]

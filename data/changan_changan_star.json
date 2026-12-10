@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2019,
-        "Make": "CHANGAN",
-        "Model": "CHANGAN STAR",
-        "Trim Level": "Star 9 1.5L Manual Cargo Van",
-        "Origin Code": null,
-        "HDV": 15199,
-        "Currency": "USD",
-        "HS Code": 8704312000,
-        "Body Style": "Van",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "RWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1480,
-        "Cylinders": 4,
-        "Turbo": "No",
-        "Transmission": "Manual",
-        "Seats": 2
-    }
+  {
+    "Year of Manufacture": 2019,
+    "Make": "CHANGAN",
+    "Model": "CHANGAN STAR",
+    "Trim Level": "Star 9 1.5L Manual Cargo Van",
+    "Origin Code": "CN",
+    "HDV": 15199,
+    "Currency": "USD",
+    "HS Code": "8704312000",
+    "Body Style": "Van",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1480,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 2
+  }
 ]

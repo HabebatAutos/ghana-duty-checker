@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2023,
-        "Make": "CHANGAN",
-        "Model": "Z6 300T",
-        "Trim Level": "1.5T 300T Prestige",
-        "Origin Code": null,
-        "HDV": 19780,
-        "Currency": "USD",
-        "HS Code": 8703222000,
-        "Body Style": "SUV",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1494,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "DCT",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2023,
+    "Make": "CHANGAN",
+    "Model": "Z6 300T",
+    "Trim Level": "1.5T 300T Prestige",
+    "Origin Code": "CN",
+    "HDV": 19780,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1494,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
 ]

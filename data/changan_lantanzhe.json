@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2022,
-        "Make": "CHANGAN",
-        "Model": "LANTANZHE",
-        "Trim Level": "Lantuozhe 2.0T Petrol 4WD 8AT Explorer Flagship",
-        "Origin Code": null,
-        "HDV": 27400,
-        "Currency": "USD",
-        "HS Code": 8704909000,
-        "Body Style": "Pickup",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "4WD",
-        "Engine Capacity (L)": 2,
-        "Engine Capacity (cc)": 1998,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "Automatic",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2022,
+    "Make": "CHANGAN",
+    "Model": "LANTANZHE",
+    "Trim Level": "Lantuozhe 2.0T Petrol 4WD 8AT Explorer Flagship",
+    "Origin Code": "CN",
+    "HDV": 27400,
+    "Currency": "USD",
+    "HS Code": "8704909000",
+    "Body Style": "Pickup",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "4WD",
+    "Engine Capacity (L)": 2.0,
+    "Engine Capacity (cc)": 1998,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 5
+  }
 ]

@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2023,
-        "Make": "CHANGAN",
-        "Model": "XI",
-        "Trim Level": "Kuayue X1 1.5L Manual Single-Cab",
-        "Origin Code": null,
-        "HDV": 11000,
-        "Currency": "USD",
-        "HS Code": 8704312000,
-        "Body Style": "Light Truck",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "RWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1498,
-        "Cylinders": 4,
-        "Turbo": "No",
-        "Transmission": "Manual",
-        "Seats": 2
-    }
+  {
+    "Year of Manufacture": 2023,
+    "Make": "CHANGAN",
+    "Model": "XI",
+    "Trim Level": "Kuayue X1 1.5L Manual Single-Cab",
+    "Origin Code": "CN",
+    "HDV": 11000,
+    "Currency": "USD",
+    "HS Code": "8704312000",
+    "Body Style": "Light Truck",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1498,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 2
+  }
 ]

@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2024,
-        "Make": "CHANGAN",
-        "Model": "X7 PLUS",
-        "Trim Level": "1.5T Prestige 7-Seater",
-        "Origin Code": null,
-        "HDV": 22734,
-        "Currency": "USD",
-        "HS Code": 8703222000,
-        "Body Style": "SUV",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1494,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "DCT",
-        "Seats": 7
-    }
+  {
+    "Year of Manufacture": 2024,
+    "Make": "CHANGAN",
+    "Model": "X7 PLUS",
+    "Trim Level": "1.5T Prestige 7-Seater",
+    "Origin Code": "GE",
+    "HDV": 22734,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1494,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 7
+  }
 ]

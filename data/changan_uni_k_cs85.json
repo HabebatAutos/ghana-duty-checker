@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2021,
-        "Make": "CHANGAN",
-        "Model": "UNI-K CS85",
-        "Trim Level": "2.0T Coupe Flagship",
-        "Origin Code": null,
-        "HDV": 26671,
-        "Currency": "USD",
-        "HS Code": 8703232000,
-        "Body Style": "Coupe SUV",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 2,
-        "Engine Capacity (cc)": 1998,
-        "Cylinders": 4,
-        "Turbo": "Yes",
-        "Transmission": "Automatic",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2021,
+    "Make": "CHANGAN",
+    "Model": "UNI-K CS85",
+    "Trim Level": "2.0T Coupe Flagship",
+    "Origin Code": "CN",
+    "HDV": 26671,
+    "Currency": "USD",
+    "HS Code": "8703232000",
+    "Body Style": "Coupe SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 2.0,
+    "Engine Capacity (cc)": 1998,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 5
+  }
 ]

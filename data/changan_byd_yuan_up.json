@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2024,
-        "Make": "CHANGAN",
-        "Model": "BYD YUAN UP",
-        "Trim Level": "401KM Leading",
-        "Origin Code": null,
-        "HDV": 13200,
-        "Currency": "USD",
-        "HS Code": 8703801900,
-        "Body Style": "SUV",
-        "Fuel Type": "Electric",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 0,
-        "Engine Capacity (cc)": 0,
-        "Cylinders": 0,
-        "Turbo": "No",
-        "Transmission": "Single-Speed Reduction Gear",
-        "Seats": 5
-    }
+  {
+    "Year of Manufacture": 2024,
+    "Make": "CHANGAN",
+    "Model": "BYD YUAN UP",
+    "Trim Level": "401KM Leading",
+    "Origin Code": "CN",
+    "HDV": 13200,
+    "Currency": "USD",
+    "HS Code": "8703801900",
+    "Body Style": "SUV",
+    "Fuel Type": "Electric",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 0.0,
+    "Engine Capacity (cc)": 0,
+    "Cylinders": 0,
+    "Turbo": "No",
+    "Transmission": "Single-Speed Reduction Gear",
+    "Seats": 5
+  }
 ]

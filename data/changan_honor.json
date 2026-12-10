@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2015,
-        "Make": "CHANGAN",
-        "Model": "HONOR",
-        "Trim Level": "1.5L Manual Standard",
-        "Origin Code": null,
-        "HDV": 10000,
-        "Currency": "USD",
-        "HS Code": 8703222000,
-        "Body Style": "MPV",
-        "Fuel Type": "Petrol",
-        "Drivetrain": "RWD",
-        "Engine Capacity (L)": 1.5,
-        "Engine Capacity (cc)": 1480,
-        "Cylinders": 4,
-        "Turbo": "No",
-        "Transmission": "Manual",
-        "Seats": 7
-    }
+  {
+    "Year of Manufacture": 2015,
+    "Make": "CHANGAN",
+    "Model": "HONOR",
+    "Trim Level": "1.5L Manual Standard",
+    "Origin Code": "CN",
+    "HDV": 10000,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "MPV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1480,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 7
+  }
 ]

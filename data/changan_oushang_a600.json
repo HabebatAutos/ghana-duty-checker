@@ -1,21 +1,21 @@
 [
-    {
-        "Year of Manufacture": 2018,
-        "Make": "CHANGAN",
-        "Model": "OUSHANG A600",
-        "Trim Level": "EV Prestige 7-Seat",
-        "Origin Code": null,
-        "HDV": 20200,
-        "Currency": "USD",
-        "HS Code": 8703802000,
-        "Body Style": "MPV",
-        "Fuel Type": "Electric",
-        "Drivetrain": "FWD",
-        "Engine Capacity (L)": 0,
-        "Engine Capacity (cc)": 0,
-        "Cylinders": 0,
-        "Turbo": "No",
-        "Transmission": "Single-Speed Reduction Gear",
-        "Seats": 7
-    }
+  {
+    "Year of Manufacture": 2018,
+    "Make": "CHANGAN",
+    "Model": "OUSHANG A600",
+    "Trim Level": "EV Prestige 7-Seat",
+    "Origin Code": "CN",
+    "HDV": 20200,
+    "Currency": "USD",
+    "HS Code": "8703802000",
+    "Body Style": "MPV",
+    "Fuel Type": "Electric",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 0.0,
+    "Engine Capacity (cc)": 0,
+    "Cylinders": 0,
+    "Turbo": "No",
+    "Transmission": "Single-Speed Reduction Gear",
+    "Seats": 7
+  }
 ]
