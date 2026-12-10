@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2022,
+    "Make": "Changan",
+    "Model": "Benben E-STAR",
+    "Trim Level": "Luxury",
+    "Origin Code": "CN",
+    "HDV": 10805.1,
+    "Currency": "USD",
+    "HS Code": "870380",
+    "Body Style": "Hatchback",
+    "Fuel Type": "Electric",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": null,
+    "Engine Capacity (cc)": null,
+    "Cylinders": null,
+    "Turbo": "No",
+    "Transmission": "Single-Speed",
+    "Seats": 4
+  },
+  {
+    "Year of Manufacture": 2022,
+    "Make": "Changan",
+    "Model": "Benben E-STAR",
+    "Trim Level": "Standard",
+    "Origin Code": "CN",
+    "HDV": 8450,
+    "Currency": "USD",
+    "HS Code": "870380",
+    "Body Style": "Hatchback",
+    "Fuel Type": "Electric",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": null,
+    "Engine Capacity (cc)": null,
+    "Cylinders": null,
+    "Turbo": "No",
+    "Transmission": "Single-Speed",
+    "Seats": 4
+  }
+]

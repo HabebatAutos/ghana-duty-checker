@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2022,
+    "Make": "Changan",
+    "Model": "Lantuozhe (Hunter)",
+    "Trim Level": "Standard",
+    "Origin Code": "CN",
+    "HDV": 20187.3,
+    "Currency": "USD",
+    "HS Code": "870421",
+    "Body Style": "Pickup",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "4WD",
+    "Engine Capacity (L)": 1.9,
+    "Engine Capacity (cc)": 1910,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "6-Speed Manual",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2022,
+    "Make": "Changan",
+    "Model": "Lantuozhe (Hunter)",
+    "Trim Level": "Standard",
+    "Origin Code": "CN",
+    "HDV": 27400,
+    "Currency": "USD",
+    "HS Code": "870490",
+    "Body Style": "Pickup",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "4WD",
+    "Engine Capacity (L)": 1.9,
+    "Engine Capacity (cc)": 1910,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "6-Speed Manual",
+    "Seats": 5
+  }
+]
