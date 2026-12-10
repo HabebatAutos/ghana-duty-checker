@@ -69966,6 +69966,18 @@ export const PRESET_DATA = [
     "year": "2017",
     "make": "Honda",
     "model": "HR-V",
+    "trim": "Comfort",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "USA",
+    "hdv": 20265,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2017",
+    "make": "Honda",
+    "model": "HR-V",
     "trim": "EX",
     "engine": "",
     "bodyType": "SUV",
