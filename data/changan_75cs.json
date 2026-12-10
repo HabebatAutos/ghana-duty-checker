@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2016,
+        "Make": "CHANGAN",
+        "Model": "75CS",
+        "Trim Level": "1.5T Luxury (GCC Spec)",
+        "Origin Code": null,
+        "HDV": 17241,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1499,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Automatic",
+        "Seats": 5
+    }
+]

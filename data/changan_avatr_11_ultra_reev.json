@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "CHANGAN",
+        "Model": "AVATR 11 ULTRA REEV",
+        "Trim Level": "Ultra REEV 39.05kWh",
+        "Origin Code": null,
+        "HDV": 41200,
+        "Currency": "USD",
+        "HS Code": 8703802000,
+        "Body Style": "Coupe SUV",
+        "Fuel Type": "Plug-in Hybrid (PHEV)",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1497,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Single-Speed Reduction Gear",
+        "Seats": 5
+    }
+]

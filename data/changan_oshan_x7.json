@@ -1,21 +1,21 @@
 [
-  {
-    "Year of Manufacture": 2022,
-    "Make": "Changan",
-    "Model": "Oshan X7",
-    "Trim Level": "FutureSense",
-    "Origin Code": "CN",
-    "HDV": 19608.5,
-    "Currency": "USD",
-    "HS Code": "870322",
-    "Body Style": "SUV",
-    "Fuel Type": "Petrol",
-    "Drivetrain": "FWD",
-    "Engine Capacity (L)": 1.5,
-    "Engine Capacity (cc)": 1494,
-    "Cylinders": 4,
-    "Turbo": "Yes",
-    "Transmission": "7-Speed DCT",
-    "Seats": 7
-  }
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "OSHAN X7",
+        "Trim Level": "1.5T Prestige Edition",
+        "Origin Code": null,
+        "HDV": 19608.5,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1494,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DCT",
+        "Seats": 5
+    }
 ]

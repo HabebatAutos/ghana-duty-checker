@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "CHANGAN",
+        "Model": "UNI-V L",
+        "Trim Level": "1.5T DCT Luxury",
+        "Origin Code": null,
+        "HDV": 17500,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1494,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DCT",
+        "Seats": 5
+    }
+]

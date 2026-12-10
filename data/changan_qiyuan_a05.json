@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "CHANGAN",
+        "Model": "QIYUAN A05",
+        "Trim Level": "70 Lite",
+        "Origin Code": null,
+        "HDV": 9800,
+        "Currency": "USD",
+        "HS Code": 8703401900,
+        "Body Style": "Sedan",
+        "Fuel Type": "Plug-in Hybrid (PHEV)",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1498,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2024,
+        "Make": "CHANGAN",
+        "Model": "QIYUAN A05",
+        "Trim Level": "145 Max",
+        "Origin Code": null,
+        "HDV": 18100,
+        "Currency": "USD",
+        "HS Code": 8703232000,
+        "Body Style": "Sedan",
+        "Fuel Type": "Plug-in Hybrid (PHEV)",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1498,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT",
+        "Seats": 5
+    }
+]

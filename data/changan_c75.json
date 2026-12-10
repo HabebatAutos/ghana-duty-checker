@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2020,
+        "Make": "CHANGAN",
+        "Model": "C75",
+        "Trim Level": "280T Automatic Luxury",
+        "Origin Code": null,
+        "HDV": 19400,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1499,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DCT",
+        "Seats": 5
+    }
+]

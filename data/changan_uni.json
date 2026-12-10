@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "CHANGAN",
+        "Model": "UNI",
+        "Trim Level": "UNI-K 2.0T 2WD 8AT Excellence",
+        "Origin Code": null,
+        "HDV": 20654,
+        "Currency": "USD",
+        "HS Code": 8703232000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Automatic",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2023,
+        "Make": "CHANGAN",
+        "Model": "UNI",
+        "Trim Level": "UNI-T 1.5T DCT Prestige",
+        "Origin Code": null,
+        "HDV": 17944,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "Coupe SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1494,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DCT",
+        "Seats": 5
+    }
+]

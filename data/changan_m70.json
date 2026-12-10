@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2017,
+        "Make": "CHANGAN",
+        "Model": "M70",
+        "Trim Level": "Ruixing M70 1.5L Manual Cargo Extended",
+        "Origin Code": null,
+        "HDV": 18000,
+        "Currency": "USD",
+        "HS Code": 8704312000,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1480,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "Manual",
+        "Seats": 2
+    },
+    {
+        "Year of Manufacture": 2019,
+        "Make": "CHANGAN",
+        "Model": "M70",
+        "Trim Level": "Ruixing M70 1.6L Manual Passenger 9-Seat",
+        "Origin Code": null,
+        "HDV": 15099,
+        "Currency": "USD",
+        "HS Code": 8703232000,
+        "Body Style": "Van",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "RWD",
+        "Engine Capacity (L)": 1.6,
+        "Engine Capacity (cc)": 1598,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "Manual",
+        "Seats": 9
+    }
+]

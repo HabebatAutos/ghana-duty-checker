@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2024,
+        "Make": "CHANGAN",
+        "Model": "UNI-Z iDD",
+        "Trim Level": "iDD 125km Warship Flagship",
+        "Origin Code": null,
+        "HDV": 28254.6,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid (PHEV)",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1497,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2024,
+        "Make": "CHANGAN",
+        "Model": "UNI-Z iDD",
+        "Trim Level": "iDD 125km Pioneer",
+        "Origin Code": null,
+        "HDV": 17495,
+        "Currency": "USD",
+        "HS Code": 8703602000,
+        "Body Style": "SUV",
+        "Fuel Type": "Plug-in Hybrid (PHEV)",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1497,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "CVT",
+        "Seats": 5
+    }
+]

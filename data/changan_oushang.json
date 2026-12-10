@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2021,
+        "Make": "CHANGAN",
+        "Model": "OUSHANG",
+        "Trim Level": "Oushang X7 1.5T DCT Flagship",
+        "Origin Code": null,
+        "HDV": 20898.5,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1499,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DCT",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2021,
+        "Make": "CHANGAN",
+        "Model": "OUSHANG",
+        "Trim Level": "Oushang X7 1.5T DCT Prestige",
+        "Origin Code": null,
+        "HDV": 18000,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1499,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "DCT",
+        "Seats": 5
+    }
+]
