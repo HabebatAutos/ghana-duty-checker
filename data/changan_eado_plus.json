@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "EADO PLUS",
+        "Trim Level": "NIL",
+        "Origin Code": null,
+        "HDV": 11300,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1392,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-Speed DCT",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "EADO PLUS",
+        "Trim Level": "NIL",
+        "Origin Code": null,
+        "HDV": 23500,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.4,
+        "Engine Capacity (cc)": 1392,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-Speed DCT",
+        "Seats": 5
+    }
+]

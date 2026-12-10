@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "CS95",
+        "Trim Level": "NIL",
+        "Origin Code": null,
+        "HDV": 17651,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2,
+        "Engine Capacity (cc)": 1998,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "6-Speed Automatic",
+        "Seats": 7
+    }
+]

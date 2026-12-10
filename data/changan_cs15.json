@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "CS15",
+        "Trim Level": "NIL",
+        "Origin Code": null,
+        "HDV": 20746.8,
+        "Currency": "USD",
+        "HS Code": 8703232000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1480,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "5-Speed DCT",
+        "Seats": 5
+    }
+]

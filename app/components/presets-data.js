@@ -10953,7 +10953,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Hatchback",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 10805.1,
     "currency": "USD",
     "hsCode": "870380"
@@ -10965,7 +10965,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Hatchback",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 8450,
     "currency": "USD",
     "hsCode": "870380"
@@ -10977,7 +10977,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Pickup",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25000,
     "currency": "USD",
     "hsCode": "870431"
@@ -10989,7 +10989,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20746.8,
     "currency": "USD",
     "hsCode": "870323"
@@ -11001,7 +11001,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16770,
     "currency": "USD",
     "hsCode": "870322"
@@ -11013,7 +11013,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18500,
     "currency": "USD",
     "hsCode": "870322"
@@ -11025,7 +11025,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18335,
     "currency": "USD",
     "hsCode": "870322"
@@ -11037,7 +11037,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27153.9,
     "currency": "USD",
     "hsCode": "870322"
@@ -11049,7 +11049,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18283,
     "currency": "USD",
     "hsCode": "870322"
@@ -11061,7 +11061,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21873,
     "currency": "USD",
     "hsCode": "870322"
@@ -11073,7 +11073,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16200,
     "currency": "USD",
     "hsCode": "870322"
@@ -11085,7 +11085,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 15100,
     "currency": "USD",
     "hsCode": "870322"
@@ -11097,7 +11097,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18312,
     "currency": "USD",
     "hsCode": "870322"
@@ -11109,7 +11109,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18181.1,
     "currency": "USD",
     "hsCode": "870322"
@@ -11121,7 +11121,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19000,
     "currency": "USD",
     "hsCode": "870322"
@@ -11133,7 +11133,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19650,
     "currency": "USD",
     "hsCode": "870322"
@@ -11145,7 +11145,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19108,
     "currency": "USD",
     "hsCode": "870322"
@@ -11157,7 +11157,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 11800,
     "currency": "USD",
     "hsCode": "870322"
@@ -11169,7 +11169,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21500,
     "currency": "USD",
     "hsCode": "870322"
@@ -11181,7 +11181,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16800,
     "currency": "USD",
     "hsCode": "870322"
@@ -11193,7 +11193,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16375,
     "currency": "USD",
     "hsCode": "870322"
@@ -11205,7 +11205,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25015.1,
     "currency": "USD",
     "hsCode": "870322"
@@ -11217,7 +11217,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19732,
     "currency": "USD",
     "hsCode": "870323"
@@ -11229,7 +11229,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18421.1,
     "currency": "USD",
     "hsCode": "870322"
@@ -11241,7 +11241,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22950,
     "currency": "USD",
     "hsCode": "870322"
@@ -11253,7 +11253,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16000,
     "currency": "USD",
     "hsCode": "870322"
@@ -11265,7 +11265,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18540,
     "currency": "USD",
     "hsCode": "870322"
@@ -11277,7 +11277,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 14500,
     "currency": "USD",
     "hsCode": "870323"
@@ -11289,7 +11289,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23300,
     "currency": "USD",
     "hsCode": "870322"
@@ -11301,7 +11301,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18500,
     "currency": "USD",
     "hsCode": "870322"
@@ -11313,7 +11313,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19582,
     "currency": "USD",
     "hsCode": "870322"
@@ -11325,7 +11325,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16800,
     "currency": "USD",
     "hsCode": "870323"
@@ -11337,7 +11337,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22879.9,
     "currency": "USD",
     "hsCode": "870322"
@@ -11349,7 +11349,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20500,
     "currency": "USD",
     "hsCode": "870322"
@@ -11361,7 +11361,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17105,
     "currency": "USD",
     "hsCode": "870322"
@@ -11373,7 +11373,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20610,
     "currency": "USD",
     "hsCode": "870322"
@@ -11385,7 +11385,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18000,
     "currency": "USD",
     "hsCode": "870323"
@@ -11397,7 +11397,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19600,
     "currency": "USD",
     "hsCode": "870323"
@@ -11409,7 +11409,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17000,
     "currency": "USD",
     "hsCode": "870322"
@@ -11421,7 +11421,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18800,
     "currency": "USD",
     "hsCode": "870323"
@@ -11433,7 +11433,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22141.2,
     "currency": "USD",
     "hsCode": "870322"
@@ -11445,7 +11445,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17583.1,
     "currency": "USD",
     "hsCode": "870323"
@@ -11457,7 +11457,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18300,
     "currency": "USD",
     "hsCode": "870323"
@@ -11469,7 +11469,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21250,
     "currency": "USD",
     "hsCode": "870322"
@@ -11481,7 +11481,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18626,
     "currency": "USD",
     "hsCode": "870322"
@@ -11493,7 +11493,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19600,
     "currency": "USD",
     "hsCode": "870322"
@@ -11505,7 +11505,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20917,
     "currency": "USD",
     "hsCode": "870322"
@@ -11517,7 +11517,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 26400.4,
     "currency": "USD",
     "hsCode": "870322"
@@ -11529,7 +11529,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17651,
     "currency": "USD",
     "hsCode": "870322"
@@ -11541,7 +11541,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19500,
     "currency": "USD",
     "hsCode": "870380"
@@ -11553,7 +11553,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 13500,
     "currency": "USD",
     "hsCode": "870380"
@@ -11565,7 +11565,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 8000,
     "currency": "USD",
     "hsCode": "870380"
@@ -11577,7 +11577,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 11300,
     "currency": "USD",
     "hsCode": "870322"
@@ -11589,7 +11589,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23500,
     "currency": "USD",
     "hsCode": "870322"
@@ -11601,7 +11601,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Pickup",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 26048,
     "currency": "USD",
     "hsCode": "870421"
@@ -11613,7 +11613,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Pickup",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21936,
     "currency": "USD",
     "hsCode": "870431"
@@ -11625,7 +11625,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Pickup",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18810,
     "currency": "USD",
     "hsCode": "870431"
@@ -11637,7 +11637,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Pickup",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20187.3,
     "currency": "USD",
     "hsCode": "870421"
@@ -11649,7 +11649,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Pickup",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27400,
     "currency": "USD",
     "hsCode": "870490"
@@ -11661,7 +11661,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Minivan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 12500,
     "currency": "USD",
     "hsCode": "870431"
@@ -11673,7 +11673,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 15500,
     "currency": "USD",
     "hsCode": "870323"
@@ -11685,7 +11685,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 15339,
     "currency": "USD",
     "hsCode": "870322"
@@ -11697,7 +11697,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18615.1,
     "currency": "USD",
     "hsCode": "870323"
@@ -11709,7 +11709,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16433,
     "currency": "USD",
     "hsCode": "870322"
@@ -11721,7 +11721,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16516,
     "currency": "USD",
     "hsCode": "870322"
@@ -11733,7 +11733,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19608.5,
     "currency": "USD",
     "hsCode": "870322"
@@ -11745,7 +11745,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22500,
     "currency": "USD",
     "hsCode": "870322"
@@ -11757,7 +11757,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17000,
     "currency": "USD",
     "hsCode": "870322"
@@ -11769,7 +11769,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 11553.09,
     "currency": "USD",
     "hsCode": "870322"
@@ -11781,7 +11781,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18500,
     "currency": "USD",
     "hsCode": "870323"
@@ -11793,7 +11793,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Pickup",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 11115,
     "currency": "USD",
     "hsCode": "870432"
@@ -11805,7 +11805,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20000,
     "currency": "USD",
     "hsCode": "870323"
@@ -11817,7 +11817,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 26927.6,
     "currency": "USD",
     "hsCode": "870360"
@@ -11829,7 +11829,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25000,
     "currency": "USD",
     "hsCode": "870322"
@@ -11853,7 +11853,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21753,
     "currency": "USD",
     "hsCode": "870323"
@@ -11865,7 +11865,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17303,
     "currency": "USD",
     "hsCode": "870323"
@@ -11877,7 +11877,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 26751,
     "currency": "USD",
     "hsCode": "870360"
@@ -11889,7 +11889,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27500,
     "currency": "USD",
     "hsCode": "870340"
@@ -11901,7 +11901,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22600,
     "currency": "USD",
     "hsCode": "870323"
@@ -11913,7 +11913,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21000,
     "currency": "USD",
     "hsCode": "870360"
@@ -11925,7 +11925,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21000,
     "currency": "USD",
     "hsCode": "870340"
@@ -11937,7 +11937,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25420,
     "currency": "USD",
     "hsCode": "870360"
@@ -11949,7 +11949,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23472.6,
     "currency": "USD",
     "hsCode": "870323"
@@ -11961,7 +11961,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27645,
     "currency": "USD",
     "hsCode": "870322"
@@ -11985,7 +11985,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21266,
     "currency": "USD",
     "hsCode": "870323"
@@ -11997,7 +11997,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 24695,
     "currency": "USD",
     "hsCode": "870360"
@@ -12009,7 +12009,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25113,
     "currency": "USD",
     "hsCode": "870340"
@@ -12021,7 +12021,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22680,
     "currency": "USD",
     "hsCode": "870323"
@@ -12033,7 +12033,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23132,
     "currency": "USD",
     "hsCode": "870323"
@@ -12045,7 +12045,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 28500,
     "currency": "USD",
     "hsCode": "870323"
@@ -12057,7 +12057,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27920,
     "currency": "USD",
     "hsCode": "870323"
@@ -12069,7 +12069,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23210,
     "currency": "USD",
     "hsCode": "870323"
@@ -12081,7 +12081,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21500,
     "currency": "USD",
     "hsCode": "870340"
@@ -12093,7 +12093,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22000,
     "currency": "USD",
     "hsCode": "870323"
@@ -12105,7 +12105,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 24250,
     "currency": "USD",
     "hsCode": "870323"
@@ -12117,7 +12117,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 30185,
     "currency": "USD",
     "hsCode": "870323"
@@ -12129,7 +12129,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21762.9,
     "currency": "USD",
     "hsCode": "870323"
@@ -12141,7 +12141,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22521,
     "currency": "USD",
     "hsCode": "870323"
@@ -12153,7 +12153,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23600,
     "currency": "USD",
     "hsCode": "870323"
@@ -12165,7 +12165,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 26500,
     "currency": "USD",
     "hsCode": "870323"
@@ -12177,7 +12177,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 26823.9,
     "currency": "USD",
     "hsCode": "870323"
@@ -12189,7 +12189,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22784,
     "currency": "USD",
     "hsCode": "870323"
@@ -12201,7 +12201,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21693.9,
     "currency": "USD",
     "hsCode": "870323"
@@ -12213,7 +12213,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 30953.7,
     "currency": "USD",
     "hsCode": "870360"
@@ -12225,7 +12225,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21878,
     "currency": "USD",
     "hsCode": "870323"
@@ -12237,7 +12237,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25584,
     "currency": "USD",
     "hsCode": "870323"
@@ -12249,7 +12249,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20243.86,
     "currency": "USD",
     "hsCode": "870360"
@@ -12261,7 +12261,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19200,
     "currency": "USD",
     "hsCode": "870322"
@@ -12273,7 +12273,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20500,
     "currency": "USD",
     "hsCode": "870323"
@@ -12285,7 +12285,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20500,
     "currency": "USD",
     "hsCode": "870322"
@@ -12297,7 +12297,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23423,
     "currency": "USD",
     "hsCode": "870323"
@@ -12309,7 +12309,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21500,
     "currency": "USD",
     "hsCode": "870323"
@@ -12321,7 +12321,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23140,
     "currency": "USD",
     "hsCode": "870323"
@@ -12333,7 +12333,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25000,
     "currency": "USD",
     "hsCode": "870340"
@@ -12345,7 +12345,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23380,
     "currency": "USD",
     "hsCode": "870323"
@@ -12357,7 +12357,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 29180,
     "currency": "USD",
     "hsCode": "870323"
@@ -12369,7 +12369,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 22200,
     "currency": "USD",
     "hsCode": "870360"
@@ -12381,7 +12381,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 26739.4,
     "currency": "USD",
     "hsCode": "870340"
@@ -12393,7 +12393,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 28700,
     "currency": "USD",
     "hsCode": "870322"
@@ -12405,7 +12405,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18500,
     "currency": "USD",
     "hsCode": "870360"
@@ -12417,7 +12417,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27000,
     "currency": "USD",
     "hsCode": "870340"
@@ -12429,7 +12429,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27000,
     "currency": "USD",
     "hsCode": "870360"
@@ -12441,7 +12441,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 24695,
     "currency": "USD",
     "hsCode": "870360"
@@ -12453,7 +12453,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20000,
     "currency": "USD",
     "hsCode": "870322"
@@ -12465,7 +12465,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20900,
     "currency": "USD",
     "hsCode": "870322"
@@ -12477,7 +12477,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17500,
     "currency": "USD",
     "hsCode": "870322"
@@ -12489,7 +12489,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 24408.7,
     "currency": "USD",
     "hsCode": "870323"
@@ -12501,7 +12501,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17153,
     "currency": "USD",
     "hsCode": "870322"
@@ -12513,7 +12513,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25400,
     "currency": "USD",
     "hsCode": "870322"
@@ -12525,7 +12525,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19300,
     "currency": "USD",
     "hsCode": "870323"
@@ -12537,7 +12537,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 23500,
     "currency": "USD",
     "hsCode": "870322"
@@ -12549,7 +12549,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21828,
     "currency": "USD",
     "hsCode": "870322"
@@ -12561,7 +12561,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20200,
     "currency": "USD",
     "hsCode": "870322"
@@ -12573,7 +12573,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17266.3,
     "currency": "USD",
     "hsCode": "870322"
@@ -12585,7 +12585,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17624,
     "currency": "USD",
     "hsCode": "870322"
@@ -12597,7 +12597,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17624,
     "currency": "USD",
     "hsCode": "870323"
@@ -12609,7 +12609,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18000,
     "currency": "USD",
     "hsCode": "870322"
@@ -12621,7 +12621,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 24000,
     "currency": "USD",
     "hsCode": "870322"
@@ -12633,7 +12633,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 19124,
     "currency": "USD",
     "hsCode": "870322"
@@ -12645,7 +12645,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21140,
     "currency": "USD",
     "hsCode": "870322"
@@ -12657,7 +12657,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16000,
     "currency": "USD",
     "hsCode": "870322"
@@ -12669,7 +12669,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 18500,
     "currency": "USD",
     "hsCode": "870322"
@@ -12681,7 +12681,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20557,
     "currency": "USD",
     "hsCode": "870322"
@@ -12693,7 +12693,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 24515,
     "currency": "USD",
     "hsCode": "870322"
@@ -12705,7 +12705,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16500,
     "currency": "USD",
     "hsCode": "870322"
@@ -12717,7 +12717,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 20138,
     "currency": "USD",
     "hsCode": "870322"
@@ -12729,7 +12729,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17700,
     "currency": "USD",
     "hsCode": "870322"
@@ -12741,7 +12741,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16800,
     "currency": "USD",
     "hsCode": "870322"
@@ -12753,7 +12753,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 27130,
     "currency": "USD",
     "hsCode": "870322"
@@ -12765,7 +12765,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 17658,
     "currency": "USD",
     "hsCode": "870322"
@@ -12777,7 +12777,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 24500,
     "currency": "USD",
     "hsCode": "870322"
@@ -12789,7 +12789,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 25500,
     "currency": "USD",
     "hsCode": "870323"
@@ -12801,7 +12801,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16963,
     "currency": "USD",
     "hsCode": "870322"
@@ -12813,7 +12813,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 21878,
     "currency": "USD",
     "hsCode": "870322"
@@ -12825,7 +12825,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 15000,
     "currency": "USD",
     "hsCode": "870322"
@@ -12837,7 +12837,7 @@ export const PRESET_DATA = [
     "trim": "",
     "engine": "",
     "bodyType": "Sedan",
-    "origin": "China",
+    "origin": "USA",
     "hdv": 16757,
     "currency": "USD",
     "hsCode": "870322"

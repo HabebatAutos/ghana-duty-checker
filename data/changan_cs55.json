@@ -1,0 +1,21 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "CS55",
+        "Trim Level": "NIL",
+        "Origin Code": null,
+        "HDV": 18500,
+        "Currency": "USD",
+        "HS Code": 8703222000,
+        "Body Style": "SUV",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 1.5,
+        "Engine Capacity (cc)": 1494,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "7-Speed DCT",
+        "Seats": 5
+    }
+]

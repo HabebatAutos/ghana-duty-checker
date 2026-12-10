@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "BENBEN E-STAR",
+        "Trim Level": "NIL",
+        "Origin Code": null,
+        "HDV": 10805.1,
+        "Currency": "USD",
+        "HS Code": 8703802000,
+        "Body Style": "Hatchback",
+        "Fuel Type": "BEV",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 0,
+        "Engine Capacity (cc)": 0,
+        "Cylinders": 0,
+        "Turbo": "No",
+        "Transmission": "Single-Speed",
+        "Seats": 4
+    },
+    {
+        "Year of Manufacture": 2022,
+        "Make": "CHANGAN",
+        "Model": "BENBEN E-STAR",
+        "Trim Level": "NIL",
+        "Origin Code": null,
+        "HDV": 8450,
+        "Currency": "USD",
+        "HS Code": 8703802000,
+        "Body Style": "Hatchback",
+        "Fuel Type": "BEV",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 0,
+        "Engine Capacity (cc)": 0,
+        "Cylinders": 0,
+        "Turbo": "No",
+        "Transmission": "Single-Speed",
+        "Seats": 4
+    }
+]
