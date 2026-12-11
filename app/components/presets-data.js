@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-10
+// Generated on: 2026-12-11
 
 export const PRESET_DATA = [
   {
@@ -15135,126 +15135,6 @@ export const PRESET_DATA = [
     "hsCode": "870421"
   },
   {
-    "year": "2020",
-    "make": "CHANGAN",
-    "model": "SC1031SBAM6",
-    "trim": "Kuayue Wang X5 1.6L Petrol Single-Cab",
-    "engine": "",
-    "bodyType": "Light Truck",
-    "origin": "China",
-    "hdv": 17428,
-    "currency": "USD",
-    "hsCode": "870431"
-  },
-  {
-    "year": "2022",
-    "make": "CHANGAN",
-    "model": "SC1034XDD6B1",
-    "trim": "Kuayue V3 1.5L Petrol Box Light Truck",
-    "engine": "",
-    "bodyType": "Light Truck",
-    "origin": "China",
-    "hdv": 11115,
-    "currency": "USD",
-    "hsCode": "870432"
-  },
-  {
-    "year": "2019",
-    "make": "CHANGAN",
-    "model": "SC1035SCB6",
-    "trim": "Shenqi T20L 1.5L Petrol Single-Cab",
-    "engine": "",
-    "bodyType": "Light Truck",
-    "origin": "China",
-    "hdv": 18500,
-    "currency": "USD",
-    "hsCode": "870431"
-  },
-  {
-    "year": "2019",
-    "make": "CHANGAN",
-    "model": "SC1035SCBF6",
-    "trim": "Shenqi T20L 1.5L Petrol Double-Cab",
-    "engine": "",
-    "bodyType": "Light Truck",
-    "origin": "China",
-    "hdv": 18500,
-    "currency": "USD",
-    "hsCode": "870431"
-  },
-  {
-    "year": "2017",
-    "make": "CHANGAN",
-    "model": "SC1035SG5",
-    "trim": "Shenqi T20 1.5L Petrol Single-Cab",
-    "engine": "",
-    "bodyType": "Light Truck",
-    "origin": "China",
-    "hdv": 15500,
-    "currency": "USD",
-    "hsCode": "870431"
-  },
-  {
-    "year": "2017",
-    "make": "CHANGAN",
-    "model": "SC1035SGC5",
-    "trim": "Shenqi T20 1.8T Diesel Single-Cab",
-    "engine": "",
-    "bodyType": "Light Truck",
-    "origin": "China",
-    "hdv": 15500,
-    "currency": "USD",
-    "hsCode": "870421"
-  },
-  {
-    "year": "2016",
-    "make": "CHANGAN",
-    "model": "SC6458A5",
-    "trim": "CX70 1.6L Manual Luxury 7-Seat",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "China",
-    "hdv": 13435,
-    "currency": "USD",
-    "hsCode": "870323"
-  },
-  {
-    "year": "2016",
-    "make": "CHANGAN",
-    "model": "SC6471A5",
-    "trim": "CS75 1.8T Automatic Prestige",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "China",
-    "hdv": 14500,
-    "currency": "USD",
-    "hsCode": "870323"
-  },
-  {
-    "year": "2022",
-    "make": "CHANGAN",
-    "model": "SC6479ADA6",
-    "trim": "CS75 Plus 2.0T 8AT Flagship",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "China",
-    "hdv": 20000,
-    "currency": "USD",
-    "hsCode": "870323"
-  },
-  {
-    "year": "2021",
-    "make": "CHANGAN",
-    "model": "SC6491AB6",
-    "trim": "UNI-K 2.0T AWD 8AT Prestige",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "China",
-    "hdv": 25125,
-    "currency": "USD",
-    "hsCode": "870323"
-  },
-  {
     "year": "2021",
     "make": "CHANGAN",
     "model": "SC6493AAA6",
@@ -15301,18 +15181,6 @@ export const PRESET_DATA = [
     "hdv": 27500,
     "currency": "USD",
     "hsCode": "870360"
-  },
-  {
-    "year": "2016",
-    "make": "CHANGAN",
-    "model": "SC7106C5Y",
-    "trim": "Benben Mini 1.0L AMT Elite",
-    "engine": "",
-    "bodyType": "Hatchback",
-    "origin": "China",
-    "hdv": 9800,
-    "currency": "USD",
-    "hsCode": "870321"
   },
   {
     "year": "2022",
