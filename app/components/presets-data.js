@@ -88032,7 +88032,7 @@ export const PRESET_DATA = [
     "origin": "South Korea",
     "hdv": 32915,
     "currency": "USD",
-    "hsCode": "870323"
+    "hsCode": "870332"
   },
   {
     "year": "2016",
