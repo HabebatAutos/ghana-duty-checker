@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-15
+// Generated on: 2026-12-16
 
 export const PRESET_DATA = [
   {
@@ -240471,15 +240471,135 @@ export const PRESET_DATA = [
     "hsCode": "870332"
   },
   {
-    "year": "2015",
+    "year": "2018",
     "make": "TOYOTA",
     "model": "VIOS",
-    "trim": "J",
+    "trim": "1.5L CVT Chuangxing Edition (创行版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 14227.4,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Chuangxing Edition (创行版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 14227,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Chuangxing Edition (创行版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 14224.4,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Classic (經典版)",
     "engine": "",
     "bodyType": "Sedan",
     "origin": "USA",
-    "hdv": 13020,
+    "hdv": 14227.4,
     "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Classic (經典版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "USA",
+    "hdv": 1276928,
+    "currency": "JPY",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Classic (經典版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "USA",
+    "hdv": 13500,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Classic (經典版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "Japan",
+    "hdv": 1276928.34,
+    "currency": "JPY",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Luxury (豪華版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "USA",
+    "hdv": 1500000,
+    "currency": "JPY",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT YaZhi / Elegant (雅緻版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "USA",
+    "hdv": 1058125,
+    "currency": "JPY",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L CVT Zhixing Edition (智行版)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 14654,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS",
+    "trim": "1.5L E CVT",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "USA",
+    "hdv": 625489,
+    "currency": "JPY",
     "hsCode": "870322"
   },
   {
@@ -240507,18 +240627,6 @@ export const PRESET_DATA = [
     "hsCode": "870322"
   },
   {
-    "year": "2013",
-    "make": "TOYOTA",
-    "model": "VIOS",
-    "trim": "J",
-    "engine": "",
-    "bodyType": "Sedan",
-    "origin": "USA",
-    "hdv": 944071,
-    "currency": "JPY",
-    "hsCode": "870322"
-  },
-  {
     "year": "2012",
     "make": "TOYOTA",
     "model": "VIOS",
@@ -240531,15 +240639,27 @@ export const PRESET_DATA = [
     "hsCode": "870322"
   },
   {
-    "year": "2012",
+    "year": "2018",
     "make": "TOYOTA",
-    "model": "VIOS",
-    "trim": "J",
+    "model": "VIOS FS",
+    "trim": "1.5L CVT Fengchi Edition (锋驰版)",
     "engine": "",
-    "bodyType": "Sedan",
-    "origin": "USA",
-    "hdv": 805267,
-    "currency": "JPY",
+    "bodyType": "Hatchback",
+    "origin": "China",
+    "hdv": 14227.4,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2018",
+    "make": "TOYOTA",
+    "model": "VIOS FS",
+    "trim": "1.5L CVT Fengchi Edition (锋驰版)",
+    "engine": "",
+    "bodyType": "Hatchback",
+    "origin": "China",
+    "hdv": 14227,
+    "currency": "USD",
     "hsCode": "870322"
   },
   {
