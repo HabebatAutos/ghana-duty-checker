@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "P55B3",
+    "Trim Level": "Captain / Dollicar Light Cargo Truck",
+    "Origin Code": "CN",
+    "HDV": 25250,
+    "Currency": "USD",
+    "HS Code": "8704212000",
+    "Body Style": "Cargo Truck",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 3.0,
+    "Engine Capacity (cc)": 2953,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 3
+  }
+]

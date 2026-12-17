@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "K05S",
+    "Trim Level": "DFSK K05S 1.2L Standard Cargo Van 5MT",
+    "Origin Code": "CN",
+    "HDV": 8500,
+    "Currency": "USD",
+    "HS Code": "8704312000",
+    "Body Style": "Cargo Van",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 1.2,
+    "Engine Capacity (cc)": 1240,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 2
+  }
+]

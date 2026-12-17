@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "FENGON",
+    "Trim Level": "Fengon 500 1.5L Elite CVT",
+    "Origin Code": "CN",
+    "HDV": 11274,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1498,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "CVT",
+    "Seats": 5
+  }
+]

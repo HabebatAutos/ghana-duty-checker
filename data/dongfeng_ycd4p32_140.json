@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "YCD4P32-140",
+    "Trim Level": "Light-Duty 4x2 Cargo Truck (140HP)",
+    "Origin Code": "CN",
+    "HDV": 30000,
+    "Currency": "USD",
+    "HS Code": "8704212000",
+    "Body Style": "Cargo Truck",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 3.8,
+    "Engine Capacity (cc)": 3760,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 3
+  }
+]

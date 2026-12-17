@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG DFAC",
+    "Model": "CY4100Q",
+    "Trim Level": "Special Purpose Chassis / Truck",
+    "Origin Code": "CN",
+    "HDV": 27000,
+    "Currency": "USD",
+    "HS Code": "8705900000",
+    "Body Style": "Special Purpose Vehicle",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 3.7,
+    "Engine Capacity (cc)": 3707,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 3
+  }
+]

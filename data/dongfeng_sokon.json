@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "Sokon",
+    "Trim Level": "DFSK C37 / K07S Commercial Cargo Van",
+    "Origin Code": "CN",
+    "HDV": 16191,
+    "Currency": "USD",
+    "HS Code": "8704212000",
+    "Body Style": "Cargo Van",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1498,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 2
+  }
+]

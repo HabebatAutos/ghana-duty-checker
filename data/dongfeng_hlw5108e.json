@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "HLW5108E",
+    "Trim Level": "Heavy Cargo / Dump Truck (Diesel >20t GVW)",
+    "Origin Code": "CN",
+    "HDV": 58000,
+    "Currency": "USD",
+    "HS Code": "8704232000",
+    "Body Style": "Dump Truck",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "6x4",
+    "Engine Capacity (L)": 6.7,
+    "Engine Capacity (cc)": 6700,
+    "Cylinders": 6,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 3
+  }
+]

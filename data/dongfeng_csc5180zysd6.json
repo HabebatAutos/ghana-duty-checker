@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "CSC5180ZYSD6",
+    "Trim Level": "Tianjin Refuse Compactor Truck",
+    "Origin Code": "CN",
+    "HDV": 42000,
+    "Currency": "USD",
+    "HS Code": "8704222000",
+    "Body Style": "Refuse Truck",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 4.5,
+    "Engine Capacity (cc)": 4500,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 3
+  }
+]

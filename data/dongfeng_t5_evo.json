@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "T5 EVO",
+    "Trim Level": "Forthing T5 EVO 1.5TD Platinum 7DCT",
+    "Origin Code": "CN",
+    "HDV": 16500,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1481,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "DFL1160BX4",
+    "Trim Level": "Tianjin 4x2 Cargo Truck (180HP)",
+    "Origin Code": "CN",
+    "HDV": 22000,
+    "Currency": "USD",
+    "HS Code": "8704222000",
+    "Body Style": "Cargo Truck",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 4.5,
+    "Engine Capacity (cc)": 4500,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 3
+  }
+]

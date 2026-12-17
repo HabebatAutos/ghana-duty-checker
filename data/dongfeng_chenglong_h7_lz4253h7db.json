@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG CHENGLONG",
+    "Model": "H7 LZ4253H7DB",
+    "Trim Level": "H7 6x4 Tractor Head (500HP)",
+    "Origin Code": "CN",
+    "HDV": 40000,
+    "Currency": "USD",
+    "HS Code": "8701212000",
+    "Body Style": "Road Tractor",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "6x4",
+    "Engine Capacity (L)": 12.5,
+    "Engine Capacity (cc)": 12540,
+    "Cylinders": 6,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 2
+  }
+]

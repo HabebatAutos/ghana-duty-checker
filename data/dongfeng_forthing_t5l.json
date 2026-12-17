@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "FORTHING T5L",
+    "Trim Level": "1.5T Luxury 7-Seater 6AT",
+    "Origin Code": "CN",
+    "HDV": 18500,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1468,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 7
+  }
+]

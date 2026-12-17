@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "ZN1036U5M6",
+    "Trim Level": "Rich 6 (Ruiqi 6) 2.3T 2WD Standard 5MT",
+    "Origin Code": "CN",
+    "HDV": 18000,
+    "Currency": "USD",
+    "HS Code": "8704212000",
+    "Body Style": "Pickup",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 2.3,
+    "Engine Capacity (cc)": 2298,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 5
+  }
+]

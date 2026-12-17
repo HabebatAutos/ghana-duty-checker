@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2020,
+    "Make": "DONGFENG",
+    "Model": "XZC5141",
+    "Trim Level": "Special Purpose Truck / Chassis",
+    "Origin Code": "CN",
+    "HDV": 45500,
+    "Currency": "USD",
+    "HS Code": "8705900000",
+    "Body Style": "Special Purpose Vehicle",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD (4x2)",
+    "Engine Capacity (L)": 4.5,
+    "Engine Capacity (cc)": 4500,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual",
+    "Seats": 3
+  }
+]
