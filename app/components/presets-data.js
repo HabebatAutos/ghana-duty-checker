@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-17
+// Generated on: 2026-12-18
 
 export const PRESET_DATA = [
   {
@@ -28817,6 +28817,30 @@ export const PRESET_DATA = [
   {
     "year": "2020",
     "make": "DONGFENG",
+    "model": "AEOLUS E70",
+    "trim": "500 Basic / Fleet Edition (47.3 kWh)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 20000,
+    "currency": "USD",
+    "hsCode": "870380"
+  },
+  {
+    "year": "2020",
+    "make": "DONGFENG",
+    "model": "AEOLUS E70",
+    "trim": "600 Super Edition (61.3 kWh)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 21811,
+    "currency": "USD",
+    "hsCode": "870380"
+  },
+  {
+    "year": "2020",
+    "make": "DONGFENG",
     "model": "AEOLUS SHINE GS",
     "trim": "Yixuan GS 230T Automatic Black Edition",
     "engine": "",
@@ -28829,6 +28853,18 @@ export const PRESET_DATA = [
   {
     "year": "2020",
     "make": "DONGFENG",
+    "model": "CHENGLONG H7",
+    "trim": "H7 6x4 Tractor Head (500HP)",
+    "engine": "",
+    "bodyType": "Road Tractor",
+    "origin": "China",
+    "hdv": 40000,
+    "currency": "USD",
+    "hsCode": "870121"
+  },
+  {
+    "year": "2020",
+    "make": "DONGFENG",
     "model": "CSC5180ZYSD6",
     "trim": "Tianjin Refuse Compactor Truck",
     "engine": "",
@@ -28837,6 +28873,18 @@ export const PRESET_DATA = [
     "hdv": 42000,
     "currency": "USD",
     "hsCode": "870422"
+  },
+  {
+    "year": "2020",
+    "make": "DONGFENG",
+    "model": "DFAC",
+    "trim": "Special Purpose Chassis / Truck",
+    "engine": "",
+    "bodyType": "Special Purpose Vehicle",
+    "origin": "China",
+    "hdv": 27000,
+    "currency": "USD",
+    "hsCode": "870590"
   },
   {
     "year": "2020",
@@ -28925,7 +28973,7 @@ export const PRESET_DATA = [
   {
     "year": "2020",
     "make": "DONGFENG",
-    "model": "EX 1 PRO",
+    "model": "EX1 PRO",
     "trim": "Nano EX1 / EX1 Pro Standard (26.8 kWh)",
     "engine": "",
     "bodyType": "Hatchback",
@@ -28974,6 +29022,30 @@ export const PRESET_DATA = [
     "year": "2020",
     "make": "DONGFENG",
     "model": "FENGON IX5",
+    "trim": "1.5T Luxury / Prestige CVT (Korea)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "South Korea",
+    "hdv": 19500,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2020",
+    "make": "DONGFENG",
+    "model": "FENGON IX5",
+    "trim": "1.5T Standard / Basic CVT (Korea)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "South Korea",
+    "hdv": 15500,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2020",
+    "make": "DONGFENG",
+    "model": "FENGON IX5",
     "trim": "220T Zhiyue (Smart) CVT",
     "engine": "",
     "bodyType": "SUV",
@@ -28986,7 +29058,7 @@ export const PRESET_DATA = [
     "year": "2020",
     "make": "DONGFENG",
     "model": "FENGXING",
-    "trim": "Forthing T5 / Jingyi X5 1.6L CVT",
+    "trim": "Forthing T5 / Joyear X5 1.6L CVT",
     "engine": "",
     "bodyType": "SUV",
     "origin": "China",
@@ -29034,7 +29106,7 @@ export const PRESET_DATA = [
     "year": "2020",
     "make": "DONGFENG",
     "model": "P55B3",
-    "trim": "Captain / Dollicar Light Cargo Truck",
+    "trim": "Captain / Dolica Light Cargo Truck",
     "engine": "",
     "bodyType": "Cargo Truck",
     "origin": "China",
@@ -29057,7 +29129,7 @@ export const PRESET_DATA = [
   {
     "year": "2020",
     "make": "DONGFENG",
-    "model": "Sokon",
+    "model": "SOKON",
     "trim": "DFSK C37 / K07S Commercial Cargo Van",
     "engine": "",
     "bodyType": "Cargo Van",
@@ -29161,78 +29233,6 @@ export const PRESET_DATA = [
     "hdv": 19000,
     "currency": "USD",
     "hsCode": "870421"
-  },
-  {
-    "year": "2020",
-    "make": "DONGFENG AEOLUS",
-    "model": "E70",
-    "trim": "500 Basic / Fleet Edition (47.3 kWh)",
-    "engine": "",
-    "bodyType": "Sedan",
-    "origin": "China",
-    "hdv": 20000,
-    "currency": "USD",
-    "hsCode": "870380"
-  },
-  {
-    "year": "2020",
-    "make": "DONGFENG AEOLUS",
-    "model": "E70",
-    "trim": "600 Super Edition (61.3 kWh)",
-    "engine": "",
-    "bodyType": "Sedan",
-    "origin": "China",
-    "hdv": 21811,
-    "currency": "USD",
-    "hsCode": "870380"
-  },
-  {
-    "year": "2020",
-    "make": "DONGFENG CHENGLONG",
-    "model": "H7 LZ4253H7DB",
-    "trim": "H7 6x4 Tractor Head (500HP)",
-    "engine": "",
-    "bodyType": "Road Tractor",
-    "origin": "China",
-    "hdv": 40000,
-    "currency": "USD",
-    "hsCode": "870121"
-  },
-  {
-    "year": "2020",
-    "make": "DONGFENG DFAC",
-    "model": "CY4100Q",
-    "trim": "Special Purpose Chassis / Truck",
-    "engine": "",
-    "bodyType": "Special Purpose Vehicle",
-    "origin": "China",
-    "hdv": 27000,
-    "currency": "USD",
-    "hsCode": "870590"
-  },
-  {
-    "year": "2020",
-    "make": "DONGFENG FENGON",
-    "model": "IX5",
-    "trim": "1.5T Luxury / Prestige CVT (Korea)",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "South Korea",
-    "hdv": 19500,
-    "currency": "USD",
-    "hsCode": "870322"
-  },
-  {
-    "year": "2020",
-    "make": "DONGFENG FENGON",
-    "model": "IX5",
-    "trim": "1.5T Standard / Basic CVT (Korea)",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "South Korea",
-    "hdv": 15500,
-    "currency": "USD",
-    "hsCode": "870322"
   },
   {
     "year": "2013",
