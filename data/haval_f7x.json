@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "HAVAL",
+    "Model": "F7X",
+    "Trim Level": "2.0T 2WD i-Tech (极智科技版)",
+    "Origin Code": "CN",
+    "HDV": 17630,
+    "Currency": "USD",
+    "HS Code": "8703232000",
+    "Body Style": "Compact Coupe SUV / Crossover",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "2WD (FWD)",
+    "Engine Capacity (L)": 2.0,
+    "Engine Capacity (cc)": 1967,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "7-Speed Wet DCT",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2019,
+    "Make": "HAVAL",
+    "Model": "F7X",
+    "Trim Level": "2.0T 2WD i-Trend (极智潮玩版)",
+    "Origin Code": "HK",
+    "HDV": 20150,
+    "Currency": "USD",
+    "HS Code": "8703232000",
+    "Body Style": "Compact Coupe SUV / Crossover",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "2WD (FWD)",
+    "Engine Capacity (L)": 2.0,
+    "Engine Capacity (cc)": 1967,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "7-Speed Wet DCT",
+    "Seats": 5
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "HAVAL",
+    "Model": "F7",
+    "Trim Level": "1.5T 2WD i-Show (i秀)",
+    "Origin Code": "CN",
+    "HDV": 15763,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "Compact SUV / Crossover",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "2WD (FWD)",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1499,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "7-Speed Wet DCT",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2019,
+    "Make": "HAVAL",
+    "Model": "F7",
+    "Trim Level": "1.5T 2WD i-Trend (i潮)",
+    "Origin Code": "CN",
+    "HDV": 20160,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "Compact SUV / Crossover",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "2WD (FWD)",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1499,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "7-Speed Wet DCT",
+    "Seats": 5
+  }
+]
