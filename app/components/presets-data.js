@@ -24507,18 +24507,6 @@ export const PRESET_DATA = [
     "hsCode": "870332"
   },
   {
-    "year": "2017",
-    "make": "DAF",
-    "model": "XF 460",
-    "trim": "Space Cab (4x2)",
-    "engine": "",
-    "bodyType": "Tractor Unit",
-    "origin": "Netherlands",
-    "hdv": 108000,
-    "currency": "EUR",
-    "hsCode": "870121"
-  },
-  {
     "year": "2012",
     "make": "DODGE",
     "model": "AVENGER",
