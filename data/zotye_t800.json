@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2017,
+    "Make": "ZOTYE",
+    "Model": "T800",
+    "Trim Level": "2.0T DCT Luxury 7-Seater",
+    "Origin Code": "CN",
+    "HDV": 21300,
+    "Currency": "USD",
+    "HS Code": "8703232000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 2.0,
+    "Engine Capacity (cc)": 1995,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 7
+  }
+]
