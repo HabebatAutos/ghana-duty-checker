@@ -47650,7 +47650,7 @@ export const PRESET_DATA = [
     "engine": "",
     "bodyType": "Compact SUV / Crossover",
     "origin": "China",
-    "hdv": 20500,
+    "hdv": 14700,
     "currency": "USD",
     "hsCode": "870322"
   },
@@ -47662,7 +47662,7 @@ export const PRESET_DATA = [
     "engine": "",
     "bodyType": "Compact SUV / Crossover",
     "origin": "China",
-    "hdv": 20500,
+    "hdv": 15880,
     "currency": "USD",
     "hsCode": "870322"
   },
@@ -47674,7 +47674,7 @@ export const PRESET_DATA = [
     "engine": "",
     "bodyType": "Compact SUV / Crossover",
     "origin": "China",
-    "hdv": 20500,
+    "hdv": 17050,
     "currency": "USD",
     "hsCode": "870322"
   },
