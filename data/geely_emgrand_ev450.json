@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "GEELY",
+    "Model": "EMGRAND EV450",
+    "Trim Level": "EV450 Jinqu / Progressive (52 kWh)",
+    "Origin Code": "CN",
+    "HDV": 22166.5,
+    "Currency": "USD",
+    "HS Code": "8703802000",
+    "Body Style": "Sedan",
+    "Fuel Type": "Electric",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": null,
+    "Engine Capacity (cc)": null,
+    "Cylinders": null,
+    "Turbo": "No",
+    "Transmission": "Single-Speed",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2019,
+    "Make": "GEELY",
+    "Model": "EMGRAND EV450",
+    "Trim Level": "EV450 Zunshang / Flagship (52 kWh)",
+    "Origin Code": "CN",
+    "HDV": 33537,
+    "Currency": "USD",
+    "HS Code": "8703802000",
+    "Body Style": "Sedan",
+    "Fuel Type": "Electric",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": null,
+    "Engine Capacity (cc)": null,
+    "Cylinders": null,
+    "Turbo": "No",
+    "Transmission": "Single-Speed",
+    "Seats": 5
+  }
+]

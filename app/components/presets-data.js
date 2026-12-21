@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-20
+// Generated on: 2026-12-21
 
 export const PRESET_DATA = [
   {
@@ -47595,40 +47595,208 @@ export const PRESET_DATA = [
     "hsCode": "870421"
   },
   {
-    "year": "2024",
+    "year": "2019",
     "make": "GEELY",
     "model": "BINYUE",
-    "trim": "BINYUE",
+    "trim": "260T Battle / You (7DCT)",
     "engine": "",
     "bodyType": "SUV",
     "origin": "China",
-    "hdv": 9000,
+    "hdv": 17509,
     "currency": "USD",
     "hsCode": "870322"
   },
   {
-    "year": "2021",
+    "year": "2019",
     "make": "GEELY",
     "model": "BINYUE",
-    "trim": "BINYUE",
+    "trim": "260T Knight / Lieqing (7DCT)",
     "engine": "",
     "bodyType": "SUV",
     "origin": "China",
-    "hdv": 14453.7,
+    "hdv": 15350,
+    "currency": "USD",
+    "hsCode": "870360"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "BOYUE",
+    "trim": "1.8TD Zhilian / Smart Connect (6AT)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 17992,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "BOYUE",
+    "trim": "1.8TD Zhizun / Supreme 4WD (6AT)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 28700,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2017",
+    "make": "GEELY",
+    "model": "BOYUE",
+    "trim": "1.8TD Zhihui / Luxury (6AT)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 18500,
     "currency": "USD",
     "hsCode": "870322"
   },
   {
-    "year": "2020",
+    "year": "2019",
     "make": "GEELY",
-    "model": "BINYUE",
-    "trim": "BINYUE",
+    "model": "COOLRAY",
+    "trim": "1.5T Comfort / Dynamic (7DCT)",
     "engine": "",
     "bodyType": "SUV",
     "origin": "China",
-    "hdv": 19800,
+    "hdv": 15500,
     "currency": "USD",
     "hsCode": "870322"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "DIHAO",
+    "trim": "Emgrand PHEV / GL PHEV (7DCT)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 15350,
+    "currency": "USD",
+    "hsCode": "870360"
+  },
+  {
+    "year": "2023",
+    "make": "GEELY",
+    "model": "EMGRAND",
+    "trim": "4th Gen Champion Edition 1.5L Luxury (CVT)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 13289,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2017",
+    "make": "GEELY",
+    "model": "EMGRAND EV300",
+    "trim": "EV300 Elite (45.3 kWh)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 18500,
+    "currency": "USD",
+    "hsCode": "870380"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "EMGRAND EV450",
+    "trim": "EV450 Jinqu / Progressive (52 kWh)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 22166.5,
+    "currency": "USD",
+    "hsCode": "870380"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "EMGRAND EV450",
+    "trim": "EV450 Zunshang / Flagship (52 kWh)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 33537,
+    "currency": "USD",
+    "hsCode": "870380"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "EMGRAND GL",
+    "trim": "1.5T PHEV Zhixiang (7DCT)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 15350,
+    "currency": "USD",
+    "hsCode": "870360"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "EMGRAND GL",
+    "trim": "Emgrand GL 1.5T PHEV Zhixiang (7DCT)",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "China",
+    "hdv": 15350,
+    "currency": "USD",
+    "hsCode": "870360"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "EMGRAND GS",
+    "trim": "1.4T Ya / Elegant (CVT)",
+    "engine": "",
+    "bodyType": "Crossover / SUV",
+    "origin": "China",
+    "hdv": 17449.8,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2017",
+    "make": "GEELY",
+    "model": "EMGRAND GS",
+    "trim": "1.3T Elegant Edition (6DCT)",
+    "engine": "",
+    "bodyType": "Crossover / SUV",
+    "origin": "China",
+    "hdv": 15103.7,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2017",
+    "make": "GEELY",
+    "model": "EMGRAND GS",
+    "trim": "1.8L Elegant Edition (6DCT)",
+    "engine": "",
+    "bodyType": "Crossover / SUV",
+    "origin": "China",
+    "hdv": 18051.7,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2017",
+    "make": "GEELY",
+    "model": "EMGRAND GS",
+    "trim": "1.8L Sport Edition (6DCT)",
+    "engine": "",
+    "bodyType": "Crossover / SUV",
+    "origin": "China",
+    "hdv": 18430.9,
+    "currency": "USD",
+    "hsCode": "870323"
   },
   {
     "year": "2019",
@@ -47641,6 +47809,30 @@ export const PRESET_DATA = [
     "hdv": 18500,
     "currency": "USD",
     "hsCode": "870360"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "TUGELLA 300T",
+    "trim": "300T Tanxingzhe / Explorer (7DCT)",
+    "engine": "",
+    "bodyType": "Coupe SUV",
+    "origin": "USA",
+    "hdv": 20388,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2023",
+    "make": "GEELY",
+    "model": "XINGYUE L",
+    "trim": "2.0TD High-Power Flagship (8AT)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 15500,
+    "currency": "USD",
+    "hsCode": "870323"
   },
   {
     "year": "2019",

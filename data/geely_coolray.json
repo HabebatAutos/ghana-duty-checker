@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "GEELY",
+    "Model": "COOLRAY",
+    "Trim Level": "1.5T Comfort / Dynamic (7DCT)",
+    "Origin Code": "CN",
+    "HDV": 15500,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1477,
+    "Cylinders": 3,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
+]

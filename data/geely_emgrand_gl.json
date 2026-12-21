@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "GEELY",
+    "Model": "EMGRAND GL",
+    "Trim Level": "1.5T PHEV Zhixiang (7DCT)",
+    "Origin Code": "CN",
+    "HDV": 15350,
+    "Currency": "USD",
+    "HS Code": "8703602000",
+    "Body Style": "Sedan",
+    "Fuel Type": "Plug-in Hybrid",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1477,
+    "Cylinders": 3,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2019,
+    "Make": "GEELY",
+    "Model": "EMGRAND GL",
+    "Trim Level": "Emgrand GL 1.5T PHEV Zhixiang (7DCT)",
+    "Origin Code": "CN",
+    "HDV": 15350,
+    "Currency": "USD",
+    "HS Code": "8703602000",
+    "Body Style": "Sedan",
+    "Fuel Type": "Plug-in Hybrid",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1477,
+    "Cylinders": 3,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
+]
