@@ -197265,7 +197265,7 @@ export const PRESET_DATA = [
     "trim": "Active 1.2 PureTech 110",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "USA",
+    "origin": "Belgium",
     "hdv": 17685,
     "currency": "EUR",
     "hsCode": "870322"
@@ -197277,7 +197277,7 @@ export const PRESET_DATA = [
     "trim": "Signature 1.2 PureTech 110",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "USA",
+    "origin": "Belgium",
     "hdv": 18680,
     "currency": "EUR",
     "hsCode": "870322"
@@ -197289,7 +197289,7 @@ export const PRESET_DATA = [
     "trim": "Allure 1.2 PureTech 110",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "USA",
+    "origin": "Belgium",
     "hdv": 19255,
     "currency": "EUR",
     "hsCode": "870322"
@@ -197301,7 +197301,7 @@ export const PRESET_DATA = [
     "trim": "GT Line 1.2 PureTech 110",
     "engine": "",
     "bodyType": "SUV",
-    "origin": "USA",
+    "origin": "Belgium",
     "hdv": 20580,
     "currency": "EUR",
     "hsCode": "870322"
