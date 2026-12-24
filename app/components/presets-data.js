@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-21
+// Generated on: 2026-12-24
 
 export const PRESET_DATA = [
   {
@@ -197259,6 +197259,54 @@ export const PRESET_DATA = [
     "hsCode": "870322"
   },
   {
+    "year": "2019",
+    "make": "PEUGEOT",
+    "model": "2008",
+    "trim": "Active 1.2 PureTech 110",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "USA",
+    "hdv": 17685,
+    "currency": "EUR",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2019",
+    "make": "PEUGEOT",
+    "model": "2008",
+    "trim": "Signature 1.2 PureTech 110",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "USA",
+    "hdv": 18680,
+    "currency": "EUR",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2019",
+    "make": "PEUGEOT",
+    "model": "2008",
+    "trim": "Allure 1.2 PureTech 110",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "USA",
+    "hdv": 19255,
+    "currency": "EUR",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2019",
+    "make": "PEUGEOT",
+    "model": "2008",
+    "trim": "GT Line 1.2 PureTech 110",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "USA",
+    "hdv": 20580,
+    "currency": "EUR",
+    "hsCode": "870322"
+  },
+  {
     "year": "2018",
     "make": "PEUGEOT",
     "model": "2008",
@@ -197460,18 +197508,6 @@ export const PRESET_DATA = [
     "origin": "Netherlands",
     "hdv": 12312,
     "currency": "EUR",
-    "hsCode": "870322"
-  },
-  {
-    "year": "2014",
-    "make": "PEUGEOT",
-    "model": "2008",
-    "trim": "",
-    "engine": "",
-    "bodyType": "SUV",
-    "origin": "Japan",
-    "hdv": 2282532.6,
-    "currency": "JPY",
     "hsCode": "870322"
   },
   {
