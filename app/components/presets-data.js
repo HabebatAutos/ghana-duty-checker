@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-24
+// Generated on: 2026-12-26
 
 export const PRESET_DATA = [
   {
@@ -4223,6 +4223,30 @@ export const PRESET_DATA = [
     "bodyType": "Sedan",
     "origin": "Canada",
     "hdv": 40450,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2019",
+    "make": "BMW",
+    "model": "330I XDRIVE",
+    "trim": "Luxury Line",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "USA",
+    "hdv": 44200,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2019",
+    "make": "BMW",
+    "model": "330I XDRIVE",
+    "trim": "M Sport",
+    "engine": "",
+    "bodyType": "Sedan",
+    "origin": "USA",
+    "hdv": 47250,
     "currency": "USD",
     "hsCode": "870323"
   },
