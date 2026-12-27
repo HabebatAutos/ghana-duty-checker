@@ -118479,6 +118479,78 @@ export const PRESET_DATA = [
     "hsCode": "870323"
   },
   {
+    "year": "2019",
+    "make": "JINBEI",
+    "model": "DAHAI SHI L",
+    "trim": "Grand Haise L Hybrid (14-15 Seater)",
+    "engine": "",
+    "bodyType": "Minibus",
+    "origin": "China",
+    "hdv": 22152,
+    "currency": "USD",
+    "hsCode": "870220"
+  },
+  {
+    "year": "2019",
+    "make": "JINBEI",
+    "model": "GRACE",
+    "trim": "2.0L Express Flagship (9-11 Seater)",
+    "engine": "",
+    "bodyType": "MPV",
+    "origin": "China",
+    "hdv": 26524,
+    "currency": "USD",
+    "hsCode": "870290"
+  },
+  {
+    "year": "2019",
+    "make": "JINBEI",
+    "model": "GRAND HAISE",
+    "trim": "2.5TD Diesel LWB (14-16 Seater)",
+    "engine": "",
+    "bodyType": "Minibus",
+    "origin": "China",
+    "hdv": 25649.69,
+    "currency": "USD",
+    "hsCode": "870210"
+  },
+  {
+    "year": "2019",
+    "make": "JINBEI",
+    "model": "GRAND HIACE",
+    "trim": "Standard 2.4L (14-15 Seater)",
+    "engine": "",
+    "bodyType": "Minibus",
+    "origin": "China",
+    "hdv": 19500,
+    "currency": "USD",
+    "hsCode": "870290"
+  },
+  {
+    "year": "2019",
+    "make": "JINBEI",
+    "model": "HAISE",
+    "trim": "SY6498M1S3BHY (10-11 Seater)",
+    "engine": "",
+    "bodyType": "Minibus",
+    "origin": "China",
+    "hdv": 10800,
+    "currency": "USD",
+    "hsCode": "870290"
+  },
+  {
+    "year": "2019",
+    "make": "JINBEI",
+    "model": "SY6548G5S3BHY",
+    "trim": "Grand Haise LWB High-Roof (16 Seater)",
+    "engine": "",
+    "bodyType": "Minibus",
+    "origin": "China",
+    "hdv": 30039.18,
+    "currency": "USD",
+    "hsCode": "870290"
+  },
+  {
     "year": "2017",
     "make": "KIA",
     "model": "CARENS",
