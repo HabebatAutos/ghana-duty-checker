@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-26
+// Generated on: 2026-12-27
 
 export const PRESET_DATA = [
   {
@@ -4246,7 +4246,7 @@ export const PRESET_DATA = [
     "engine": "",
     "bodyType": "Sedan",
     "origin": "USA",
-    "hdv": 47250,
+    "hdv": 45250,
     "currency": "USD",
     "hsCode": "870323"
   },
