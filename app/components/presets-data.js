@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-27
+// Generated on: 2026-12-28
 
 export const PRESET_DATA = [
   {
@@ -118359,40 +118359,124 @@ export const PRESET_DATA = [
     "hsCode": "870380"
   },
   {
-    "year": "2024",
+    "year": "2020",
     "make": "JETOUR",
     "model": "X90",
-    "trim": "1.5T 手动 舒适版 (Comfort)",
+    "trim": "1.5T DCT Shadow Wisdom Edition (影智版) 5-Seater",
     "engine": "",
     "bodyType": "SUV",
     "origin": "China",
-    "hdv": 17900,
+    "hdv": 19594,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.5T DCT Shadow Wisdom Edition (影智版) 7-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 19594,
     "currency": "USD",
     "hsCode": "870323"
   },
   {
-    "year": "2024",
+    "year": "2020",
     "make": "JETOUR",
     "model": "X90",
-    "trim": "2.0T DCT 旗舰版 (Flagship)",
+    "trim": "1.5T DCT Shadow Wisdom Edition (影智版) 7-Seater",
     "engine": "",
     "bodyType": "SUV",
     "origin": "China",
-    "hdv": 24200,
+    "hdv": 19781,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.5T DCT Shadow Wisdom Plus Edition (影智尊享版)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 20909,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.5T MT Shadow Fun Edition (影趣版)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 15409.2,
     "currency": "USD",
     "hsCode": "870323"
   },
   {
-    "year": "2022",
+    "year": "2020",
     "make": "JETOUR",
     "model": "X90",
-    "trim": "1.6T DCT 麒麟版",
+    "trim": "1.5T MT Shadow Joy Edition (影悦版)",
     "engine": "",
     "bodyType": "SUV",
     "origin": "China",
-    "hdv": 21024,
+    "hdv": 19052,
     "currency": "USD",
     "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.6T DCT Shadow Guard Edition (影御版) 5-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 19781,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.6T DCT Shadow Guard Edition (影御版) 7-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 22312.5,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.6T DCT Shadow Honor Edition (影尊版) 6-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 24129,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.6T DCT Shadow Honor Edition (影尊版) 7-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 24284.5,
+    "currency": "USD",
+    "hsCode": "870322"
   },
   {
     "year": "2025",
@@ -118475,6 +118559,90 @@ export const PRESET_DATA = [
     "bodyType": "SUV",
     "origin": "China",
     "hdv": 20500,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X95",
+    "trim": "1.5T MT Discovery Edition (发现版) 5-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 15060,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X95",
+    "trim": "1.6T DCT Conquest Edition (征服版) 5-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 20065.5,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X95",
+    "trim": "1.6T DCT Conquest Edition (征服版) 7-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 20500,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X95",
+    "trim": "1.6T DCT Conquest Max Edition (征服Max版) 7-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 23052,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X95",
+    "trim": "1.6T DCT Conquest Pro Edition (征服Pro版) 5-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 21620,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X95",
+    "trim": "1.6T DCT Conquest Pro Edition (征服Pro版) 7-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 22312.5,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2020",
+    "make": "JETOUR",
+    "model": "X95",
+    "trim": "1.6T DCT Exploration Pro Edition (探索Pro版) 5-Seater",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 19594,
     "currency": "USD",
     "hsCode": "870323"
   },
