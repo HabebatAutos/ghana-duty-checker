@@ -114867,6 +114867,18 @@ export const PRESET_DATA = [
     "hsCode": "870332"
   },
   {
+    "year": "2017",
+    "make": "JAC",
+    "model": "REFINE M4",
+    "trim": "2.0T Petrol Manual Luxury Edition (汽油手动豪华型)",
+    "engine": "",
+    "bodyType": "MPV / Minivan",
+    "origin": "China",
+    "hdv": 18000,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
     "year": "2019",
     "make": "JAGUAR",
     "model": "E PACE",
