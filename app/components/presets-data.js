@@ -118359,6 +118359,42 @@ export const PRESET_DATA = [
     "hsCode": "870380"
   },
   {
+    "year": "2024",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.5T 手动 舒适版 (Comfort)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 17900,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2024",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "2.0T DCT 旗舰版 (Flagship)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 24200,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
+    "year": "2022",
+    "make": "JETOUR",
+    "model": "X90",
+    "trim": "1.6T DCT 麒麟版",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 21024,
+    "currency": "USD",
+    "hsCode": "870323"
+  },
+  {
     "year": "2020",
     "make": "JETOUR",
     "model": "X90",
