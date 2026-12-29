@@ -589,7 +589,7 @@ export default function Home() {
   // Guazi affiliate link: only for China origin and only for mapped models.
   const guaziLink = result ? getGuaziLink(origin, fields.make, fields.model, fields.year) : null;
   // Car From Japan referral box: Japan origin only.
-  const cfjLink = result ? getCfjLink(origin, fields.make, fields.model) : null;
+  const cfjLink = result ? getCfjLink(origin, fields.make, fields.model, fields.year) : null;
   useEffect(() => {
     if (result && origin === GUAZI_ORIGIN && !guaziLink && typeof window !== 'undefined' && window.gtag) {
       window.gtag('event', 'guazi_unmapped', { model_key: guaziKey(fields.make, fields.model), year: Number(fields.year) || null });
@@ -663,9 +663,27 @@ export default function Home() {
           box-sizing: border-box;
         }
         .guazi-box-text { max-width: 56%; }
+        .cfj-box {
+          margin-top: 16px;
+          padding: 16px;
+          border: 1px solid #bfdbfe;
+          border-radius: 10px;
+          background-color: #eff6ff;
+          background-image:
+            linear-gradient(90deg, #eff6ff 0%, #eff6ff 38%, rgba(239,246,255,0) 70%),
+            url(/cfj-banner.png);
+          background-repeat: no-repeat;
+          background-position: right center;
+          background-size: 100% 100%, cover;
+          min-height: 150px;
+          box-sizing: border-box;
+        }
+        .cfj-box-text { max-width: 58%; }
         @media (max-width: 640px) {
           .guazi-box { background-image: none; min-height: 0; }
           .guazi-box-text { max-width: 100%; }
+          .cfj-box { background-image: none; min-height: 0; }
+          .cfj-box-text { max-width: 100%; }
         }
         .responsive-form-grid {
           display: grid;
@@ -1437,12 +1455,13 @@ export default function Home() {
                 </div>
               </div>
               {cfjLink && (
-                <div style={{ marginTop: '16px', padding: '16px', background: '#eff6ff', border: '1px solid #bfdbfe', borderRadius: '10px' }}>
+                <div className="cfj-box">
+                  <div className="cfj-box-text">
                   <div style={{ fontSize: '13px', color: '#1e3a8a', marginBottom: '6px', fontWeight: '700' }}>
                     Buying from Japan? Get US$100 off your first car.
                   </div>
                   <p style={{ margin: '0 0 10px 0', fontSize: '12px', color: '#475569', lineHeight: '1.5' }}>
-                    Car From Japan sells used cars to Ghana. Enter this coupon on your first order and they take US$100 off. Use the filters on their site to pick the year you calculated ({fields.year}).
+                    Car From Japan sells used cars to Ghana. Enter this coupon on your first order and they take US$100 off.
                   </p>
                   <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center', marginBottom: '10px' }}>
                     <span style={{ fontFamily: 'monospace', fontWeight: '800', fontSize: '15px', letterSpacing: '0.08em', background: '#ffffff', border: '1px dashed #3b82f6', color: '#1d4ed8', padding: '7px 12px', borderRadius: '8px' }}>
@@ -1472,6 +1491,7 @@ export default function Home() {
                   </a>
                   <div style={{ fontSize: '10px', color: '#64748b', marginTop: '8px' }}>
                     We may earn a reward from Car From Japan when you use this coupon on a first purchase. It does not change your price.
+                  </div>
                   </div>
                 </div>
               )}

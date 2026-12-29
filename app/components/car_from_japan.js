@@ -2,9 +2,10 @@
 //
 // CFJ model pages look like:
 //   https://carfromjapan.com/cheap-used-toyota-voxy-for-sale?sort=priceUSD
+// and with a single model year:
+//   https://carfromjapan.com/cheap-used-toyota-voxy-for-sale-year2015?sort=priceUSD
 // so the link is built from the make and model slug, the same words as our data file names
-// (toyota_voxy.json -> toyota-voxy). No year filter is added because its URL format is not
-// confirmed; the box tells the customer to filter by year on CFJ.
+// (toyota_voxy.json -> toyota-voxy), plus -year<YYYY> when the year is known.
 //
 // Referral coupon: the customer must enter the coupon on their first order. CFJ gives the buyer
 // US$100 off and pays the introducer US$100 after a successful first purchase.
@@ -43,7 +44,7 @@ export function cfjSlug(s) {
     .replace(/^-+|-+$/g, '');
 }
 
-export function getCfjLink(origin, make, model) {
+export function getCfjLink(origin, make, model, year) {
   if (origin !== CFJ_ORIGIN) return null;
   const mk = cfjSlug(make);
   const md = cfjSlug(model);
@@ -51,9 +52,11 @@ export function getCfjLink(origin, make, model) {
   const key = `${mk}_${md.replace(/-/g, '_')}`;
   if (CFJ_EXCLUDE.has(key)) return null;
   const slug = CFJ_SLUG_OVERRIDES[key] || `${mk}-${md}`;
+  const y = parseInt(year, 10);
+  const validYear = y >= 1990 && y <= new Date().getFullYear() + 1;
   return {
-    href: `https://carfromjapan.com/cheap-used-${slug}-for-sale?sort=priceUSD`,
-    label: `Browse used ${make} ${model} on Car From Japan`,
+    href: `https://carfromjapan.com/cheap-used-${slug}-for-sale${validYear ? `-year${y}` : ''}?sort=priceUSD`,
+    label: `Browse used ${validYear ? y + ' ' : ''}${make} ${model} on Car From Japan`,
     coupon: CFJ_COUPON,
     referralPage: CFJ_REFERRAL_PAGE,
   };
