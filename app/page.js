@@ -1461,7 +1461,8 @@ export default function Home() {
                     Buying from Japan? Get US$100 off your first car.
                   </div>
                   <p style={{ margin: '0 0 12px 0', fontSize: '15px', color: '#1F2937', fontWeight: '500', lineHeight: '1.55' }}>
-                    Car From Japan sells used cars to Ghana. Enter this coupon on your first order and they take US$100 off.
+                    Car From Japan sells used cars to Ghana. Enter this coupon on your 
+                    first order and they take US$100 off.
                   </p>
                   <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
                     <a
@@ -1501,7 +1502,7 @@ export default function Home() {
                   {GUAZI_LOGO && (
                     <img src={GUAZI_LOGO} alt="Guazi" style={{ height: '22px', marginBottom: '8px', display: 'block' }} />
                   )}
-                  <div style={{ fontSize: '13px', color: '#166534', marginBottom: '10px', fontWeight: '700' }}>
+                  <div style={{ fontSize: '15px', color: '#1F2937', marginBottom: '10px', fontWeight: '700' }}>
                     Want to see what this car costs in China?
                   </div>
                   <a
@@ -1514,8 +1515,8 @@ export default function Home() {
                   >
                     {guaziLink.label}
                   </a>
-                  <div style={{ fontSize: '10px', color: '#64748b', marginTop: '8px' }}>
-                    We may earn a commission if you buy through this link. It does not change your price.
+                  <div style={{ fontSize: '15px', color: '#1F2937', marginTop: '8px' }}>
+                    The powerhouse of all DURABLE and AFFORDABLE Chinese motors.
                   </div>
                   </div>
                 </div>
