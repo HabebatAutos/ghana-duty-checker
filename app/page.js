@@ -6,6 +6,7 @@ import { useTokens } from './Context/TokenContext'
 import PresetSelector from './components/PresetSelector'
 import PricingModal from './components/PricingModal'
 import { getGuaziLink, GUAZI_ORIGIN, GUAZI_LOGO, guaziKey } from './components/guazi'
+import { getCfjLink } from './components/car_from_japan'
 import modelsList from '@/data/models_list.json'
 // Convert a raw make_model entry like "audi_a1" into a clean display label "Audi A1".
 // Alphanumeric tokens (e.g. "np300", "VS7") are upper-cased as codes rather than title-cased,
@@ -202,6 +203,7 @@ export default function Home() {
   const [leadError, setLeadError] = useState('');
   const [leadForm, setLeadForm] = useState({ name: '', phone: '', email: '', notes: '', pickup: '', method: 'RoRo', timeline: 'Ready to ship now' });
   const [clearingAgentLeadSent, setClearingAgentLeadSent] = useState(false);
+  const [cfjCopied, setCfjCopied] = useState(false);
   const [shippingLeadSent, setShippingLeadSent] = useState(false);
   async function fetchLineupForFields(targetFields, targetOrigin, allowAIFallback, vinOverride = null, manualMsrpOptions = null) {
     if (!targetFields.year || !targetFields.make || !targetFields.model) return;
@@ -586,6 +588,8 @@ export default function Home() {
   const d = result?.duties || {};
   // Guazi affiliate link: only for China origin and only for mapped models.
   const guaziLink = result ? getGuaziLink(origin, fields.make, fields.model, fields.year) : null;
+  // Car From Japan referral box: Japan origin only.
+  const cfjLink = result ? getCfjLink(origin, fields.make, fields.model) : null;
   useEffect(() => {
     if (result && origin === GUAZI_ORIGIN && !guaziLink && typeof window !== 'undefined' && window.gtag) {
       window.gtag('event', 'guazi_unmapped', { model_key: guaziKey(fields.make, fields.model), year: Number(fields.year) || null });
@@ -1432,13 +1436,52 @@ export default function Home() {
                   </button>
                 </div>
               </div>
+              {cfjLink && (
+                <div style={{ marginTop: '16px', padding: '16px', background: '#eff6ff', border: '1px solid #bfdbfe', borderRadius: '10px' }}>
+                  <div style={{ fontSize: '13px', color: '#1e3a8a', marginBottom: '6px', fontWeight: '700' }}>
+                    Buying from Japan? Get US$100 off your first car.
+                  </div>
+                  <p style={{ margin: '0 0 10px 0', fontSize: '12px', color: '#475569', lineHeight: '1.5' }}>
+                    Car From Japan sells used cars to Ghana. Enter this coupon on your first order and they take US$100 off. Use the filters on their site to pick the year you calculated ({fields.year}).
+                  </p>
+                  <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center', marginBottom: '10px' }}>
+                    <span style={{ fontFamily: 'monospace', fontWeight: '800', fontSize: '15px', letterSpacing: '0.08em', background: '#ffffff', border: '1px dashed #3b82f6', color: '#1d4ed8', padding: '7px 12px', borderRadius: '8px' }}>
+                      {cfjLink.coupon}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        try { navigator.clipboard && navigator.clipboard.writeText(cfjLink.coupon); } catch (e) {}
+                        setCfjCopied(true);
+                        setTimeout(() => setCfjCopied(false), 2000);
+                        window.gtag && window.gtag('event', 'cfj_copy', { make: fields.make, model: fields.model });
+                      }}
+                      style={{ background: '#ffffff', border: '1px solid #cbd5e1', color: '#334155', padding: '7px 12px', borderRadius: '8px', fontSize: '12px', fontWeight: '700', cursor: 'pointer' }}
+                    >
+                      {cfjCopied ? 'Copied' : 'Copy code'}
+                    </button>
+                  </div>
+                  <a
+                    href={cfjLink.href}
+                    target="_blank"
+                    rel="sponsored noopener noreferrer"
+                    onClick={() => window.gtag && window.gtag('event', 'cfj_click', { make: fields.make, model: fields.model, year: Number(fields.year) })}
+                    style={{ display: 'inline-block', background: '#1d4ed8', color: '#ffffff', padding: '9px 16px', borderRadius: '8px', fontSize: '13px', fontWeight: '700', textDecoration: 'none' }}
+                  >
+                    {cfjLink.label}
+                  </a>
+                  <div style={{ fontSize: '10px', color: '#64748b', marginTop: '8px' }}>
+                    We may earn a reward from Car From Japan when you use this coupon on a first purchase. It does not change your price.
+                  </div>
+                </div>
+              )}
               {guaziLink && (
                 <div className="guazi-box">
                   <div className="guazi-box-text">
                   {GUAZI_LOGO && (
                     <img src={GUAZI_LOGO} alt="Guazi" style={{ height: '22px', marginBottom: '8px', display: 'block' }} />
                   )}
-                  <div style={{ fontSize: '15px', color: '#166534', marginBottom: '10px', fontWeight: '700' }}>
+                  <div style={{ fontSize: '13px', color: '#166534', marginBottom: '10px', fontWeight: '700' }}>
                     Want to see what this car costs in China?
                   </div>
                   <a
@@ -1451,8 +1494,8 @@ export default function Home() {
                   >
                     {guaziLink.label}
                   </a>
-                  <div style={{ fontSize: '13px', color: '#111827', marginTop: '8px' }}>
-                    Whichever Chinese domestic vehicle you seek, GUAZI remains the powerhouse, find this specific vehicle and 210,000+ more. They have the lowest prices.
+                  <div style={{ fontSize: '10px', color: '#64748b', marginTop: '8px' }}>
+                    We may earn a commission if you buy through this link. It does not change your price.
                   </div>
                   </div>
                 </div>
