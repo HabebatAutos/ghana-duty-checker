@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { useTokens } from './Context/TokenContext'
 import PresetSelector from './components/PresetSelector'
 import PricingModal from './components/PricingModal'
-import { getGuaziLink, GUAZI_ORIGIN, guaziKey } from './components/guazi'
+import { getGuaziLink, GUAZI_ORIGIN, GUAZI_LOGO, guaziKey } from './components/guazi'
 import modelsList from '@/data/models_list.json'
 // Convert a raw make_model entry like "audi_a1" into a clean display label "Audi A1".
 // Alphanumeric tokens (e.g. "np300", "VS7") are upper-cased as codes rather than title-cased,
@@ -642,6 +642,26 @@ export default function Home() {
           }
           .presets-item { order: initial; }
           .howitworks-item { order: initial; }
+        }
+        .guazi-box {
+          margin-top: 16px;
+          padding: 16px;
+          border: 1px solid #bbf7d0;
+          border-radius: 10px;
+          background-color: #f0fdf4;
+          background-image:
+            linear-gradient(90deg, #f0fdf4 0%, #f0fdf4 38%, rgba(240,253,244,0) 70%),
+            url(/guazi-logo.png);
+          background-repeat: no-repeat;
+          background-position: right center;
+          background-size: 100% 100%, cover;
+          min-height: 128px;
+          box-sizing: border-box;
+        }
+        .guazi-box-text { max-width: 56%; }
+        @media (max-width: 640px) {
+          .guazi-box { background-image: none; min-height: 0; }
+          .guazi-box-text { max-width: 100%; }
         }
         .responsive-form-grid {
           display: grid;
@@ -1413,8 +1433,12 @@ export default function Home() {
                 </div>
               </div>
               {guaziLink && (
-                <div style={{ marginTop: '16px', padding: '14px', background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '10px' }}>
-                  <div style={{ fontSize: '12px', color: '#166534', marginBottom: '8px', fontWeight: '600' }}>
+                <div className="guazi-box">
+                  <div className="guazi-box-text">
+                  {GUAZI_LOGO && (
+                    <img src={GUAZI_LOGO} alt="Guazi" style={{ height: '22px', marginBottom: '8px', display: 'block' }} />
+                  )}
+                  <div style={{ fontSize: '13px', color: '#166534', marginBottom: '10px', fontWeight: '700' }}>
                     Want to see what this car costs in China?
                   </div>
                   <a
@@ -1429,6 +1453,7 @@ export default function Home() {
                   </a>
                   <div style={{ fontSize: '10px', color: '#64748b', marginTop: '8px' }}>
                     We may earn a commission if you buy through this link. It does not change your price.
+                  </div>
                   </div>
                 </div>
               )}
