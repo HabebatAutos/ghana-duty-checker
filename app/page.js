@@ -675,10 +675,10 @@ export default function Home() {
           background-repeat: no-repeat;
           background-position: right center;
           background-size: 100% 100%, cover;
-          min-height: 150px;
+          min-height: 190px;
           box-sizing: border-box;
         }
-        .cfj-box-text { max-width: 58%; }
+        .cfj-box-text { max-width: 72%; }
         @media (max-width: 640px) {
           .guazi-box { background-image: none; min-height: 0; }
           .guazi-box-text { max-width: 100%; }
@@ -1457,14 +1457,23 @@ export default function Home() {
               {cfjLink && (
                 <div className="cfj-box">
                   <div className="cfj-box-text">
-                  <div style={{ fontSize: '13px', color: '#1e3a8a', marginBottom: '6px', fontWeight: '700' }}>
+                  <div style={{ fontSize: '15px', color: '#0b1f5c', marginBottom: '8px', fontWeight: '800', lineHeight: '1.4' }}>
                     Buying from Japan? Get US$100 off your first car.
                   </div>
-                  <p style={{ margin: '0 0 15px 0', fontSize: '12px', color: '#1F2937', lineHeight: '1.5' }}>
+                  <p style={{ margin: '0 0 12px 0', fontSize: '15px', color: '#1e293b', fontWeight: '500', lineHeight: '1.55' }}>
                     Car From Japan sells used cars to Ghana. Enter this coupon on your first order and they take US$100 off.
                   </p>
-                  <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center', marginBottom: '10px' }}>
-                    <span style={{ fontFamily: 'monospace', fontWeight: '800', fontSize: '15px', letterSpacing: '0.08em', background: '#ffffff', border: '1px dashed #3b82f6', color: '#1d4ed8', padding: '7px 12px', borderRadius: '8px' }}>
+                  <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
+                    <a
+                      href={cfjLink.href}
+                      target="_blank"
+                      rel="sponsored noopener noreferrer"
+                      onClick={() => window.gtag && window.gtag('event', 'cfj_click', { make: fields.make, model: fields.model, year: Number(fields.year) })}
+                      style={{ display: 'inline-block', background: '#0b1f5c', color: '#ffffff', padding: '10px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: '800', textDecoration: 'none' }}
+                    >
+                      {cfjLink.label}
+                    </a>
+                    <span style={{ fontFamily: 'monospace', fontWeight: '800', fontSize: '15px', letterSpacing: '0.08em', background: '#ffffff', border: '2px dashed #1d4ed8', color: '#0b1f5c', padding: '9px 14px', borderRadius: '8px' }}>
                       {cfjLink.coupon}
                     </span>
                     <button
@@ -1475,22 +1484,13 @@ export default function Home() {
                         setTimeout(() => setCfjCopied(false), 2000);
                         window.gtag && window.gtag('event', 'cfj_copy', { make: fields.make, model: fields.model });
                       }}
-                      style={{ background: '#ffffff', border: '1px solid #cbd5e1', color: '#334155', padding: '7px 12px', borderRadius: '8px', fontSize: '12px', fontWeight: '700', cursor: 'pointer' }}
+                      style={{ background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', padding: '10px 14px', borderRadius: '8px', fontSize: '15px', fontWeight: '700', cursor: 'pointer' }}
                     >
                       {cfjCopied ? 'Copied' : 'Copy code'}
                     </button>
                   </div>
-                  <a
-                    href={cfjLink.href}
-                    target="_blank"
-                    rel="sponsored noopener noreferrer"
-                    onClick={() => window.gtag && window.gtag('event', 'cfj_click', { make: fields.make, model: fields.model, year: Number(fields.year) })}
-                    style={{ display: 'inline-block', background: '#1d4ed8', color: '#ffffff', padding: '9px 16px', borderRadius: '8px', fontSize: '13px', fontWeight: '700', textDecoration: 'none' }}
-                  >
-                    {cfjLink.label}
-                  </a>
-                  <div style={{ fontSize: '15px', color: '#1F2937', marginTop: '8px' }}>
-                    The powerhouse of all durable and affordable Japan motors.
+                  <div style={{ fontSize: '15px', color: '#334155', marginTop: '10px', lineHeight: '1.5' }}>
+                    The powerhouse of all DURABLE and AFFORDABLE Japan motors.
                   </div>
                   </div>
                 </div>
