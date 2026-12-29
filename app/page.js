@@ -1438,7 +1438,7 @@ export default function Home() {
                   {GUAZI_LOGO && (
                     <img src={GUAZI_LOGO} alt="Guazi" style={{ height: '22px', marginBottom: '8px', display: 'block' }} />
                   )}
-                  <div style={{ fontSize: '13px', color: '#166534', marginBottom: '10px', fontWeight: '700' }}>
+                  <div style={{ fontSize: '15px', color: '#166534', marginBottom: '10px', fontWeight: '700' }}>
                     Want to see what this car costs in China?
                   </div>
                   <a
@@ -1451,7 +1451,7 @@ export default function Home() {
                   >
                     {guaziLink.label}
                   </a>
-                  <div style={{ fontSize: '15px', color: '#64748b', marginTop: '8px' }}>
+                  <div style={{ fontSize: '13px', color: '#111827', marginTop: '8px' }}>
                     Whichever Chinese domestic vehicle you seek, they are the powerhouse, they have this specific vehicle and 210,000+ more. Their prices are the lowest on the market.
                   </div>
                   </div>
