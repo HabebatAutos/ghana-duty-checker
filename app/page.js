@@ -1460,7 +1460,7 @@ export default function Home() {
                   <div style={{ fontSize: '13px', color: '#1e3a8a', marginBottom: '6px', fontWeight: '700' }}>
                     Buying from Japan? Get US$100 off your first car.
                   </div>
-                  <p style={{ margin: '0 0 10px 0', fontSize: '12px', color: '#475569', lineHeight: '1.5' }}>
+                  <p style={{ margin: '0 0 15px 0', fontSize: '12px', color: '#1F2937', lineHeight: '1.5' }}>
                     Car From Japan sells used cars to Ghana. Enter this coupon on your first order and they take US$100 off.
                   </p>
                   <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center', marginBottom: '10px' }}>
@@ -1489,8 +1489,8 @@ export default function Home() {
                   >
                     {cfjLink.label}
                   </a>
-                  <div style={{ fontSize: '10px', color: '#64748b', marginTop: '8px' }}>
-                    We may earn a reward from Car From Japan when you use this coupon on a first purchase. It does not change your price.
+                  <div style={{ fontSize: '15px', color: '#1F2937', marginTop: '8px' }}>
+                    The powerhouse of all durable and affordable Japan motors.
                   </div>
                   </div>
                 </div>
