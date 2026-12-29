@@ -1,10 +1,11 @@
 'use client'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { useTokens } from './Context/TokenContext'
 import PresetSelector from './components/PresetSelector'
 import PricingModal from './components/PricingModal'
+import { getGuaziLink, GUAZI_ORIGIN, GUAZI_LOGO, guaziKey } from './components/guazi'
 import modelsList from '@/data/models_list.json'
 // Convert a raw make_model entry like "audi_a1" into a clean display label "Audi A1".
 // Alphanumeric tokens (e.g. "np300", "VS7") are upper-cased as codes rather than title-cased,
@@ -583,6 +584,14 @@ export default function Home() {
     return itemTrimUpper.includes(searchTrimUpper) || searchTrimUpper.includes(itemTrimUpper);
   });
   const d = result?.duties || {};
+  // Guazi affiliate link: only for China origin and only for mapped models.
+  const guaziLink = result ? getGuaziLink(origin, fields.make, fields.model, fields.year) : null;
+  useEffect(() => {
+    if (result && origin === GUAZI_ORIGIN && !guaziLink && typeof window !== 'undefined' && window.gtag) {
+      window.gtag('event', 'guazi_unmapped', { model_key: guaziKey(fields.make, fields.model), year: Number(fields.year) || null });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [result]);
   return (
     <div suppressHydrationWarning>
       <style suppressHydrationWarning>{`
@@ -633,6 +642,26 @@ export default function Home() {
           }
           .presets-item { order: initial; }
           .howitworks-item { order: initial; }
+        }
+        .guazi-box {
+          margin-top: 16px;
+          padding: 16px;
+          border: 1px solid #bbf7d0;
+          border-radius: 10px;
+          background-color: #f0fdf4;
+          background-image:
+            linear-gradient(90deg, #f0fdf4 0%, #f0fdf4 38%, rgba(240,253,244,0) 70%),
+            url(/guazi-logo.png);
+          background-repeat: no-repeat;
+          background-position: right center;
+          background-size: 100% 100%, cover;
+          min-height: 128px;
+          box-sizing: border-box;
+        }
+        .guazi-box-text { max-width: 56%; }
+        @media (max-width: 640px) {
+          .guazi-box { background-image: none; min-height: 0; }
+          .guazi-box-text { max-width: 100%; }
         }
         .responsive-form-grid {
           display: grid;
@@ -1403,6 +1432,31 @@ export default function Home() {
                   </button>
                 </div>
               </div>
+              {guaziLink && (
+                <div className="guazi-box">
+                  <div className="guazi-box-text">
+                  {GUAZI_LOGO && (
+                    <img src={GUAZI_LOGO} alt="Guazi" style={{ height: '22px', marginBottom: '8px', display: 'block' }} />
+                  )}
+                  <div style={{ fontSize: '15px', color: '#166534', marginBottom: '10px', fontWeight: '700' }}>
+                    Want to see what this car costs in China?
+                  </div>
+                  <a
+                    id="guazi-link"
+                    href={guaziLink.href}
+                    target="_blank"
+                    rel="sponsored noopener noreferrer"
+                    onClick={() => window.gtag && window.gtag('event', 'guazi_click', { make: fields.make, model: fields.model, year: Number(fields.year) })}
+                    style={{ display: 'inline-block', background: '#05643c', color: '#ffffff', padding: '9px 16px', borderRadius: '8px', fontSize: '13px', fontWeight: '700', textDecoration: 'none' }}
+                  >
+                    {guaziLink.label}
+                  </a>
+                  <div style={{ fontSize: '13px', color: '#111827', marginTop: '8px' }}>
+                    Whichever Chinese domestic vehicle you seek, GUAZI remains the powerhouse, find this specific vehicle and 210,000+ more. They have the lowest prices.
+                  </div>
+                  </div>
+                </div>
+              )}
               <div className="disclaimer-box" style={{ background: '#fafafa', border: '1px solid #e2e8f0', padding: '12px', fontSize: '11px', color: '#64748b', borderRadius: '8px', marginTop: '16px', lineHeight: '1.4' }}>
                 <strong>Important Notice:</strong> Calculations are based on the Ghana Revenue Authority Customs Act 2015 (Act 891). Figures shown are estimates for planning purposes.
               </div>
