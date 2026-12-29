@@ -1452,7 +1452,7 @@ export default function Home() {
                     {guaziLink.label}
                   </a>
                   <div style={{ fontSize: '13px', color: '#111827', marginTop: '8px' }}>
-                    Whichever Chinese domestic vehicle you seek, they are the powerhouse, they have this specific vehicle and 210,000+ more. Their prices are the lowest on the market.
+                    Whichever Chinese domestic vehicle you seek, GUAZI remains the powerhouse, they have this specific vehicle and 210,000+ more. Their prices are the lowest on the market.
                   </div>
                   </div>
                 </div>
