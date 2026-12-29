@@ -1504,7 +1504,7 @@ export default function Home() {
                     <img src={GUAZI_LOGO} alt="Guazi" style={{ height: '22px', marginBottom: '8px', display: 'block' }} />
                   )}
                   <div style={{ fontSize: '15px', color: '#1F2937', marginBottom: '10px', fontWeight: '700' }}>
-                    Want to see what this car costs in China?
+                    Want to see what this car costs in China? Use the Promo Code below, & Secure $50 discount on your first purchase. 
                   </div>
                   <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
                     <a
