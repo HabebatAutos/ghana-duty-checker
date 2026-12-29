@@ -1451,7 +1451,7 @@ export default function Home() {
                   >
                     {guaziLink.label}
                   </a>
-                  <div style={{ fontSize: '10px', color: '#64748b', marginTop: '8px' }}>
+                  <div style={{ fontSize: '15px', color: '#64748b', marginTop: '8px' }}>
                     Whichever Chinese domestic vehicle you seek, they are the powerhouse, they have this specific vehicle and 210,000+ more. Their prices are the lowest on the market.
                   </div>
                   </div>
