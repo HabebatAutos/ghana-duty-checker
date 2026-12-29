@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { useTokens } from './Context/TokenContext'
 import PresetSelector from './components/PresetSelector'
 import PricingModal from './components/PricingModal'
-import { getGuaziLink, GUAZI_ORIGIN, GUAZI_LOGO, guaziKey } from './components/guazi'
+import { getGuaziLink, GUAZI_ORIGIN, GUAZI_LOGO, GUAZI_REF, guaziKey } from './components/guazi'
 import { getCfjLink } from './components/car_from_japan'
 import modelsList from '@/data/models_list.json'
 // Convert a raw make_model entry like "audi_a1" into a clean display label "Audi A1".
@@ -204,6 +204,7 @@ export default function Home() {
   const [leadForm, setLeadForm] = useState({ name: '', phone: '', email: '', notes: '', pickup: '', method: 'RoRo', timeline: 'Ready to ship now' });
   const [clearingAgentLeadSent, setClearingAgentLeadSent] = useState(false);
   const [cfjCopied, setCfjCopied] = useState(false);
+  const [guaziCopied, setGuaziCopied] = useState(false);
   const [shippingLeadSent, setShippingLeadSent] = useState(false);
   async function fetchLineupForFields(targetFields, targetOrigin, allowAIFallback, vinOverride = null, manualMsrpOptions = null) {
     if (!targetFields.year || !targetFields.make || !targetFields.model) return;
@@ -662,7 +663,7 @@ export default function Home() {
           min-height: 128px;
           box-sizing: border-box;
         }
-        .guazi-box-text { max-width: 56%; }
+        .guazi-box-text { max-width: 72%; }
         .cfj-box {
           margin-top: 16px;
           padding: 16px;
@@ -1460,7 +1461,7 @@ export default function Home() {
                   <div style={{ fontSize: '15px', color: '#0b1f5c', marginBottom: '8px', fontWeight: '800', lineHeight: '1.4' }}>
                     Buying from Japan? Get US$100 off your first car.
                   </div>
-                  <p style={{ margin: '0 0 12px 0', fontSize: '15px', color: '#1F2937', fontWeight: '500', lineHeight: '1.55' }}>
+                  <p style={{ margin: '0 0 12px 0', fontSize: '15px', color: '#1E293B', fontWeight: '500', lineHeight: '1.55' }}>
                     Car From Japan sells used cars to Ghana. Enter this coupon on your 
                     first order and they take US$100 off.
                   </p>
@@ -1505,17 +1506,34 @@ export default function Home() {
                   <div style={{ fontSize: '15px', color: '#1F2937', marginBottom: '10px', fontWeight: '700' }}>
                     Want to see what this car costs in China?
                   </div>
-                  <a
-                    id="guazi-link"
-                    href={guaziLink.href}
-                    target="_blank"
-                    rel="sponsored noopener noreferrer"
-                    onClick={() => window.gtag && window.gtag('event', 'guazi_click', { make: fields.make, model: fields.model, year: Number(fields.year) })}
-                    style={{ display: 'inline-block', background: '#05643c', color: '#ffffff', padding: '9px 16px', borderRadius: '8px', fontSize: '13px', fontWeight: '700', textDecoration: 'none' }}
-                  >
-                    {guaziLink.label}
-                  </a>
-                  <div style={{ fontSize: '15px', color: '#1F2937', marginTop: '8px' }}>
+                  <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center' }}>
+                    <a
+                      id="guazi-link"
+                      href={guaziLink.href}
+                      target="_blank"
+                      rel="sponsored noopener noreferrer"
+                      onClick={() => window.gtag && window.gtag('event', 'guazi_click', { make: fields.make, model: fields.model, year: Number(fields.year) })}
+                      style={{ display: 'inline-block', background: '#05643c', color: '#ffffff', padding: '10px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: '800', textDecoration: 'none' }}
+                    >
+                      {guaziLink.label}
+                    </a>
+                    <span style={{ fontFamily: 'monospace', fontWeight: '800', fontSize: '15px', letterSpacing: '0.08em', background: '#ffffff', border: '2px dashed #05643c', color: '#05643c', padding: '9px 14px', borderRadius: '8px' }}>
+                      {GUAZI_REF}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        try { navigator.clipboard && navigator.clipboard.writeText(GUAZI_REF); } catch (e) {}
+                        setGuaziCopied(true);
+                        setTimeout(() => setGuaziCopied(false), 2000);
+                        window.gtag && window.gtag('event', 'guazi_copy', { make: fields.make, model: fields.model });
+                      }}
+                      style={{ background: '#ffffff', border: '1px solid #cbd5e1', color: '#0f172a', padding: '10px 14px', borderRadius: '8px', fontSize: '15px', fontWeight: '700', cursor: 'pointer' }}
+                    >
+                      {guaziCopied ? 'Copied' : 'Copy code'}
+                    </button>
+                  </div>
+                  <div style={{ fontSize: '15px', color: '#1F2937', marginTop: '10px' }}>
                     The powerhouse of all DURABLE and AFFORDABLE Chinese motors.
                   </div>
                   </div>
