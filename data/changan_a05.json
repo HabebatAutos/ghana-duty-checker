@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2024,
+    "Make": "CHANGAN",
+    "Model": "A05",
+    "Trim Level": "145 Max PHEV",
+    "Origin Code": "CN",
+    "HDV": 18100,
+    "Currency": "USD",
+    "HS Code": "8703232000",
+    "Body Style": "Sedan",
+    "Fuel Type": "Plug-in Hybrid",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1500,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "E-CVT",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2023,
+    "Make": "CHANGAN",
+    "Model": "A05",
+    "Trim Level": "70 Lite PHEV",
+    "Origin Code": "CN",
+    "HDV": 9800,
+    "Currency": "USD",
+    "HS Code": "8703401900",
+    "Body Style": "Sedan",
+    "Fuel Type": "Plug-in Hybrid",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1498,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "E-CVT",
+    "Seats": 5
+  }
+]

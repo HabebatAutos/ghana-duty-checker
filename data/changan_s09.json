@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2025,
+    "Make": "CHANGAN",
+    "Model": "S09",
+    "Trim Level": "AWD Ultra+",
+    "Origin Code": "CN",
+    "HDV": 25700,
+    "Currency": "USD",
+    "HS Code": "8703402000",
+    "Body Style": "SUV",
+    "Fuel Type": "Range Extender EV",
+    "Drivetrain": "AWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1497,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 6
+  },
+  {
+    "Year of Manufacture": 2025,
+    "Make": "CHANGAN",
+    "Model": "S09",
+    "Trim Level": "RWD Max",
+    "Origin Code": "CN",
+    "HDV": 22350,
+    "Currency": "USD",
+    "HS Code": "8703402000",
+    "Body Style": "SUV",
+    "Fuel Type": "Range Extender EV",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1497,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 6
+  }
+]

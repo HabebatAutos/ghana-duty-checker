@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2022,
+    "Make": "CHANGAN",
+    "Model": "SC7151ABA6",
+    "Trim Level": "UNI-T 1.5T Flagship",
+    "Origin Code": "CN",
+    "HDV": 25000,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1494,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2021,
+    "Make": "CHANGAN",
+    "Model": "SC7151ABA6",
+    "Trim Level": "UNI-T 1.5T Sport",
+    "Origin Code": "US",
+    "HDV": 16500,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1494,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT",
+    "Seats": 5
+  }
+]
