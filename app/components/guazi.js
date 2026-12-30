@@ -9,6 +9,7 @@
 
 export const GUAZI_REF = 'TO4Q2BU1';
 export const GUAZI_ORIGIN = 'China'; // must match the origin value used in page.js
+export const GUAZI_LOGO = '';
 
 // Filters taken from Guazi's address bar (brandId and seriesId). If Guazi renumbers a
 // series, fix or delete that line.
@@ -409,7 +410,8 @@ export function getGuaziLink(origin, make, model, year) {
   if (origin !== GUAZI_ORIGIN) return null;
   const y = parseInt(year, 10);
   if (!y || y < 1990 || y > new Date().getFullYear() + 1) return null;
-  const car = GUAZI_MODELS[guaziKey(make, model)];
+  const key = guaziKey(make, model);
+const car = GUAZI_MODELS[key] || GUAZI_MODELS[key.replace(/_cn$/, '')];
   if (!car || !car.filter) return null;
 
   const p = new URLSearchParams(car.filter);

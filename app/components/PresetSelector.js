@@ -19,6 +19,14 @@ function normalizeOrigin(origin) {
   return 'USA';
 }
 
+// A model name ending in " CN" (e.g. "Accord CN") is a Chinese-market-only model. It is shown
+// without the suffix and with a red CN tag; the full name is still what gets loaded.
+function splitCnModel(name) {
+  const full = String(name || '').trim();
+  const isCn = /\sCN$/i.test(full);
+  return { isCn, label: isCn ? full.replace(/\s+CN$/i, '') : full };
+}
+
 function formatTrimName(trim) {
   if (!trim || trim.toString().trim().toUpperCase() === 'NIL' || trim.toString().trim() === '-') {
     return 'Base / Standard';
@@ -222,17 +230,24 @@ export default function PresetSelector({ onSelectVehicle }) {
                   <div style={{ paddingLeft: '8px', display: 'flex', flexDirection: 'column', gap: '4px', marginTop: '2px' }}>
                     {brand.models.map((model) => {
                       const isModelOpen = activeModel?.id === model.id || Boolean(searchQuery.trim());
+                      const cn = splitCnModel(model.name);
                       return (
                         <div key={model.id} style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
                           <button
                             onClick={() => setActiveModel(isModelOpen && !searchQuery ? null : model)}
                             style={{
-                              width: '100%', padding: '10px', borderRadius: '6px', border: '1px solid #e2e8f0',
+                              position: 'relative', overflow: 'hidden',
+                              width: '100%', padding: cn.isCn ? '10px 10px 10px 40px' : '10px', borderRadius: '6px', border: '1px solid #e2e8f0',
                               backgroundColor: isModelOpen ? '#f0fdf4' : '#f8fafc', fontSize: '12px', fontWeight: '500',
                               color: '#334155', textAlign: 'left', display: 'flex', justifyContent: 'space-between', cursor: 'pointer'
                             }}
                           >
-                            <span>🔹 {model.name}</span>
+                            {cn.isCn && (
+                              <span style={{ position: 'absolute', top: 0, left: 0, background: '#dc2626', color: '#ffffff', fontSize: '10px', fontWeight: '800', letterSpacing: '0.04em', lineHeight: 1, padding: '5px 8px', borderRadius: '5px 0 6px 0' }}>
+                                CN
+                              </span>
+                            )}
+                            <span>🔹 {cn.label}</span>
                             <span style={{ fontSize: '11px', color: isModelOpen ? '#05643c' : '#64748b' }}>
                               {isModelOpen ? 'Hide Years' : 'Expand'}
                             </span>
