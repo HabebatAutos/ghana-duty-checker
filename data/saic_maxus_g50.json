@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "SAIC MAXUS",
+    "Model": "G50",
+    "Trim Level": "1.5T DCT Deluxe / First Edition (首发版)",
+    "Origin Code": "CN",
+    "HDV": 23214,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "MPV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1490,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT (Automatic)",
+    "Seats": 7
+  },
+  {
+    "Year of Manufacture": 2019,
+    "Make": "SAIC MAXUS",
+    "Model": "G50",
+    "Trim Level": "1.5T DCT Flagship / Supreme (旗舰版)",
+    "Origin Code": "CN",
+    "HDV": 29979,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "MPV",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "FWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1490,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "DCT (Automatic)",
+    "Seats": 7
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "SAIC MAXUS",
+    "Model": "T60",
+    "Trim Level": "LDV T60 Luxe 2.8L Turbo Diesel 4WD (Dual Cab)",
+    "Origin Code": "AU",
+    "HDV": 24000,
+    "Currency": "USD",
+    "HS Code": "8704212000",
+    "Body Style": "Pickup",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "4WD",
+    "Engine Capacity (L)": 2.8,
+    "Engine Capacity (cc)": 2776,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Automatic",
+    "Seats": 5
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2025,
+    "Make": "DONGFENG HONDA",
+    "Model": "S7",
+    "Trim Level": "Blazer 650km/h",
+    "Origin Code": "CN",
+    "HDV": 24400.37,
+    "Currency": "USD",
+    "HS Code": "8703800000",
+    "Body Style": "SUV",
+    "Fuel Type": "Electric",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 0,
+    "Engine Capacity (cc)": 0,
+    "Cylinders": 0,
+    "Turbo": "No",
+    "Transmission": "Single-Speed Reduction Gear",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2025,
+    "Make": "DONGFENG HONDA",
+    "Model": "S7",
+    "Trim Level": "Navigator Edition 620km",
+    "Origin Code": "CN",
+    "HDV": 30503.51,
+    "Currency": "USD",
+    "HS Code": "8703800000",
+    "Body Style": "SUV",
+    "Fuel Type": "Electric",
+    "Drivetrain": "AWD",
+    "Engine Capacity (L)": 0,
+    "Engine Capacity (cc)": 0,
+    "Cylinders": 0,
+    "Turbo": "No",
+    "Transmission": "Single-Speed Reduction Gear",
+    "Seats": 5
+  }
+]
