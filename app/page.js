@@ -681,9 +681,25 @@ export default function Home() {
         }
         .cfj-box-text { max-width: 72%; }
         @media (max-width: 640px) {
-          .guazi-box { background-image: none; min-height: 0; }
+          .guazi-box {
+            background-image:
+              linear-gradient(180deg, #f0fdf4 0%, #f0fdf4 40%, rgba(240,253,244,0) 100%),
+              url(/guazi-logo.png);
+            background-size: 100% 100%, 100% auto;
+            background-position: center, center bottom;
+            padding-bottom: 130px;
+            min-height: 0;
+          }
           .guazi-box-text { max-width: 100%; }
-          .cfj-box { background-image: none; min-height: 0; }
+          .cfj-box {
+            background-image:
+              linear-gradient(180deg, #eff6ff 0%, #eff6ff 40%, rgba(239,246,255,0) 100%),
+              url(/cfj-banner.png);
+            background-size: 100% 100%, 100% auto;
+            background-position: center, center bottom;
+            padding-bottom: 130px;
+            min-height: 0;
+          }
           .cfj-box-text { max-width: 100%; }
         }
         .responsive-form-grid {
