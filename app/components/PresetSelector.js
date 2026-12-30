@@ -237,7 +237,7 @@ export default function PresetSelector({ onSelectVehicle }) {
                             onClick={() => setActiveModel(isModelOpen && !searchQuery ? null : model)}
                             style={{
                               position: 'relative', overflow: 'hidden',
-                              width: '100%', padding: cn.isCn ? '10px 10px 10px 40px' : '10px', borderRadius: '6px', border: '1px solid #e2e8f0',
+                              width: '100%', padding: '10px 10px 10px 40px', borderRadius: '6px', border: '1px solid #e2e8f0',
                               backgroundColor: isModelOpen ? '#f0fdf4' : '#f8fafc', fontSize: '12px', fontWeight: '500',
                               color: '#334155', textAlign: 'left', display: 'flex', justifyContent: 'space-between', cursor: 'pointer'
                             }}

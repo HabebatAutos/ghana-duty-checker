@@ -3,6 +3,7 @@ import { NextResponse } from 'next/server';
 import { PDFDocument, rgb, StandardFonts } from 'pdf-lib';
 import fs from 'fs';
 import path from 'path';
+import fontkit from '@pdf-lib/fontkit';
 
 function fmtGhs(n) {
   return 'GHC ' + parseFloat(n || 0).toLocaleString('en-GH', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -12,27 +13,49 @@ function fmtUsd(n) {
   return '$' + parseFloat(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
-// StandardFonts (WinAnsi encoding) can only render Latin-1 range characters.
-// Any character outside that range (CJK, emoji, etc.) crashes pdf-lib's drawText.
-// This strips/transliterates unsupported characters so the route never 500s
-// regardless of what text data flows in (e.g. Japanese-market vehicle names).
-const WINANSI_SAFE_RANGE = /[^\x00-\xFF]/g;
+// StandardFonts (WinAnsi) can only draw Latin-1 characters. Chinese text is drawn
+// with an embedded Noto Sans SC font instead (public/fonts), run by run, so Latin
+// text keeps using Helvetica. Anything else outside Latin-1 (emoji etc.) is dropped
+// so the route never 500s.
+const IS_CJK = /[\u2E80-\u9FFF\uFF00-\uFFEF]/;
+const NON_LATIN1 = /[^\x00-\xFF]/;
 
-function toSafePdfText(input) {
+function normalizeText(input) {
   if (input === null || input === undefined) return '';
-  const str = String(input);
-  // Normalize first so accented Latin characters (e.g. e-acute) collapse correctly
-  // rather than being dropped, then strip anything still outside WinAnsi's range.
-  const normalized = str.normalize('NFKC');
-  return normalized.replace(WINANSI_SAFE_RANGE, '');
+  return String(input).normalize('NFKC');
 }
 
-// Wraps a PDFPage so every drawText call automatically sanitizes its text argument.
-// This protects every existing drawText call site in this file without needing
-// to edit each one individually.
-function makeSafePage(page) {
+// Splits text into [{ text, cjk }] runs.
+function splitRuns(text, hasCjkFont) {
+  const runs = [];
+  for (const ch of text) {
+    const cjk = hasCjkFont && IS_CJK.test(ch);
+    if (!cjk && NON_LATIN1.test(ch)) continue; // unsupported, drop
+    const last = runs[runs.length - 1];
+    if (last && last.cjk === cjk) last.text += ch;
+    else runs.push({ text: ch, cjk });
+  }
+  return runs;
+}
+
+// Width of mixed Latin / Chinese text.
+function mixedWidth(text, size, latinFont, cjkFont) {
+  return splitRuns(normalizeText(text), !!cjkFont).reduce(
+    (w, r) => w + (r.cjk ? cjkFont : latinFont).widthOfTextAtSize(r.text, size), 0);
+}
+
+// Wraps a PDFPage so every drawText call handles Chinese + sanitizes unsupported characters.
+function makeSafePage(page, cjkFont) {
   const originalDrawText = page.drawText.bind(page);
-  page.drawText = (text, options) => originalDrawText(toSafePdfText(text), options);
+  page.drawText = (text, options = {}) => {
+    const runs = splitRuns(normalizeText(text), !!cjkFont);
+    let x = options.x || 0;
+    for (const run of runs) {
+      const font = run.cjk ? cjkFont : options.font;
+      originalDrawText(run.text, { ...options, x, font });
+      x += font.widthOfTextAtSize(run.text, options.size || 12) + 0.6; // tiny gap between Latin and Chinese runs
+    }
+  };
   return page;
 }
 
@@ -50,6 +73,17 @@ export async function POST(request) {
     // Embed isolated core standard typography layers directly from internal byte maps
     const fontReg = await pdfDoc.embedFont(StandardFonts.Helvetica);
     const fontBold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
+
+    // Chinese-capable font (Noto Sans SC, trimmed to ~7,300 common characters, ~2 MB). Embedded whole (subset:false) because pdf-lib's subsetter drops glyphs for this font. Optional: if the file is
+    // missing the PDF still builds and Chinese characters are simply left out.
+    let cjkFont = null;
+    try {
+      pdfDoc.registerFontkit(fontkit);
+      const cjkBytes = fs.readFileSync(path.join(process.cwd(), 'public', 'fonts', 'NotoSansSC-Regular-subset.ttf'));
+      cjkFont = await pdfDoc.embedFont(cjkBytes, { subset: false });
+    } catch (fontError) {
+      console.warn('[PDF GENERATION WARNING]: CJK font not available, Chinese text will be omitted.', fontError);
+    }
 
     // Dynamic color profile constants
     const pGreen = rgb(0.02, 0.39, 0.24);      // #05643c
@@ -161,7 +195,7 @@ export async function POST(request) {
     // PAGE 1: Header + Vehicle Specs + Summary + Disclaimer (if applicable)
     //         + FULL Itemized Statutory Port Entry Clearance Ledger (section 2, entirely)
     // ============================================
-    const page1 = makeSafePage(pdfDoc.addPage([595.28, 841.89]));
+    const page1 = makeSafePage(pdfDoc.addPage([595.28, 841.89]), cjkFont);
     drawPageHeader(page1, 1, 2);
 
     let y = 715;
@@ -180,7 +214,30 @@ export async function POST(request) {
       return out.join(' ');
     }
     const vehicleLabel = dedupeConsecutiveWords(result.vehicle_label) || 'VEHICLE RECORD STATEMENT';
-    page1.drawText(vehicleLabel, { x: 45, y: y, size: 13, font: fontBold, color: pDark });
+    // Long labels (common for Chinese-market trims) must not run off the page:
+    // keep 13pt if it fits in 505pt, otherwise wrap onto two lines at 10.5pt.
+    const labelMaxW = 505;
+    if (mixedWidth(vehicleLabel, 13, fontBold, cjkFont) <= labelMaxW) {
+      page1.drawText(vehicleLabel, { x: 45, y: y, size: 13, font: fontBold, color: pDark });
+    } else {
+      const words = vehicleLabel.split(' ');
+      const lines = [''];
+      for (const w of words) {
+        const cur = lines[lines.length - 1];
+        const test = cur ? cur + ' ' + w : w;
+        if (mixedWidth(test, 10.5, fontBold, cjkFont) <= labelMaxW || !cur) lines[lines.length - 1] = test;
+        else lines.push(w);
+      }
+      // Max 2 lines; shrink the text if it is still too long for two lines.
+      let labelSize = 10.5;
+      let shown = lines.slice(0, 2);
+      if (lines.length > 2) {
+        shown = [lines.slice(0, Math.ceil(lines.length / 2)).join(' '), lines.slice(Math.ceil(lines.length / 2)).join(' ')];
+      }
+      while (labelSize > 7 && shown.some(l => mixedWidth(l, labelSize, fontBold, cjkFont) > labelMaxW)) labelSize -= 0.5;
+      page1.drawText(shown[0], { x: 45, y: y + 7, size: labelSize, font: fontBold, color: pDark });
+      if (shown[1]) page1.drawText(shown[1], { x: 45, y: y - 7, size: labelSize, font: fontBold, color: pDark });
+    }
 
     y = 700;
     page1.drawLine({ start: { x: 45, y: y }, end: { x: 550, y: y }, thickness: 0.5, color: borderLight });
@@ -438,7 +495,7 @@ export async function POST(request) {
     // ============================================
     // PAGE 2: Section D (Landed Cost Breakdown) onward
     // ============================================
-    const page2 = makeSafePage(pdfDoc.addPage([595.28, 841.89]));
+    const page2 = makeSafePage(pdfDoc.addPage([595.28, 841.89]), cjkFont);
     drawPageHeader(page2, 2, 2);
 
     y = 715;
