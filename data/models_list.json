@@ -131,7 +131,7 @@
   {
     "make_model": "bmw_z4"
   },
-   {
+  {
     "make_model": "changan_cs15"
   },
   {
@@ -1684,5 +1684,83 @@
   },
   {
     "make_model": "volkswagen_VS7 (Jetta VS7)"
+  },
+  {
+    "make_model": "honda_civic_cn"
+  },
+  {
+    "make_model": "honda_cr_v_e_phev_cn"
+  },
+  {
+    "make_model": "honda_e_ns1_cn"
+  },
+  {
+    "make_model": "honda_e_ns2_cn"
+  },
+  {
+    "make_model": "honda_elysion_cn"
+  },
+  {
+    "make_model": "honda_envix_cn"
+  },
+  {
+    "make_model": "honda_inspire_cn"
+  },
+  {
+    "make_model": "honda_jade_cn"
+  },
+  {
+    "make_model": "honda_life_cn"
+  },
+  {
+    "make_model": "honda_s7_cn"
+  },
+  {
+    "make_model": "honda_spirior_cn"
+  },
+  {
+    "make_model": "honda_ur_v_cn"
+  },
+  {
+    "make_model": "honda_xr_v_cn"
+  },
+  {
+    "make_model": "honda_accord_cn"
+  },
+  {
+    "make_model": "honda_avancier_cn"
+  },
+  {
+    "make_model": "honda_breeze_cn"
+  },
+  {
+    "make_model": "honda_city_cn"
+  },
+  {
+    "make_model": "honda_crider_cn"
+  },
+  {
+    "make_model": "honda_crosstour_cn"
+  },
+  {
+    "make_model": "honda_e_np1_cn"
+  },
+  {
+    "make_model": "honda_fit_cn"
+  },
+  {
+    "make_model": "honda_integra_cn"
+  },
+  {
+    "make_model": "honda_odyssey_cn"
+  },
+  {
+    "make_model": "honda_p7_cn"
+  },
+  {
+    "make_model": "honda_vezel_cn"
+  },
+  {
+    "make_model": "honda_zr_v_cn"
   }
 ]

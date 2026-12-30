@@ -39,10 +39,17 @@ const MODEL_INDEX = modelsList.map(item => {
   const firstUnderscore = raw.indexOf('_');
   const makeToken = firstUnderscore === -1 ? raw : raw.slice(0, firstUnderscore);
   const modelToken = firstUnderscore === -1 ? '' : raw.slice(firstUnderscore + 1);
+  // A key ending in _cn (e.g. honda_accord_cn) is a Chinese-market-only model that must stay
+  // separate from the multi-country model of the same name. It is selected as "Accord CN"
+  // (which is what finds honda_accord_cn.json) and shown with a red CN tag in the picker.
+  const isCn = /_cn$/i.test(modelToken);
+  const baseToken = isCn ? modelToken.replace(/_cn$/i, '') : modelToken;
   return {
     raw,
     make: makeToken,
-    modelLabel: formatModelLabel(modelToken),
+    isCn,
+    displayLabel: formatModelLabel(baseToken),
+    modelLabel: formatModelLabel(baseToken) + (isCn ? ' CN' : ''),
   };
 }).filter(m => m.make && m.modelLabel);
 const CONTINENT_ORIGIN_GROUPS = [
@@ -919,12 +926,22 @@ export default function Home() {
                                   setFields(p => ({ ...p, model: m.modelLabel }));
                                   setModelQuery(m.modelLabel);
                                   setShowModelSuggestions(false);
+                                  if (m.isCn) {
+                                    // Chinese-only models only have China-origin records.
+                                    setOrigin('China');
+                                    setActiveContinent(findContinentForCountry('China'));
+                                  }
                                 }}
-                                style={{ padding: '8px 10px', fontSize: '13px', color: '#1e293b', cursor: 'pointer', borderRadius: '6px' }}
+                                style={{ position: 'relative', padding: m.isCn ? '8px 10px 8px 42px' : '8px 10px', fontSize: '13px', color: '#1e293b', cursor: 'pointer', borderRadius: '6px' }}
                                 onMouseEnter={e => { e.currentTarget.style.background = '#f0fdf4'; }}
                                 onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; }}
                               >
-                                {m.modelLabel}
+                                {m.isCn && (
+                                  <span style={{ position: 'absolute', top: 0, left: 0, background: '#dc2626', color: '#ffffff', fontSize: '10px', fontWeight: '800', letterSpacing: '0.04em', lineHeight: 1, padding: '4px 7px', borderRadius: '6px 0 6px 0' }}>
+                                    CN
+                                  </span>
+                                )}
+                                {m.displayLabel}
                               </li>
                             ))}
                           </ul>
