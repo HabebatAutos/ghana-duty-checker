@@ -1,0 +1,21 @@
+[
+  {
+    "Year of Manufacture": 2019,
+    "Make": "CHANGAN",
+    "Model": "STAR",
+    "Trim Level": "Star Truck 1.5L Single Cab",
+    "Origin Code": "CN",
+    "HDV": 15199,
+    "Currency": "USD",
+    "HS Code": "8704312000",
+    "Body Style": "Mini Truck",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1498,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Manual",
+    "Seats": 2
+  }
+]

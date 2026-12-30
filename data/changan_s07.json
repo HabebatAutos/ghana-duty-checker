@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2024,
+    "Make": "CHANGAN",
+    "Model": "S07",
+    "Trim Level": "628Max BEV",
+    "Origin Code": "CN",
+    "HDV": 26650.14,
+    "Currency": "USD",
+    "HS Code": "8703802000",
+    "Body Style": "SUV",
+    "Fuel Type": "Electric",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 0.0,
+    "Engine Capacity (cc)": 0,
+    "Cylinders": 0,
+    "Turbo": "No",
+    "Transmission": "Automatic",
+    "Seats": 5
+  },
+  {
+    "Year of Manufacture": 2023,
+    "Make": "CHANGAN",
+    "Model": "S07",
+    "Trim Level": "215Max EREV",
+    "Origin Code": "CN",
+    "HDV": 15500,
+    "Currency": "USD",
+    "HS Code": "8703222000",
+    "Body Style": "SUV",
+    "Fuel Type": "Range Extender EV",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.5,
+    "Engine Capacity (cc)": 1497,
+    "Cylinders": 4,
+    "Turbo": "No",
+    "Transmission": "Automatic",
+    "Seats": 5
+  }
+]

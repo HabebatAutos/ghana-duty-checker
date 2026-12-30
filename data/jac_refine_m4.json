@@ -1,0 +1,40 @@
+[
+  {
+    "Year of Manufacture": 2017,
+    "Make": "JAC",
+    "Model": "REFINE M4",
+    "Trim Level": "1.9T Diesel Manual Luxury Edition (柴油手动豪华型)",
+    "Origin Code": "CN",
+    "HDV": 20550,
+    "Currency": "USD",
+    "HS Code": "8703322000",
+    "Body Style": "MPV / Minivan",
+    "Fuel Type": "Diesel",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 1.9,
+    "Engine Capacity (cc)": 1947,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual (6MT)",
+    "Seats": 7
+  },
+  {
+    "Year of Manufacture": 2017,
+    "Make": "JAC",
+    "Model": "REFINE M4",
+    "Trim Level": "2.0T Petrol Manual Luxury Edition (汽油手动豪华型)",
+    "Origin Code": "CN",
+    "HDV": 18000,
+    "Currency": "USD",
+    "HS Code": "8703232000",
+    "Body Style": "MPV / Minivan",
+    "Fuel Type": "Petrol",
+    "Drivetrain": "RWD",
+    "Engine Capacity (L)": 2.0,
+    "Engine Capacity (cc)": 1997,
+    "Cylinders": 4,
+    "Turbo": "Yes",
+    "Transmission": "Manual (6MT)",
+    "Seats": 7
+  }
+]
