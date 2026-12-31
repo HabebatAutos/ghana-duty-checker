@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2023,
+        "Make": "TOYOTA",
+        "Model": "Crown SportCross CN",
+        "Trim Level": "Hybrid 2.4T AWD Supreme Edition",
+        "Origin Code": "CN",
+        "HDV": 53613.23,
+        "Currency": "USD",
+        "HS Code": "8703403000",
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol/Electric (Hybrid)",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 2.4,
+        "Engine Capacity (cc)": 2393,
+        "Cylinders": 4,
+        "Turbo": "Yes",
+        "Transmission": "Automatic (AT)",
+        "Seats": 5
+    },
+    {
+        "Year of Manufacture": 2023,
+        "Make": "TOYOTA",
+        "Model": "Crown SportCross CN",
+        "Trim Level": "Hybrid 2.5L Two-Wheel Drive Premium Edition",
+        "Origin Code": "CN",
+        "HDV": 46114.88,
+        "Currency": "USD",
+        "HS Code": "8703403000",
+        "Body Style": "Sedan",
+        "Fuel Type": "Petrol/Electric (Hybrid)",
+        "Drivetrain": "FWD",
+        "Engine Capacity (L)": 2.5,
+        "Engine Capacity (cc)": 2487,
+        "Cylinders": 4,
+        "Turbo": "No",
+        "Transmission": "Automatic (E-CVT)",
+        "Seats": 5
+    }
+]

@@ -1,0 +1,40 @@
+[
+    {
+        "Year of Manufacture": 2026,
+        "Make": "TOYOTA",
+        "Model": "GR Yaris CN",
+        "Trim Level": "1.6T Evolution Edition",
+        "Origin Code": "CN",
+        "HDV": 49166.92,
+        "Currency": "USD",
+        "HS Code": "8703232000",
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 1.6,
+        "Engine Capacity (cc)": 1618,
+        "Cylinders": 3,
+        "Turbo": "Yes",
+        "Transmission": "Manual",
+        "Seats": 4
+    },
+    {
+        "Year of Manufacture": 2025,
+        "Make": "TOYOTA",
+        "Model": "GR Yaris CN",
+        "Trim Level": "1.6T Standard Edition",
+        "Origin Code": "CN",
+        "HDV": 48800.73,
+        "Currency": "USD",
+        "HS Code": "8703232000",
+        "Body Style": "Hatchback",
+        "Fuel Type": "Petrol",
+        "Drivetrain": "AWD",
+        "Engine Capacity (L)": 1.6,
+        "Engine Capacity (cc)": 1618,
+        "Cylinders": 3,
+        "Turbo": "Yes",
+        "Transmission": "Manual",
+        "Seats": 4
+    }
+]
