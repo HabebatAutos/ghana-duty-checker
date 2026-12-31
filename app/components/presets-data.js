@@ -2139,6 +2139,18 @@ export const PRESET_DATA = [
     "hsCode": "870324"
   },
   {
+    "year": "2016",
+    "make": "BAIC",
+    "model": "SENOVA X35",
+    "trim": "1.5L Automatic (BJ7150U3BAB)",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 11120.29,
+    "currency": "USD",
+    "hsCode": "870322"
+  },
+  {
     "year": "2015",
     "make": "BMW",
     "model": "3 series 320i",
