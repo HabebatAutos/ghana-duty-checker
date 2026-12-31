@@ -1762,5 +1762,119 @@
   },
   {
     "make_model": "honda_zr_v_cn"
+  },
+  {
+    "make_model": "toyota_allion_cn"
+  },
+  {
+    "make_model": "toyota_asia_lion_cn"
+  },
+  {
+    "make_model": "toyota_avalon_cn"
+  },
+  {
+    "make_model": "toyota_bz3_cn"
+  },
+  {
+    "make_model": "toyota_bz4x_cn"
+  },
+  {
+    "make_model": "toyota_bz5_cn"
+  },
+  {
+    "make_model": "toyota_coaster_cn"
+  },
+  {
+    "make_model": "toyota_corolla_cn"
+  },
+  {
+    "make_model": "toyota_corolla_hybrid_e_cn"
+  },
+  {
+    "make_model": "toyota_crown_kluger_cn"
+  },
+  {
+    "make_model": "toyota_granvia_cn"
+  },
+  {
+    "make_model": "toyota_harrier_cn"
+  },
+  {
+    "make_model": "toyota_izoa_cn"
+  },
+  {
+    "make_model": "toyota_izoa_e_motion_cn"
+  },
+  {
+    "make_model": "toyota_land_cruiser_cn"
+  },
+  {
+    "make_model": "toyota_land_cruiser_prado_cn"
+  },
+  {
+    "make_model": "toyota_rav4_cn"
+  },
+  {
+    "make_model": "toyota_rav4_hybrid_e_cn"
+  },
+  {
+    "make_model": "toyota_vios_fs_cn"
+  },
+  {
+    "make_model": "toyota_alphard_cn"
+  },
+  {
+    "make_model": "toyota_bz3x_cn"
+  },
+  {
+    "make_model": "toyota_bz7_cn"
+  },
+  {
+    "make_model": "toyota_c_hr_cn"
+  },
+  {
+    "make_model": "toyota_c_hr_ev_cn"
+  },
+  {
+    "make_model": "toyota_camry_cn"
+  },
+  {
+    "make_model": "toyota_crown_sportcross_cn"
+  },
+  {
+    "make_model": "toyota_fortuner_cn"
+  },
+  {
+    "make_model": "toyota_frontlander_cn"
+  },
+  {
+    "make_model": "toyota_gr_yaris_cn"
+  },
+  {
+    "make_model": "toyota_highlander_cn"
+  },
+  {
+    "make_model": "toyota_levin_cn"
+  },
+  {
+    "make_model": "toyota_levin_gt_cn"
+  },
+  {
+    "make_model": "toyota_sienna_cn"
+  },
+  {
+    "make_model": "toyota_vellfire_cn"
+  },
+  {
+    "make_model": "toyota_venza_cn"
+  },
+  {
+    "make_model": "toyota_wildlander_cn"
+  },
+  {
+    "make_model": "toyota_wildlander_plug_in_hybrid_cn"
+  },
+  {
+    "make_model": "toyota_yaris_l_cn"
   }
 ]
