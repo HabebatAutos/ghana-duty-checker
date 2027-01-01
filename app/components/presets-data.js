@@ -1,5 +1,5 @@
 // Auto-generated vehicle presets registry
-// Generated on: 2026-12-31
+// Generated on: 2027-01-01
 
 export const PRESET_DATA = [
   {
@@ -54612,7 +54612,19 @@ export const PRESET_DATA = [
     "origin": "China",
     "hdv": 15350,
     "currency": "USD",
-    "hsCode": "870360"
+    "hsCode": "870322"
+  },
+  {
+    "year": "2019",
+    "make": "GEELY",
+    "model": "BINYUE",
+    "trim": "260T Knight (7DCT) [China VI]",
+    "engine": "",
+    "bodyType": "SUV",
+    "origin": "China",
+    "hdv": 15900,
+    "currency": "USD",
+    "hsCode": "870322"
   },
   {
     "year": "2019",
